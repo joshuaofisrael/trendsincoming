@@ -12,24 +12,6 @@
 - [/money/open-enrollment-2027/](https://trendsincoming.com/money/open-enrollment-2027/)
 - [/movies/sunrise-on-the-reaping-guide/](https://trendsincoming.com/movies/sunrise-on-the-reaping-guide/)
 - [/music/zach-bryan-2027-tour-tickets/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/)
-- [/music/zach-bryan-2027-tour-tickets/minneapolis-us-bank-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/minneapolis-us-bank-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/indianapolis-lucas-oil-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/indianapolis-lucas-oil-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/green-bay-lambeau-field/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/green-bay-lambeau-field/)
-- [/music/zach-bryan-2027-tour-tickets/chicago-soldier-field/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/chicago-soldier-field/)
-- [/music/zach-bryan-2027-tour-tickets/east-rutherford-metlife-stadium-may-14/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/east-rutherford-metlife-stadium-may-14/)
-- [/music/zach-bryan-2027-tour-tickets/east-rutherford-metlife-stadium-may-15/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/east-rutherford-metlife-stadium-may-15/)
-- [/music/zach-bryan-2027-tour-tickets/baltimore-m-and-t-bank-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/baltimore-m-and-t-bank-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/nashville-nissan-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/nashville-nissan-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/philadelphia-lincoln-financial-field/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/philadelphia-lincoln-financial-field/)
-- [/music/zach-bryan-2027-tour-tickets/atlanta-mercedes-benz-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/atlanta-mercedes-benz-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/buffalo-highmark-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/buffalo-highmark-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/las-vegas-allegiant-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/las-vegas-allegiant-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/los-angeles-sofi-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/los-angeles-sofi-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/seattle-lumen-field/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/seattle-lumen-field/)
-- [/music/zach-bryan-2027-tour-tickets/vancouver-bc-place/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/vancouver-bc-place/)
-- [/music/zach-bryan-2027-tour-tickets/edmonton-commonwealth-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/edmonton-commonwealth-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/boise-albertsons-stadium/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/boise-albertsons-stadium/)
-- [/music/zach-bryan-2027-tour-tickets/australia-2027/](https://trendsincoming.com/music/zach-bryan-2027-tour-tickets/australia-2027/)
 - [/sports/nba-cup-2026/](https://trendsincoming.com/sports/nba-cup-2026/)
 - [/sports/nba-cup-2026/final-hinkle-fieldhouse-tickets/](https://trendsincoming.com/sports/nba-cup-2026/final-hinkle-fieldhouse-tickets/)
 - [/money/social-security-2027/](https://trendsincoming.com/money/social-security-2027/)
@@ -82,6 +64,7 @@
 - [/money/medicare-part-b-premium-2027/](https://trendsincoming.com/money/medicare-part-b-premium-2027/)
 - [/image-policy/](https://trendsincoming.com/image-policy/)
 - [/money/fafsa-deadlines/](https://trendsincoming.com/money/fafsa-deadlines/)
+- [/money/medicare-part-d-out-of-pocket-cap-2027/](https://trendsincoming.com/money/medicare-part-d-out-of-pocket-cap-2027/)
 - [/politics/](https://trendsincoming.com/politics/)
 - [/world/](https://trendsincoming.com/world/)
 - [/business/](https://trendsincoming.com/business/)
@@ -196,6 +179,9 @@
 - [/news/november-2026-whats-coming/](https://trendsincoming.com/news/november-2026-whats-coming/)
 - [/celebrities/patrick-stewart-dies-86/](https://trendsincoming.com/celebrities/patrick-stewart-dies-86/)
 - [/sports/nascar-championship-homestead-2026/](https://trendsincoming.com/sports/nascar-championship-homestead-2026/)
+- [/blog/how-to-read-a-trend/](https://trendsincoming.com/blog/how-to-read-a-trend/)
+- [/blog/how-ticket-onsales-work/](https://trendsincoming.com/blog/how-ticket-onsales-work/)
+- [/blog/household-deadline-calendar/](https://trendsincoming.com/blog/household-deadline-calendar/)
 - [/blog/federal-holidays-2026-2027-list/](https://trendsincoming.com/blog/federal-holidays-2026-2027-list/)
 - [/blog/thanksgiving-2026-black-friday-cyber-monday-dates/](https://trendsincoming.com/blog/thanksgiving-2026-black-friday-cyber-monday-dates/)
 - [/blog/what-happens-in-a-government-shutdown/](https://trendsincoming.com/blog/what-happens-in-a-government-shutdown/)
@@ -258,8 +244,10 @@
 - [/copyright/](https://trendsincoming.com/copyright/)
 - [/corrections/](https://trendsincoming.com/corrections/)
 - [/advertising-disclosure/](https://trendsincoming.com/advertising-disclosure/)
+- [/editorial-policy/](https://trendsincoming.com/editorial-policy/)
 - [/trend-data/](https://trendsincoming.com/trend-data/)
 - [/contact/](https://trendsincoming.com/contact/)
+- [/contact/thanks/](https://trendsincoming.com/contact/thanks/)
 - [/hubs/thanksgiving-black-friday/](https://trendsincoming.com/hubs/thanksgiving-black-friday/)
 - [/hubs/holidays-observances/](https://trendsincoming.com/hubs/holidays-observances/)
 - [/hubs/money-benefits/](https://trendsincoming.com/hubs/money-benefits/)
@@ -270,6 +258,9 @@
 - [/search/](https://trendsincoming.com/search/)
 
 ## Blog explainers
+- [How to tell a real trend from a one day spike](https://trendsincoming.com/blog/how-to-read-a-trend/): A practical guide to reading Trends Incoming: what counts as a trend, which sources matter, and how to ignore a spike that will be gone by tomorrow.
+- [How concert and sports ticket sales actually work](https://trendsincoming.com/blog/how-ticket-onsales-work/): Presales, local time, official sellers and what to do when a show looks sold out. A plain guide, with the Zach Bryan 2027 stadium tour as the worked example.
+- [A household calendar for benefits, taxes and holidays](https://trendsincoming.com/blog/household-deadline-calendar/): How to line up Medicare, HealthCare.gov, Social Security, FAFSA, IRS figures and federal holidays without mixing up programs that only share a season.
 - [Federal holidays 2026 and 2027: full list with observed dates](https://trendsincoming.com/blog/federal-holidays-2026-2027-list/): Every U.S. federal holiday for the rest of 2026 and all of 2027, with the days off when a holiday lands on a weekend, straight from OPM's official schedule.
 - [Thanksgiving 2026 date: Black Friday, Cyber Monday and the whole week](https://trendsincoming.com/blog/thanksgiving-2026-black-friday-cyber-monday-dates/): Thanksgiving 2026 is Thursday, Nov 26. Black Friday is Nov 27, Small Business Saturday Nov 28, Cyber Monday Nov 30 and Giving Tuesday Dec 1. Thanksgiving 2027 is Nov 25.
 - [What happens in a government shutdown? Social Security, mail, federal pay](https://trendsincoming.com/blog/what-happens-in-a-government-shutdown/): In a shutdown, agencies without funding furlough workers, but Social Security keeps paying, mail keeps coming and furloughed federal workers get back pay by law. How it works.

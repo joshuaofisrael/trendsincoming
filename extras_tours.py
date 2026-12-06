@@ -42,7 +42,7 @@ ZFAQ=[("When do Zach Bryan 2027 tickets go on sale?","The general on sale is Fri
 ("How many tickets can I buy?","Up to 8 per show with a presale code, according to the official FAQ.")]
 def zev(d):
     slug,iso,lab,city,reg,cty,st,tz,off,op,_=d
-    return {"@context":"https://schema.org","@type":"MusicEvent","name":f"Zach Bryan: Young Manhood and Other Donatable Organs Tour, {city}","startDate":iso,"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"StadiumOrArena","name":st.split(" (")[0],"address":{"@type":"PostalAddress","addressLocality":city,"addressRegion":reg,"addressCountry":cty}},"performer":[{"@type":"MusicGroup","name":"Zach Bryan"}]+[{"@type":"MusicGroup","name":n} for n in op.replace(", plus ",", ").replace(" and Fey"," , Fey").replace(" and Emma",", Emma").split(", ") if n.strip()],"organizer":{"@type":"Organization","name":"AEG Presents"},"offers":{"@type":"Offer","url":"https://www.zachbryan.com/","availabilityStarts":f"2026-10-23T10:00:00{off if cty=='US' or True else off}","availability":"https://schema.org/PreOrder"},"url":B+"/"+ZB+slug+"/"}
+    return {"@context":"https://schema.org","@type":"MusicEvent","name":f"Zach Bryan: Young Manhood and Other Donatable Organs Tour, {city}","startDate":iso,"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"StadiumOrArena","name":st.split(" (")[0],"address":{"@type":"PostalAddress","addressLocality":city,"addressRegion":reg,"addressCountry":cty}},"performer":[{"@type":"MusicGroup","name":"Zach Bryan"}]+[{"@type":"MusicGroup","name":n} for n in op.replace(", plus ",", ").replace(" and Fey"," , Fey").replace(" and Emma",", Emma").split(", ") if n.strip()],"organizer":{"@type":"Organization","name":"AEG Presents"},"offers":{"@type":"Offer","url":"https://www.zachbryan.com/","availabilityStarts":f"2026-10-23T10:00:00{off if cty=='US' or True else off}","availability":"https://schema.org/PreOrder"},"url":B+"/"+ZB+"#"+slug}
 SALEOFF={"Eastern":"-04:00","Central":"-05:00","Mountain":"-06:00","Pacific":"-07:00"}
 def zev2(d):
     e=zev(d); e["offers"]["availabilityStarts"]=f"2026-10-23T10:00:00{SALEOFF[d[7]]}"
@@ -53,7 +53,16 @@ def crumbs(items): return {"@context":"https://schema.org","@type":"BreadcrumbLi
 def faqld(f): return {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in f]}
 def fhtml(f): return "<h2>Quick answers</h2>"+"".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q,a in f)
 ZSOC='<h2>Dig into the conversation</h2><div class="links">'+"".join(f'<a class="s" href="{u}" {EXT}>#ZachBryan on {l}</a>' for l,u in soc("ZachBryan"))+'</div>'
-rows="".join(f'<tr><td>{d[2]}</td><td><a href="{d[0]}/">{esc(d[3])}, {d[4]}</a></td><td>{esc(d[6])}</td><td>{d[7]}</td></tr>' for d in ZD)
+AU=[("Melbourne","VIC","Marvel Stadium",["2027-12-02","2027-12-03","2027-12-04"],"Thu Dec 2 (added), Fri Dec 3 and Sat Dec 4","11am local"),("Sydney","NSW","Accor Stadium",["2027-12-10","2027-12-11"],"Fri Dec 10 and Sat Dec 11","1pm local"),("Brisbane","QLD","Suncorp Stadium",["2027-12-17","2027-12-18","2027-12-19"],"Fri Dec 17, Sat Dec 18 and Sun Dec 19 (added)","2pm local")]
+rows="".join(f'<tr><td>{d[2]}</td><td><a href="#{d[0]}">{esc(d[3])}, {d[4]}</a></td><td>{esc(d[6])}</td><td>{d[7]}</td></tr>' for d in ZD)
+def _city_blurb(d):
+    slug,iso,lab,city,reg,cty,st,tz,off,op,note=d
+    o=TZH[tz]; et=10-o
+    cad=" Prices for this stop are in Canadian dollars." if cty=="CA" else ""
+    sib=" MetLife has two nights, May 14 and May 15. If one date is gone at face value, the other night is the backup in the same sale window." if "metlife" in slug else ""
+    return f'<h3 id="{slug}">{esc(city.split(" (")[0])}: {esc(st.split(" (")[0])}</h3><p>{esc(note)} The date is {lab} at {esc(st)} in {esc(city)}, {reg}. Openers for this leg: {esc(op)}. The general on sale was Friday, October 23, 2026, at 10am {tz} time, which is {_t(et)} Eastern.{cad}{sib} A show time and a public price list were not in the tour announcement. Use the link on ZachBryan.com so you land on that stadium\'s seller.</p>'
+citynotes="".join(_city_blurb(d) for d in ZD)
+autable="".join(f"<tr><td>{c}, {r}</td><td>{s}</td><td>{l}</td><td>{p}</td></tr>" for c,r,s,_,l,p in AU)
 zbody=f'''<article><p class="by"><a href="../">🎧 Music</a> › Zach Bryan 2027 tour tickets</p><span class="pill">General on sale today, 10am local</span>
 <h1>Zach Bryan 2027 tour: dates, presale code steps and ticket times</h1><p class="by">{BY} · Updated Oct 23, 2026</p>
 <p>Zach Bryan is going big. The <b>Young Manhood and Other Donatable Organs Tour</b> hits 19 stadiums in 2027 with 25 shows, starting April 28 in Minneapolis and wrapping the North American run on August 6 in Boise before eight shows in Australia in December. The EP with the same name came out Oct 16. Here's how to actually get in.</p>
@@ -61,41 +70,27 @@ zbody=f'''<article><p class="by"><a href="../">🎧 Music</a> › Zach Bryan 202
 <h2>🗓️ The key dates</h2>{KEYTAB}
 <h2>🎟️ How to buy tickets today</h2>{STEPS}
 <h2>⏰ What time is 10am local where you are?</h2><p>Every sale opens at 10am <i>in the stadium's time zone</i>. Shopping for a show in another zone? Find the stadium's zone on the left and read across to yours. Same times for all three sale days.</p>{TZTAB}
-<h2>📍 All 17 North America dates</h2><p>Tap a city for its own page with openers, sale times and planning tips.</p>
+<h2>📍 All 17 North America dates</h2><p>Each city used to have its own short page. Those pages repeated the same sale steps, so the notes now live here. Older city links redirect to the matching section.</p>
 <table><tr><th>Date</th><th>City</th><th>Stadium</th><th>Time zone</th></tr>{rows}</table>
 <p><b>Openers:</b> John Fogerty and Fey Fili on the spring dates (Apr 28 to Jun 2). Ryan Bingham and The Texas Gentlemen plus Gabriella Rose on the summer dates (Jul 16 to Aug 6).</p>
-<h2>🇦🇺 Australia, December 2027</h2><p>Three nights at Marvel Stadium in Melbourne (Dec 2, 3 and 4), two at Accor Stadium in Sydney (Dec 10 and 11) and three at Suncorp Stadium in Brisbane (Dec 17, 18 and 19), with Vance Joy and Emma Ogier. <a href="australia-2027/">Australia dates and sale times →</a></p>
+<h2>City by city</h2>{citynotes}
+<h2 id="australia">Australia, December 2027</h2><p>Aussie fans get eight stadium nights, with Vance Joy and Emma Ogier opening. After demand in the fan and Frontier Touring presales, two shows were added on October 23: Thursday, December 2 in Melbourne and Sunday, December 19 in Brisbane, per Countrytown. The general sale for all eight shows opened Friday, October 23 on AXS, with a different local start time in each city.</p>
+<table><tr><th>City</th><th>Stadium</th><th>Dates</th><th>General sale opened (Fri Oct 23)</th></tr>{autable}</table>
+<p>Tickets sell via <a href="https://www.axs.com/au" rel="noopener" target="_blank">AXS</a>, with details at <a href="https://frontiertouring.com/zachbryan" rel="noopener" target="_blank">frontiertouring.com/zachbryan</a>. All shows are licensed all ages.</p>
 <h2>Still unconfirmed</h2><ul><li>Ticket prices: no official price list published.</li><li>Show start times and door times: not announced.</li><li>Which seller (AXS, Ticketmaster or SeatGeek) each stadium uses: confirmed in your presale email, not listed publicly by date.</li><li>Extra North America dates: none announced as of Oct 23. Australia added two shows that day.</li></ul>
 {fhtml(ZFAQ)}{ZSOC}{srclist(ZSRC)}</article>'''
-zld=[{"@context":"https://schema.org","@type":"ItemList","name":"Zach Bryan Young Manhood and Other Donatable Organs Tour 2027 North America dates","numberOfItems":len(ZD),"itemListElement":[{"@type":"ListItem","position":i+1,"url":B+"/"+ZB+d[0]+"/","item":zev2(d)} for i,d in enumerate(ZD)]},faqld(ZFAQ),crumbs([("Home",""),("Music","music/"),("Zach Bryan 2027 tour tickets",ZB)])]
+ald=[{"@context":"https://schema.org","@type":"MusicEvent","name":f"Zach Bryan: Young Manhood and Other Donatable Organs Tour, {c}","startDate":dt,"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"StadiumOrArena","name":s,"address":{"@type":"PostalAddress","addressLocality":c,"addressRegion":r,"addressCountry":"AU"}},"performer":[{"@type":"MusicGroup","name":n} for n in ["Zach Bryan","Vance Joy","Emma Ogier"]],"organizer":{"@type":"Organization","name":"Frontier Touring","url":"https://www.frontiertouring.com/"},"offers":{"@type":"Offer","url":"https://frontiertouring.com/zachbryan","availability":"https://schema.org/PreOrder"},"url":B+"/"+ZB+"#australia"} for c,r,s,ds,*_ in AU for dt in ds]
+zld=[{"@context":"https://schema.org","@type":"ItemList","name":"Zach Bryan Young Manhood and Other Donatable Organs Tour 2027 North America dates","numberOfItems":len(ZD),"itemListElement":[{"@type":"ListItem","position":i+1,"url":B+"/"+ZB+"#"+d[0],"item":zev2(d)} for i,d in enumerate(ZD)]},faqld(ZFAQ),crumbs([("Home",""),("Music","music/"),("Zach Bryan 2027 tour tickets",ZB)])]+ald
 page(ZB+"index.html","Zach Bryan 2027 Tour: Dates, Presale Code Steps and Ticket Times","All 23 stadium dates for the Young Manhood and Other Donatable Organs Tour, presale on 21 October, general sale 23 October, openers and times for every city.",zbody,ld=zld,cat="music",rel=False)
-for i,d in enumerate(ZD):
-    slug,iso,lab,city,reg,cty,st,tz,off,op,note=d
-    o=TZH[tz]; et=10-o
-    nb=" ".join(f'<a href="../{x[0]}/">{esc(x[3].split(" (")[0])}</a>' for x in ZD if x[0]!=slug)
-    cad=" Canadian shows are priced in Canadian dollars and US codes still work via email." if cty=="CA" else ""
-    sib=""
-    if "metlife" in slug: sib='<p>🗽 MetLife has two nights: <a href="../east-rutherford-metlife-stadium-may-14/">Fri May 14</a> and <a href="../east-rutherford-metlife-stadium-may-15/">Sat May 15</a>. Try both in the same presale window if your first pick sells fast.</p>'
-    fq=[(f"When do Zach Bryan {city.split(' (')[0]} tickets go on sale?",f"The general on sale is Friday, October 23, 2026 at 10am {tz} time ({_t(et)} ET) at ZachBryan.com. The artist presale (Oct 21) and local presale (Oct 22) are over."),
-        (f"When is Zach Bryan at {st.split(' (')[0]}?",f"{lab}. Start time is not announced yet."),
-        (f"Who is opening for Zach Bryan in {city.split(' (')[0]}?",f"{op}, per the official tour announcement.")]
-    b=f'''<article><p class="by"><a href="../../">🎧 Music</a> › <a href="../">Zach Bryan 2027 tour</a> › {esc(city)}</p><span class="pill">{lab}</span>
-<h1>Zach Bryan at {esc(st)}: {lab.split(", 2027")[0]} tickets and presale times</h1><p class="by">{BY} · Oct 16, 2026</p>
-<p>{esc(note)} Zach Bryan brings the Young Manhood and Other Donatable Organs Tour to <b>{esc(st.split(" (")[0])}</b> in {esc(city)}, {reg} on <b>{lab}</b>.{cad}</p>
-<table><tr><th>Date</th><td>{lab}</td></tr><tr><th>Stadium</th><td>{esc(st)}, {esc(city)}, {reg}</td></tr><tr><th>Openers</th><td>{esc(op)}</td></tr><tr><th>Presales</th><td>Done (Oct 21 and 22)</td></tr><tr><th>General on sale</th><td>Fri Oct 23, 10am {tz} ({_t(et)} ET / {_t(et-3)} PT) at <a href="https://www.zachbryan.com/" rel="noopener" target="_blank">ZachBryan.com</a></td></tr><tr><th>Showtime</th><td><b>Not announced yet</b></td></tr><tr><th>Prices</th><td><b>Shown at checkout; no official price list</b></td></tr></table>{sib}
-<h2>🎟️ How to buy</h2>{STEPS}
-<h2>🧭 Plan the trip</h2><p>Stadium shows clog roads and rideshare zones fast. Book a room early with free cancellation, check the stadium's own site for parking and bag rules closer to the date, and give yourself extra time to get in.</p>
-{fhtml(fq)}
-<h2>Other cities on the tour</h2><div class="links">{nb}</div><p><a href="../">← Full tour guide and time zone table</a></p>{ZSOC}{srclist(ZSRC[:3])}</article>'''
-    page(ZB+slug+"/index.html",(f"Zach Bryan {city.split(' (')[0]} {lab.split(', 2027')[0]}, 2027: {st.split(' (')[0]} Tickets and Presale" if sum(1 for x in ZD if x[3]==city)>1 else f"Zach Bryan {city.split(' (')[0]} 2027: {st.split(' (')[0]} Tickets, Presale Times and Openers"),f"Zach Bryan plays {st.split(' (')[0]} on {lab}. General on sale Fri Oct 23 at 10am {tz} at ZachBryan.com, openers {op}.",b,ld=[zev2(d),faqld(fq),crumbs([("Home",""),("Music","music/"),("Zach Bryan 2027 tour tickets",ZB),(city,ZB+slug+"/")])],cat="music",rel=False)
-AU=[("Melbourne","VIC","Marvel Stadium",["2027-12-02","2027-12-03","2027-12-04"],"Thu Dec 2 (added), Fri Dec 3 and Sat Dec 4","11am local"),("Sydney","NSW","Accor Stadium",["2027-12-10","2027-12-11"],"Fri Dec 10 and Sat Dec 11","1pm local"),("Brisbane","QLD","Suncorp Stadium",["2027-12-17","2027-12-18","2027-12-19"],"Fri Dec 17, Sat Dec 18 and Sun Dec 19 (added)","2pm local")]
-ab=f'''<article><p class="by"><a href="../../">🎧 Music</a> › <a href="../">Zach Bryan 2027 tour</a> › Australia</p><span class="pill">December 2027</span>
-<h1>Zach Bryan Australia 2027: dates and presale times</h1><p class="by">{BY} · Updated Oct 23, 2026</p>
-<p>Aussie fans now get <b>eight</b> stadium nights, with Vance Joy and Emma Ogier opening. After strong demand in this week's fan and Frontier Touring presales, two shows were added on October 23: Thursday, December 2 in Melbourne and Sunday, December 19 in Brisbane, per Countrytown. The general sale for all eight shows opened Friday, October 23 on AXS, with staggered start times by city.</p>
-<table><tr><th>City</th><th>Stadium</th><th>Dates</th><th>General sale opened (Fri Oct 23)</th></tr>{"".join(f"<tr><td>{c}, {r}</td><td>{s}</td><td>{l}</td><td>{p}</td></tr>" for c,r,s,_,l,p in AU)}</table>
-<p>Tickets sell via <a href="https://www.axs.com/au" rel="noopener" target="_blank">AXS</a>, with details at <a href="https://frontiertouring.com/zachbryan" rel="noopener" target="_blank">frontiertouring.com/zachbryan</a>. All shows are licensed all ages. Heading to a U.S. show instead? See the <a href="../">full tour guide</a>.</p>{ZSOC}{srclist(ZSRC[:3])}</article>'''
-ald=[{"@context":"https://schema.org","@type":"MusicEvent","name":f"Zach Bryan: Young Manhood and Other Donatable Organs Tour, {c}","startDate":dt,"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"StadiumOrArena","name":s,"address":{"@type":"PostalAddress","addressLocality":c,"addressRegion":r,"addressCountry":"AU"}},"performer":[{"@type":"MusicGroup","name":n} for n in ["Zach Bryan","Vance Joy","Emma Ogier"]],"organizer":{"@type":"Organization","name":"Frontier Touring"},"offers":{"@type":"Offer","url":"https://frontiertouring.com/zachbryan","availability":"https://schema.org/PreOrder"}} for c,r,s,ds,*_ in AU for dt in ds]
-page(ZB+"australia-2027/index.html","Zach Bryan Australia 2027: Melbourne, Sydney and Brisbane Dates and Presale Times","Zach Bryan plays eight stadium shows in Melbourne, Sydney and Brisbane in December 2027 with Vance Joy, including two added Oct 23. Dates and AXS sale times.",ab,ld=ald+[crumbs([("Home",""),("Music","music/"),("Zach Bryan 2027 tour tickets",ZB),("Australia",ZB+"australia-2027/")])],cat="music",rel=False)
+import shutil
+for d in ZD:
+    slug=d[0]
+    if os.path.isdir(ZB+slug): shutil.rmtree(ZB+slug)
+    REDIRS.append((f"/{ZB}{slug}/", f"/{ZB}#{slug}"))
+    REDIRS.append((f"/{ZB}{slug}", f"/{ZB}#{slug}"))
+if os.path.isdir(ZB+"australia-2027"): shutil.rmtree(ZB+"australia-2027")
+REDIRS.append((f"/{ZB}australia-2027/", f"/{ZB}#australia"))
+REDIRS.append((f"/{ZB}australia-2027", f"/{ZB}#australia"))
 
 # ---------------- NBA Cup 2026 ----------------
 NC="sports/nba-cup-2026/"; NF=NC+"final-hinkle-fieldhouse-tickets/"
@@ -131,5 +126,5 @@ fbody=f'''<article><p class="by"><a href="../../">🏆 Sports</a> › <a href=".
 <h2>📺 Watch from home</h2><p>Prime Video has exclusive rights to every knockout game, including this one. <a href="https://www.amazon.com/primevideo" {EXT}>Prime Video</a></p>
 {fhtml(FFAQ)}<p><a href="../">← NBA Cup schedule and standings</a></p>{srclist(NSRC[2:])}</article>'''
 page(NF+"index.html","NBA Cup Final at Hinkle Fieldhouse: Date, Tickets and How to Watch on Prime","The 2026 NBA Cup final is Friday, Dec 11 at Hinkle Fieldhouse in Indianapolis, only on Prime Video. Ticket options, the scavenger hunt and Indy travel tips.",fbody,ld=[FINAL,faqld(FFAQ),crumbs([("Home",""),("Sports","sports/"),("NBA Cup 2026",NC),("Final at Hinkle Fieldhouse",NF)])],cat="sports",rel=False)
-ZBLINK='<div class="card picks" style="margin:14px 0"><span class="pill">On sale Oct 23</span><h3>🤠 Zach Bryan 2027 stadium tour tickets</h3><p>General sale today, 10am local times for every US zone, and a page for every city.</p><div class="links"><a class="in" href="{r}music/zach-bryan-2027-tour-tickets/">Get the ticket guide →</a></div></div>'
+ZBLINK='<div class="card picks" style="margin:14px 0"><span class="pill">On sale Oct 23</span><h3>🤠 Zach Bryan 2027 stadium tour tickets</h3><p>General sale times for every US zone, with every city on one guide.</p><div class="links"><a class="in" href="{r}music/zach-bryan-2027-tour-tickets/">Get the ticket guide →</a></div></div>'
 NCLINK='<div class="card picks" style="margin:14px 0"><span class="pill">Tips off Oct 30</span><h3>🏀 NBA Cup 2026</h3><p>Schedule, standings and how to watch, plus the Dec 11 final at Hinkle Fieldhouse.</p><div class="links"><a class="in" href="{r}sports/nba-cup-2026/">Open the guide →</a><a class="in" href="{r}sports/nba-cup-2026/final-hinkle-fieldhouse-tickets/">Final tickets and travel →</a></div></div>'

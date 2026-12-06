@@ -5,23 +5,23 @@
 "pub": "2026-10-14"
 },
 "about/": {
-"h": "0863e91b14261f7e",
-"mod": "2026-10-24",
+"h": "5860682426b295e3",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "advertising-disclosure/": {
-"h": "dd1f1fc6c82333b2",
-"mod": "2026-10-25",
+"h": "559f4e20c89b4699",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "blog/": {
-"h": "7be8566efdf60707",
-"mod": "2026-11-20",
+"h": "5b7d3d99158a1123",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "blog/ai-model-race-october-2026/": {
-"h": "98f617d2403a173e",
-"mod": "2026-11-20",
+"h": "88ac2200867f2992",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "blog/anthropic-ipo-explained-2026/": {
@@ -30,13 +30,13 @@
 "pub": "2026-10-27"
 },
 "blog/big-monday-world-series-wnba-finals-2026/": {
-"h": "bf610744acd1f0ac",
-"mod": "2026-10-27",
+"h": "0cfcf7158768c349",
+"mod": "2026-12-06",
 "pub": "2026-10-26"
 },
 "blog/brewers-one-win-from-world-series-sweep-2026/": {
-"h": "f13edd42d14b4f61",
-"mod": "2026-10-28",
+"h": "72f28b028afb13a0",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "blog/brewers-win-world-series-2026/": {
@@ -45,23 +45,23 @@
 "pub": "2026-10-30"
 },
 "blog/brewers-world-series-2026-explained/": {
-"h": "f54088b24c961278",
-"mod": "2026-10-20",
+"h": "e21fbc3dfe6e7a6a",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "blog/clayface-movie-explained/": {
-"h": "ebadc3b50ab1b106",
-"mod": "2026-10-21",
+"h": "c0601358273667da",
+"mod": "2026-12-06",
 "pub": "2026-10-20"
 },
 "blog/crystal-lake-peacock-explained/": {
-"h": "c1836bb44948787c",
-"mod": "2026-10-19",
+"h": "8d268187686e6e1c",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "blog/daylight-saving-time-ends-2026-fall-back/": {
-"h": "b9dc96eb4d083257",
-"mod": "2026-10-27",
+"h": "5914a17b2ea5036d",
+"mod": "2026-12-06",
 "pub": "2026-10-26"
 },
 "blog/ebola-outbreak-kenya-explained/": {
@@ -70,8 +70,8 @@
 "pub": "2026-10-19"
 },
 "blog/election-night-2026-where-to-watch/": {
-"h": "b7efd3b4e1a6de7b",
-"mod": "2026-10-31",
+"h": "af488a403758fef1",
+"mod": "2026-12-06",
 "pub": "2026-10-31"
 },
 "blog/election-results-serbia-brazil-2026/": {
@@ -80,258 +80,273 @@
 "pub": "2026-10-26"
 },
 "blog/expectations-remix-olivia-rodrigo-chappell-roan/": {
-"h": "d493d507f62dc7af",
-"mod": "2026-10-16",
+"h": "a6ee8d54c14a2e64",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "blog/fed-decision-today-explained-oct-2026/": {
-"h": "827dbdd51a69880a",
-"mod": "2026-10-30",
+"h": "215aa679388f6708",
+"mod": "2026-12-06",
 "pub": "2026-10-28"
 },
 "blog/federal-holidays-2026-2027-list/": {
-"h": "acbade2da746f2f7",
-"mod": "2026-11-09",
+"h": "51d52bca5f4db3f5",
+"mod": "2026-12-06",
 "pub": "2026-11-09"
 },
 "blog/four-corners-flooding-explained/": {
-"h": "58797e3d609c2b4d",
-"mod": "2026-10-26",
+"h": "2289d8440cb2bb5f",
+"mod": "2026-12-06",
 "pub": "2026-10-24"
 },
 "blog/government-funding-deadline-oct-31/": {
-"h": "8ba66684436739b6",
-"mod": "2026-11-18",
+"h": "6b6fc1e02f7e96f8",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "blog/gta-6-explained/": {
-"h": "3231fea8f2523e2f",
-"mod": "2026-10-23",
+"h": "29a60e177981d258",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "blog/halloween-costume-trends-2026/": {
-"h": "3801fd4786dda0ad",
-"mod": "2026-10-31",
+"h": "688f8e5386c16aa4",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
+"blog/household-deadline-calendar/": {
+"h": "fb1a988573fb35a3",
+"mod": "2026-12-06",
+"pub": "2026-12-06"
+},
+"blog/how-ticket-onsales-work/": {
+"h": "4ed42a48a35612f5",
+"mod": "2026-12-06",
+"pub": "2026-12-06"
+},
+"blog/how-to-read-a-trend/": {
+"h": "d1e3c4600e273a79",
+"mod": "2026-12-06",
+"pub": "2026-12-06"
+},
 "blog/iphone-duo-launch-week-explained/": {
-"h": "7373ad822b831f88",
-"mod": "2026-10-23",
+"h": "bc6f95fa1080c236",
+"mod": "2026-12-06",
 "pub": "2026-10-19"
 },
 "blog/kylie-jenner-fantasy-bra-explained/": {
-"h": "f2e8b1e683ebfed6",
-"mod": "2026-10-20",
+"h": "f71eefffa13a195c",
+"mod": "2026-12-06",
 "pub": "2026-10-19"
 },
 "blog/medicare-open-enrollment-2027-starter/": {
-"h": "3a73b7c8112883df",
-"mod": "2026-10-24",
+"h": "b955c5eb09c73fec",
+"mod": "2026-12-06",
 "pub": "2026-10-15"
 },
 "blog/midterms-2026-explained/": {
-"h": "c8e602eee4d06c01",
-"mod": "2026-10-27",
+"h": "98cef3abd16e8e0d",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "blog/mlb-nlcs-dodgers-brewers-explained/": {
-"h": "256a45e70b5c29af",
-"mod": "2026-10-15",
+"h": "b128672342626876",
+"mod": "2026-12-06",
 "pub": "2026-10-15"
 },
 "blog/mmx-phobos-mission-explained/": {
-"h": "4c0d51bc0acc5288",
-"mod": "2026-10-23",
+"h": "05412e6c1d505a2a",
+"mod": "2026-12-06",
 "pub": "2026-10-21"
 },
 "blog/narnia-magicians-nephew-explained/": {
-"h": "0ce7058c7d96fdee",
-"mod": "2026-10-27",
+"h": "891bf72c1e08d3dc",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "blog/nba-opening-night-2026-explained/": {
-"h": "7305c073d10a0e1d",
-"mod": "2026-10-30",
+"h": "8d4c273a8ccf792f",
+"mod": "2026-12-06",
 "pub": "2026-10-21"
 },
 "blog/november-2026-trends-calendar/": {
-"h": "825634dd03008ceb",
-"mod": "2026-10-31",
+"h": "e64f35f8c2bd2137",
+"mod": "2026-12-06",
 "pub": "2026-10-31"
 },
 "blog/openai-security-breach-explained/": {
-"h": "dfa5730a5674afe6",
-"mod": "2026-10-31",
+"h": "6d675f1228d5ac7b",
+"mod": "2026-12-06",
 "pub": "2026-10-21"
 },
 "blog/php2shell-explained/": {
-"h": "dc9860fb8f4cde77",
-"mod": "2026-10-24",
+"h": "3c1c3211a157c7a2",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "blog/rays-brewers-world-series-2026-preview/": {
-"h": "e1ea4e268da9131b",
-"mod": "2026-10-23",
+"h": "be9e33199701abae",
+"mod": "2026-12-06",
 "pub": "2026-10-20"
 },
 "blog/rays-walk-off-world-series-game-4-2026/": {
-"h": "89874e2f78014c12",
-"mod": "2026-10-30",
+"h": "f927c0fc1f1950cc",
+"mod": "2026-12-06",
 "pub": "2026-10-28"
 },
 "blog/six-seven-dance-explained/": {
-"h": "047e0684f1a38f1e",
-"mod": "2026-10-14",
+"h": "57ebddf473cb2ef8",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "blog/social-security-cola-2027-explained/": {
-"h": "2a1f9d2b140f6d13",
-"mod": "2026-10-24",
+"h": "f16ebfd88452f6a5",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "blog/strait-of-hormuz-explained/": {
-"h": "f85c6131a65444ae",
-"mod": "2026-10-14",
+"h": "7f82fd8418ce3b9f",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "blog/street-fighter-movie-weekend-guide/": {
-"h": "4f15f514ac45e50f",
-"mod": "2026-10-19",
+"h": "7d8850001158fffc",
+"mod": "2026-12-06",
 "pub": "2026-10-15"
 },
 "blog/sunrise-on-the-reaping-tickets-on-sale/": {
-"h": "d4535d315b37b994",
-"mod": "2026-10-28",
+"h": "5b83bc880b0133f2",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "blog/thanksgiving-2026-black-friday-cyber-monday-dates/": {
-"h": "8fd587e5a7ed386f",
-"mod": "2026-11-09",
+"h": "0bb8840d0b86844c",
+"mod": "2026-12-06",
 "pub": "2026-11-09"
 },
 "blog/valkyries-one-win-from-wnba-title-2026/": {
-"h": "ac668a1f791db668",
-"mod": "2026-10-30",
+"h": "300afc37546d6303",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "blog/victorias-secret-fashion-show-2026-guide/": {
-"h": "8a1b035599bac428",
-"mod": "2026-10-19",
+"h": "a6e6070c9c688e12",
+"mod": "2026-12-06",
 "pub": "2026-10-17"
 },
 "blog/walmart-35-holiday-meal-basket-2026/": {
-"h": "5781a8e78f1af773",
-"mod": "2026-10-31",
+"h": "53f45bb64de4358a",
+"mod": "2026-12-06",
 "pub": "2026-10-30"
 },
 "blog/what-happens-in-a-government-shutdown/": {
-"h": "4aab08af21ad756e",
-"mod": "2026-11-09",
+"h": "2f377ee4e733adaf",
+"mod": "2026-12-06",
 "pub": "2026-11-09"
 },
 "blog/why-gas-prices-are-up-oil-110-explained/": {
-"h": "0d55315554c6d941",
-"mod": "2026-10-27",
+"h": "7e291a01e52631d9",
+"mod": "2026-12-06",
 "pub": "2026-10-17"
 },
 "blog/wnba-finals-first-game-7-2026/": {
-"h": "7673b150451578de",
-"mod": "2026-10-31",
+"h": "fddc46a7ee7fb164",
+"mod": "2026-12-06",
 "pub": "2026-10-30"
 },
 "blog/wnba-finals-game-5-2026-tied-2-2/": {
-"h": "2f5dfeb6185fa3ab",
-"mod": "2026-10-26",
+"h": "66bfda1fdb6d96df",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "blog/wnba-finals-valkyries-dream-explained/": {
-"h": "bb79ff883545cf36",
-"mod": "2026-10-20",
+"h": "07e42abe8890e6da",
+"mod": "2026-12-06",
 "pub": "2026-10-17"
 },
 "blog/world-series-game-1-2026-tonight/": {
-"h": "c5545d09f72efd46",
-"mod": "2026-10-24",
+"h": "5e3dc75ed36de1c2",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "blog/world-series-game-2-2026-tonight/": {
-"h": "e6c786f19a0d6a1f",
-"mod": "2026-10-26",
+"h": "2d99b524af76c221",
+"mod": "2026-12-06",
 "pub": "2026-10-24"
 },
 "blog/world-series-game-3-2026-brewers-up-2-0/": {
-"h": "bf9523cdaecc730b",
-"mod": "2026-10-26",
+"h": "7546a33a6b8c8d63",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "blog/you-can-see-everything-explained/": {
-"h": "7349357c88cb4bd0",
-"mod": "2026-10-27",
+"h": "24820177ee3c9acf",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "blog/zelda-switch-2-explained/": {
-"h": "22f7301ba6a2fc0e",
-"mod": "2026-10-23",
+"h": "002e8db60f249da0",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "business/": {
-"h": "e106675c2398d7f8",
-"mod": "2026-10-23",
+"h": "e4b28dbcabb4d220",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "business/deals/": {
-"h": "4b386cc8e3a0b994",
-"mod": "2026-10-24",
+"h": "fad864ed0a223d2a",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "business/earnings/": {
-"h": "334cc065b9be87a8",
-"mod": "2026-10-31",
+"h": "ef81efb9f27a10a8",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "business/tesla-q3-2026-earnings/": {
-"h": "0a8d2c81fef6f229",
-"mod": "2026-10-24",
+"h": "20db54c510892a42",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "cars/": {
-"h": "7880a85d8ba9e39b",
-"mod": "2026-10-17",
+"h": "2b7bdcf84347ae2a",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "cars/porsche-mission-s/": {
-"h": "91328e1bff41177b",
-"mod": "2026-10-20",
+"h": "0bd778c3c3914c82",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "cars/recalls/": {
-"h": "59ddfd1c1b3fa049",
-"mod": "2026-10-19",
+"h": "f9073aa0c3ef8ded",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "celebrities/": {
-"h": "16951a9c069bf47f",
-"mod": "2026-11-03",
+"h": "efb724581c95d3d6",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "celebrities/engagements/": {
-"h": "9d6c8436b6fe3e85",
-"mod": "2026-10-23",
+"h": "648afde513284b30",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "celebrities/patrick-stewart-dies-86/": {
-"h": "1b64274200188ff4",
-"mod": "2026-11-03",
+"h": "ec461ba747a89f45",
+"mod": "2026-12-06",
 "pub": "2026-11-03"
 },
 "contact/": {
-"h": "34efee37bb6e2cdc",
-"mod": "2026-10-26",
+"h": "668977fcf396d9cf",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "contact/thanks/": {
-"h": "3d6589b0de88e467",
-"mod": "2026-10-18",
+"h": "9c7f5ff07446e209",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "copyright/": {
@@ -340,283 +355,293 @@
 "pub": "2026-10-23"
 },
 "corrections/": {
-"h": "a1f03fb348f31469",
-"mod": "2026-10-25",
+"h": "9f977ed3d27fdf6d",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "disclaimer/": {
-"h": "c7d4816de68c90f7",
-"mod": "2026-10-25",
+"h": "6d54bb01c6475f7d",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
+"editorial-policy/": {
+"h": "a7b8f616c16dcf54",
+"mod": "2026-12-06",
+"pub": "2026-12-06"
+},
 "education/": {
-"h": "16f6c5a6cdb52a47",
-"mod": "2026-11-19",
+"h": "adea9fdcf39cf6c6",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "fashion-beauty/": {
-"h": "65847ee7bc32dee2",
-"mod": "2026-10-19",
+"h": "a3a3b460c3dcc058",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "fashion-beauty/beauty/": {
-"h": "9fd2cd206ed98ca2",
-"mod": "2026-10-30",
+"h": "3262909d0e308191",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "fashion-beauty/victorias-secret-fantasy-bra-2026/": {
-"h": "b32aff3ca1e56000",
-"mod": "2026-10-19",
+"h": "bf6bb6aa063b1421",
+"mod": "2026-12-06",
 "pub": "2026-10-19"
 },
 "fashion-beauty/victorias-secret-fashion-show-2026/": {
-"h": "6e9629f210ccf81a",
-"mod": "2026-10-19",
+"h": "0e15e384236f8691",
+"mod": "2026-12-06",
 "pub": "2026-10-17"
 },
 "finance/": {
-"h": "c1329c1ec0d87357",
-"mod": "2026-10-31",
+"h": "d9872b18fc5a1a85",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "finance/anthropic-ipo-2026/": {
-"h": "9877a84265a13fc7",
-"mod": "2026-10-27",
+"h": "165cc4b38b636bea",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "finance/big-tech-earnings-fed-week-oct-2026/": {
-"h": "3d534d14fe7c6f71",
-"mod": "2026-10-31",
+"h": "e2aeee6bfd223953",
+"mod": "2026-12-06",
 "pub": "2026-10-26"
 },
 "finance/fed-decision-october-2026/": {
-"h": "a7fc7790503c80ce",
-"mod": "2026-10-31",
+"h": "1c8eb6f10d13c014",
+"mod": "2026-12-06",
 "pub": "2026-10-28"
 },
 "finance/meta-q3-2026-earnings/": {
-"h": "46f50fe77475908c",
-"mod": "2026-10-30",
+"h": "296bbd7e60ae6d9c",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "finance/tech-stock-selloff-oct-30-2026/": {
-"h": "057677c37d1ea996",
-"mod": "2026-10-31",
+"h": "b90f45c0f1e07992",
+"mod": "2026-12-06",
 "pub": "2026-10-31"
 },
 "finance/trending-stocks/": {
-"h": "927beca6547aa15b",
-"mod": "2026-10-31",
+"h": "1b7a2fd83b88fa04",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "food/": {
-"h": "af9f14476d20a8f0",
-"mod": "2026-10-28",
+"h": "0d927c53d56f789f",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "food/fast-food-drops/": {
-"h": "e41801219c819ad4",
-"mod": "2026-10-28",
+"h": "7d26306fd1da330b",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "food/taco-bell-milk-bar/": {
-"h": "7dea2b292cf940bc",
-"mod": "2026-10-17",
+"h": "d5d48a4ac5662c2f",
+"mod": "2026-12-06",
 "pub": "2026-10-15"
 },
 "games/gta-6-release-date/": {
-"h": "95302b9ffe7acbf4",
-"mod": "2026-10-25",
+"h": "5ad62673b2a302ad",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "games/ocarina-of-time-remake/": {
-"h": "49affb657d17b029",
-"mod": "2026-10-18",
+"h": "005197455a45939e",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "games/the-game-awards-2026/": {
-"h": "9f698c950d677584",
-"mod": "2026-11-19",
+"h": "e9d3f26a2cda1e40",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "games/zelda-switch-2-40th-anniversary-edition/": {
-"h": "09e568a6d48769e2",
-"mod": "2026-10-25",
+"h": "15a00d15745d2380",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "gaming/": {
-"h": "d8d546654e55a7bf",
-"mod": "2026-10-23",
+"h": "975abfc29d9ae60e",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "gaming/call-of-duty-modern-warfare-4/": {
-"h": "da1406d7d449f6f0",
-"mod": "2026-10-23",
+"h": "fabc4cb29bfeeb87",
+"mod": "2026-12-06",
 "pub": "2026-10-20"
 },
 "gaming/deadlock/": {
-"h": "8478382ca0e649f8",
-"mod": "2026-10-18",
+"h": "b56a72a95fee2728",
+"mod": "2026-12-06",
 "pub": "2026-10-17"
 },
 "gaming/gta-6/": {
-"h": "5b572e216507668c",
-"mod": "2026-10-31",
+"h": "dca5f24cf192bceb",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "gaming/pokemon-delta-reign-30th-celebration/": {
-"h": "04a11f3c263e3416",
-"mod": "2026-10-19",
+"h": "e1f16e6489dd1d38",
+"mod": "2026-12-06",
 "pub": "2026-10-19"
 },
 "gaming/zelda/": {
-"h": "aa3882ee04b415c2",
-"mod": "2026-10-23",
+"h": "912afd29c14d22be",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "health/": {
-"h": "cdca59c97a81060d",
-"mod": "2026-10-17",
+"h": "856faea74c4a53d8",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "health/vaccines/": {
-"h": "f01ddb8e655baeed",
-"mod": "2026-10-19",
+"h": "e7334e797c3f1740",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "home/": {
-"h": "eaed4ad14c44c47c",
-"mod": "2026-10-17",
+"h": "5e54f867c62ffd27",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "hubs/": {
-"h": "ad586ca0cba2b22d",
-"mod": "2026-11-20",
+"h": "abbe0640cf7ce545",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "hubs/coming-up/": {
-"h": "bfb0034d83672e41",
-"mod": "2026-11-20",
+"h": "0df5ca50e1f743ea",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "hubs/games-movies-music/": {
-"h": "0f03d7b09eb453e3",
-"mod": "2026-11-03",
+"h": "2b476168b96e61d0",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "hubs/holidays-observances/": {
-"h": "e0b27c76e6be4eeb",
-"mod": "2026-10-31",
+"h": "724bb0cbb67bae1d",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "hubs/money-benefits/": {
-"h": "da3cd6bc344a35ba",
-"mod": "2026-11-20",
+"h": "70051e480bdf399e",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "hubs/sports/": {
-"h": "8e819241cb7a92e0",
-"mod": "2026-11-03",
+"h": "0da4a219f3cfe941",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "hubs/thanksgiving-black-friday/": {
-"h": "d77248df47244a3a",
-"mod": "2026-10-30",
+"h": "2b60b67b040d9f09",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "image-policy/": {
-"h": "8ccead3de6f25ce3",
-"mod": "2026-11-19",
+"h": "94abdf8848bd8f1b",
+"mod": "2026-12-06",
 "pub": "2026-11-19"
 },
 "internet-culture/": {
-"h": "841652cb0bb377f1",
-"mod": "2026-10-17",
+"h": "c52afc52f3545210",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "memes-viral/": {
-"h": "e3dff7aa77e18302",
-"mod": "2026-10-18",
+"h": "af8e4c5a86499d90",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "memes-viral/tiktok-dances/": {
-"h": "8416cd8dec67ee77",
-"mod": "2026-10-21",
+"h": "bf497eea04a94948",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "money/": {
-"h": "9763e7aea5ccb105",
-"mod": "2026-11-19",
+"h": "06cc07dd9907c5e2",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "money/2027-tax-numbers/": {
-"h": "0f51ea67804c786b",
-"mod": "2026-11-20",
+"h": "3f9acae336278df2",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "money/2027-tax-numbers/2027-tax-brackets/": {
-"h": "7562419bae8183b9",
-"mod": "2026-11-20",
+"h": "3f34c056780031d9",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "money/2027-tax-numbers/401k-ira-limits-2027/": {
-"h": "05248f475b1c28f5",
-"mod": "2026-11-20",
+"h": "9f90e9cad9523880",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "money/2027-tax-numbers/gift-estate-tax-2027/": {
-"h": "c29f148ecfdaf1ca",
-"mod": "2026-11-20",
+"h": "74ea4cd321a18c8a",
+"mod": "2026-12-06",
 "pub": "2026-11-18"
 },
 "money/2027-tax-numbers/hsa-limits-2027/": {
-"h": "e1444ed92ac9eb0b",
-"mod": "2026-11-20",
+"h": "50eabbdcd4aabbfd",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "money/2027-tax-numbers/irs-mileage-rate-2027/": {
-"h": "8b000bddb581707c",
-"mod": "2026-11-20",
+"h": "d832b8550e622ffd",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "money/2027-tax-numbers/standard-deduction-2027/": {
-"h": "8b7db0284d369fdb",
-"mod": "2026-11-20",
+"h": "490df3a7694a2a5c",
+"mod": "2026-12-06",
 "pub": "2026-11-20"
 },
 "money/fafsa-deadlines/": {
-"h": "afcb8a0e1b244703",
-"mod": "2026-11-20",
+"h": "b492f65ebc68a2c9",
+"mod": "2026-12-06",
 "pub": "2026-11-19"
 },
 "money/gas-prices-2026/": {
-"h": "46d5bc3a6d5f125f",
-"mod": "2026-10-24",
+"h": "9ff8f7abd4760c90",
+"mod": "2026-12-06",
 "pub": "2026-10-17"
 },
 "money/holiday-gift-card-bonus-deals-2026/": {
-"h": "8df1f8fdc7dbf893",
-"mod": "2026-10-30",
+"h": "3e336753cd233b54",
+"mod": "2026-12-06",
 "pub": "2026-10-30"
 },
 "money/housing/": {
-"h": "59a3c4a4e42aefa5",
-"mod": "2026-10-24",
+"h": "aa8dca598d81890d",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "money/medicare-open-enrollment-2027/": {
-"h": "231675dc3d70f978",
-"mod": "2026-11-19",
+"h": "bde04c5e6bb11869",
+"mod": "2026-12-06",
 "pub": "2026-10-15"
 },
 "money/medicare-part-b-premium-2027/": {
-"h": "9da1df3b9c83cfe0",
-"mod": "2026-11-19",
+"h": "b992c346e60ad2a3",
+"mod": "2026-12-06",
 "pub": "2026-11-18"
+},
+"money/medicare-part-d-out-of-pocket-cap-2027/": {
+"h": "635fe54786d30c69",
+"mod": "2026-12-06",
+"pub": "2026-12-06"
 },
 "money/minimum-wage-2027/": {
 "h": "d1ae30dbccf20bda",
-"mod": "2026-11-19",
+"mod": "2026-12-06",
 "pub": "2026-10-19"
 },
 "money/minimum-wage-2027/california-minimum-wage-2027/": {
@@ -650,13 +675,13 @@
 "pub": "2026-10-19"
 },
 "money/open-enrollment-2027/": {
-"h": "76f2a187b976faf1",
-"mod": "2026-10-18",
+"h": "51b1072ca6c12fd4",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "money/retirement/": {
-"h": "cdd7bb8e97f7455e",
-"mod": "2026-11-19",
+"h": "62bb54e359e35220",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "money/social-security-2027/": {
@@ -665,23 +690,23 @@
 "pub": "2026-10-17"
 },
 "movies/": {
-"h": "482060e2688a3fde",
-"mod": "2026-10-30",
+"h": "71df50694a74d0d2",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "movies/box-office/": {
-"h": "ec4805168a7846cc",
-"mod": "2026-10-27",
+"h": "4110f1c99eef8fea",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "movies/clayface-2026/": {
-"h": "585c5bf78ebe7041",
-"mod": "2026-10-26",
+"h": "81a4802a35e0e1d3",
+"mod": "2026-12-06",
 "pub": "2026-10-20"
 },
 "movies/golden-globes-2027/": {
-"h": "3ad5e7d680b743cb",
-"mod": "2026-10-28",
+"h": "d53734d40bd3d2d9",
+"mod": "2026-12-06",
 "pub": "2026-10-28"
 },
 "movies/narnia-magicians-nephew-release-date/": {
@@ -690,53 +715,53 @@
 "pub": "2026-10-17"
 },
 "movies/street-fighter-2026/": {
-"h": "7e767362b10813d4",
-"mod": "2026-10-19",
+"h": "8429d6d50df6442b",
+"mod": "2026-12-06",
 "pub": "2026-10-15"
 },
 "movies/sunrise-on-the-reaping-guide/": {
-"h": "3d0386e23a0d77db",
-"mod": "2026-11-19",
+"h": "ec981593af0c807c",
+"mod": "2026-12-06",
 "pub": "2026-10-15"
 },
 "movies/sunrise-on-the-reaping-tickets-early-screenings/": {
-"h": "245e5cdf7dc0117b",
-"mod": "2026-10-30",
+"h": "d2b5ab05d6fc4b2c",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "movies/trailers-and-releases/": {
-"h": "f1ca04ad6222b327",
-"mod": "2026-10-27",
+"h": "9bc5d710cdd4d1df",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "movies/you-can-see-everything/": {
-"h": "fe56f03bdf515e36",
-"mod": "2026-10-27",
+"h": "3904e4a0147ba52c",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "music/": {
-"h": "47b861c8d5f81d4f",
-"mod": "2026-10-27",
+"h": "75d486019ccc0239",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "music/charts/": {
-"h": "2f309c13de3a8819",
-"mod": "2026-10-19",
+"h": "391e684e94cca15f",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "music/expectations-remix-rodrigo-roan/": {
-"h": "984cdf16d7b04759",
-"mod": "2026-10-18",
+"h": "eab0565639f73010",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "music/grammy-nominations-2027/": {
-"h": "e5ae9e274a58bd32",
-"mod": "2026-10-19",
+"h": "eee93f88d40828e8",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "music/spotify-wrapped-2026/": {
 "h": "c59269aef61154e6",
-"mod": "2026-11-19",
+"mod": "2026-12-06",
 "pub": "2026-10-19"
 },
 "music/spotify-wrapped-2026/apple-music-replay-2026/": {
@@ -755,18 +780,18 @@
 "pub": "2026-10-19"
 },
 "music/tate-mcrae-housewife/": {
-"h": "ed05873632054727",
-"mod": "2026-10-19",
+"h": "c80cfc588961730e",
+"mod": "2026-12-06",
 "pub": "2026-10-17"
 },
 "music/tiktok-sounds/": {
-"h": "ba4a652aad7173b2",
-"mod": "2026-10-17",
+"h": "9572bf5dd67bbedf",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "music/zach-bryan-2027-tour-tickets/": {
-"h": "49764e13e75f39e8",
-"mod": "2026-10-23",
+"h": "c676b1ab45b5f976",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "music/zach-bryan-2027-tour-tickets/atlanta-mercedes-benz-stadium/": {
@@ -860,278 +885,278 @@
 "pub": "2026-10-16"
 },
 "news/": {
-"h": "d6dd45c1292d643c",
-"mod": "2026-10-31",
+"h": "d335b9c9a023562a",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "news/november-2026-whats-coming/": {
-"h": "80e3b7d62d9cb3ae",
-"mod": "2026-10-31",
+"h": "1ca32fb9cf6065d7",
+"mod": "2026-12-06",
 "pub": "2026-10-31"
 },
 "pets/": {
-"h": "e9616a33cb0020b6",
-"mod": "2026-10-17",
+"h": "193f5afe0afb2e30",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "pets/cats/": {
-"h": "719007509575981e",
-"mod": "2026-10-27",
+"h": "1c4fd657da2868ce",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "politics/": {
-"h": "45aacd063ee25451",
-"mod": "2026-11-18",
+"h": "aab9b31cc2de0d6d",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "politics/congress/": {
-"h": "79bb259f1e405f85",
-"mod": "2026-10-27",
+"h": "09a6c5d5400d26d6",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "politics/early-voting-2026/": {
-"h": "9b63946cc842931b",
-"mod": "2026-10-31",
+"h": "353c28e1ba185371",
+"mod": "2026-12-06",
 "pub": "2026-10-20"
 },
 "politics/election-night-2026-how-to-watch/": {
-"h": "0def7700cbb9ac76",
-"mod": "2026-10-31",
+"h": "c631a16a07a7b341",
+"mod": "2026-12-06",
 "pub": "2026-10-31"
 },
 "politics/elections-2026/": {
-"h": "99c4028262211fed",
-"mod": "2026-11-18",
+"h": "217bfb6d6a1aa04d",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "politics/government-shutdown-deadline-2026/": {
-"h": "ad26d2397873a9af",
-"mod": "2026-11-18",
+"h": "54bc862f899d5012",
+"mod": "2026-12-06",
 "pub": "2026-10-20"
 },
 "politics/supreme-court/": {
-"h": "0f6263baf45c187e",
-"mod": "2026-10-27",
+"h": "b26b63e7c2bbd2c4",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "pop-culture/": {
-"h": "ebd588371e656c6c",
-"mod": "2026-10-31",
+"h": "66a2f1c156cc7acb",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "pop-culture/ball-drop-time-zones-2027/": {
-"h": "15577f4008a91f68",
-"mod": "2026-10-27",
+"h": "47137c3da0591445",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "pop-culture/halloween-costumes-2026/": {
-"h": "145632f2162673fe",
-"mod": "2026-10-31",
+"h": "c6760cac313d60cc",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "pop-culture/macys-thanksgiving-day-parade-2026/": {
-"h": "59dbef63e7c77b81",
-"mod": "2026-10-27",
+"h": "b5b8805d2d2e20e6",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "pop-culture/times-square-new-years-eve-2027/": {
-"h": "7d7a5ed858f5686b",
-"mod": "2026-10-27",
+"h": "cb24381d8c286c74",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "pop-culture/when-is-hanukkah-2026/": {
-"h": "9ee6edf38cdec783",
-"mod": "2026-10-26",
+"h": "ce68a1d33bd535a6",
+"mod": "2026-12-06",
 "pub": "2026-10-26"
 },
 "privacy/": {
-"h": "90676a88324077b3",
-"mod": "2026-10-27",
+"h": "d554870093d8de46",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "relationships/": {
-"h": "0c79c944ade22ede",
-"mod": "2026-10-23",
+"h": "f00527ab9a1d7da2",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "relationships/dating-apps/": {
-"h": "c5a7c5908e28d5ac",
-"mod": "2026-10-23",
+"h": "c3935855147a21e8",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "science/": {
-"h": "ea38d95b189b5c82",
-"mod": "2026-10-26",
+"h": "9db6867639aa49e7",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "science/daylight-saving-time-ends-2026/": {
-"h": "54fb8ff688a86b0c",
-"mod": "2026-10-26",
+"h": "365f546c1c9e6297",
+"mod": "2026-12-06",
 "pub": "2026-10-26"
 },
 "science/mmx-phobos-mission/": {
-"h": "48789c0ab3f615b3",
-"mod": "2026-10-21",
+"h": "62596ed4a5e7084c",
+"mod": "2026-12-06",
 "pub": "2026-10-21"
 },
 "search/": {
-"h": "709da12633fa4e57",
-"mod": "2026-10-18",
+"h": "9637a32b0d8636e3",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "shopping/": {
-"h": "7ac0880a9c8a4f88",
-"mod": "2026-10-30",
+"h": "6bc3e1bb3fe55e50",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "shopping/thanksgiving-black-friday-store-hours-2026/": {
-"h": "b0a1719683a4fc45",
-"mod": "2026-10-30",
+"h": "f0ec7278f4bb3def",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "shopping/thanksgiving-dinner-deals-2026/": {
-"h": "212fe06dee867e07",
-"mod": "2026-11-19",
+"h": "28054464802eca9e",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "shopping/veterans-day-free-meals-deals-2026/": {
-"h": "95a247aca8133863",
-"mod": "2026-11-19",
+"h": "0b6738cfeff1b082",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "shopping/walmart-holiday-meal-basket-2026/": {
-"h": "b1c213c8e6acffff",
-"mod": "2026-10-31",
+"h": "a25168ee9ed2268b",
+"mod": "2026-12-06",
 "pub": "2026-10-30"
 },
 "sports/": {
-"h": "fdd5e9731aae8e11",
-"mod": "2026-11-03",
+"h": "32e6e7958916a609",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "sports/alcs-2026-rays-guardians/": {
-"h": "4181d096a8d1edec",
-"mod": "2026-10-30",
+"h": "edcface8afb54c53",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "sports/brewers-world-series-champions-2026/": {
-"h": "432c30e81d60c58a",
-"mod": "2026-10-31",
+"h": "038f7383d4de97ac",
+"mod": "2026-12-06",
 "pub": "2026-10-30"
 },
 "sports/mlb-nlcs-dodgers-brewers/": {
-"h": "c08c09a56df8c7e7",
-"mod": "2026-10-20",
+"h": "eb758853281d8a99",
+"mod": "2026-12-06",
 "pub": "2026-10-15"
 },
 "sports/mlb-postseason/": {
-"h": "9ef1a7c7d70ae118",
-"mod": "2026-10-31",
+"h": "b7fe2ee33c843d44",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "sports/nascar-championship-homestead-2026/": {
-"h": "821c7991e700157f",
-"mod": "2026-11-03",
+"h": "af2f37e87b189eb9",
+"mod": "2026-12-06",
 "pub": "2026-11-03"
 },
 "sports/nba-cup-2026/": {
-"h": "5f4fdb5a34d827cb",
-"mod": "2026-10-16",
+"h": "801ef203eaf67013",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "sports/nba-cup-2026/final-hinkle-fieldhouse-tickets/": {
-"h": "30e2555d9404841c",
-"mod": "2026-10-16",
+"h": "b31e5fd8af99d6c0",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "sports/nba-where-to-watch-2026-27/": {
-"h": "131d62137ad478a0",
-"mod": "2026-10-14",
+"h": "abe064e9553e45fd",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "sports/nba/": {
-"h": "11980eee9985a98d",
-"mod": "2026-10-31",
+"h": "e57da8113a75edde",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "sports/nfl/": {
-"h": "39d71f73f06a6355",
-"mod": "2026-10-23",
+"h": "ad434c5e2e9211dd",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "sports/nhl-heritage-classic-2026/": {
-"h": "c2c8a11f86bcd775",
-"mod": "2026-10-30",
+"h": "8adc11e4ea5dbe10",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "sports/nhl-where-to-watch-2026-27/": {
-"h": "707659ac91bae469",
-"mod": "2026-10-14",
+"h": "94bb3a3ba83f1430",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "sports/wnba-finals-2026/": {
-"h": "8fd3552fb793ec8d",
-"mod": "2026-11-01",
+"h": "76e28d9d7e1c2f10",
+"mod": "2026-12-06",
 "pub": "2026-10-17"
 },
 "sports/wnba-finals-game-6-2026/": {
-"h": "dfcd3475619224f5",
-"mod": "2026-10-31",
+"h": "19365ca136509ffa",
+"mod": "2026-12-06",
 "pub": "2026-10-28"
 },
 "sports/wnba-finals-game-7-2026/": {
-"h": "49b7f2c7d5b872a9",
-"mod": "2026-11-01",
+"h": "e1548d297c78c66f",
+"mod": "2026-12-06",
 "pub": "2026-10-30"
 },
 "sports/world-series-2026/": {
-"h": "9a2f7b2b09055acc",
-"mod": "2026-10-31",
+"h": "674c6228e119ee57",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "sports/world-series-game-4-2026/": {
-"h": "233903a93b74cc4e",
-"mod": "2026-10-28",
+"h": "27ab8516cdeca2fd",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "sports/world-series-game-5-2026/": {
-"h": "9c46c1d60370664f",
-"mod": "2026-10-30",
+"h": "861283652ff5e7f8",
+"mod": "2026-12-06",
 "pub": "2026-10-28"
 },
 "tech-ai/": {
-"h": "ceae833cff6c7c53",
-"mod": "2026-10-23",
+"h": "ef9f173d6bb8156c",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "tech-ai/ai-models/": {
-"h": "f1f6bd1c4251a6af",
-"mod": "2026-10-21",
+"h": "aee7da220e0885f8",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "tech-ai/google-cloud-outage-revolut/": {
-"h": "72005d9e384d397b",
-"mod": "2026-10-23",
+"h": "8b995cbe5da76575",
+"mod": "2026-12-06",
 "pub": "2026-10-21"
 },
 "tech-ai/iphone-duo/": {
-"h": "0bb2c5a2236edbf1",
-"mod": "2026-10-23",
+"h": "3dfa3de948980ca6",
+"mod": "2026-12-06",
 "pub": "2026-10-19"
 },
 "tech-ai/open-source-models/": {
-"h": "4d83f0fedc95f2de",
-"mod": "2026-11-19",
+"h": "4938cd17d030d64b",
+"mod": "2026-12-06",
 "pub": "2026-10-15"
 },
 "tech-ai/openai-security-breach/": {
-"h": "62b5524cc73f292b",
-"mod": "2026-10-31",
+"h": "386189f8e980c7e1",
+"mod": "2026-12-06",
 "pub": "2026-10-21"
 },
 "tech-ai/php2shell-vulnerability/": {
-"h": "d340a02ca954788c",
-"mod": "2026-10-23",
+"h": "1aa4854ccf2ca64d",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "terms/": {
@@ -1140,13 +1165,13 @@
 "pub": "2026-10-14"
 },
 "travel/": {
-"h": "a1e770c1617869b7",
-"mod": "2026-10-21",
+"h": "9d9015425616a626",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "travel/boeing-737-max-10/": {
-"h": "782cddf9c0fd5126",
-"mod": "2026-10-28",
+"h": "5c873d18f5b011c2",
+"mod": "2026-12-06",
 "pub": "2026-10-21"
 },
 "trend-data/": {
@@ -1155,98 +1180,98 @@
 "pub": "2026-10-26"
 },
 "trending-hashtags/": {
-"h": "77a6e42dd317013a",
-"mod": "2026-10-31",
+"h": "48f1c8dddff7c67b",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "tv-streaming/": {
-"h": "93e76d9909c2a6e4",
-"mod": "2026-10-30",
+"h": "b4bf7f1ee34d9249",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "tv-streaming/crystal-lake-peacock/": {
-"h": "6a5d76511c7766a0",
-"mod": "2026-10-18",
+"h": "4d689e4315526c61",
+"mod": "2026-12-06",
 "pub": "2026-10-18"
 },
 "tv-streaming/hallmark-christmas-movies-2026-schedule/": {
-"h": "a9be2068916072bd",
-"mod": "2026-11-20",
+"h": "0694259839a1229c",
+"mod": "2026-12-06",
 "pub": "2026-10-26"
 },
 "tv-streaming/marvel/": {
-"h": "d4922bf1a57b6fe3",
-"mod": "2026-10-20",
+"h": "67e6345655f4da37",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "tv-streaming/new-years-rockin-eve-2027/": {
-"h": "81dd54d6a7230b08",
-"mod": "2026-11-19",
+"h": "f10c561e3cf2676f",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "tv-streaming/new-years-rockin-eve-2027/performers/": {
-"h": "f3eb76bba883d546",
-"mod": "2026-10-27",
+"h": "7c6a47d171fe8832",
+"mod": "2026-12-06",
 "pub": "2026-10-27"
 },
 "weather/": {
-"h": "b3861406a3229c31",
-"mod": "2026-10-24",
+"h": "1999b1986e47144d",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "weather/fall/": {
-"h": "8fc31ca0da9600fb",
-"mod": "2026-10-24",
+"h": "40acd2cbc23d9b5a",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "weather/four-corners-flooding-2026/": {
-"h": "ffa76bdf5bb55767",
-"mod": "2026-10-24",
+"h": "2ca327aadae7f9ac",
+"mod": "2026-12-06",
 "pub": "2026-10-24"
 },
 "weather/santa-ana-fire-watch/": {
-"h": "47227f2cac703579",
-"mod": "2026-10-18",
+"h": "3f1e1c65c5dd05b5",
+"mod": "2026-12-06",
 "pub": "2026-10-16"
 },
 "world/": {
-"h": "d663cf26e362aee2",
-"mod": "2026-11-18",
+"h": "e9537d6fa59d2cc5",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "world/brazil-runoff-2026/": {
-"h": "344342c894ed5edb",
-"mod": "2026-11-18",
+"h": "32870073c92e708a",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "world/ebola-outbreak-2026/": {
-"h": "a7b1655d8b076f8c",
-"mod": "2026-10-21",
+"h": "8052dc3f2cca21b5",
+"mod": "2026-12-06",
 "pub": "2026-10-19"
 },
 "world/jordan-karak-church-attack-2026/": {
-"h": "ddd4bbfedbfe210a",
-"mod": "2026-11-18",
+"h": "0765b1ed00a51bd1",
+"mod": "2026-12-06",
 "pub": "2026-10-25"
 },
 "world/middle-east/": {
-"h": "03c18ca3f089954e",
-"mod": "2026-10-27",
+"h": "a8d79cb3e3695ee6",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 },
 "world/nairobi-building-collapse-2026/": {
-"h": "e29393155eb55071",
-"mod": "2026-10-24",
+"h": "506f59a477755d73",
+"mod": "2026-12-06",
 "pub": "2026-10-24"
 },
 "world/tibet-earthquake-2026/": {
-"h": "4110ff62167538ec",
-"mod": "2026-10-23",
+"h": "a293dd418b72f029",
+"mod": "2026-12-06",
 "pub": "2026-10-23"
 },
 "world/ukraine-russia/": {
-"h": "315146abfa8fb224",
-"mod": "2026-11-18",
+"h": "4545ab0c953dcc22",
+"mod": "2026-12-06",
 "pub": "2026-10-14"
 }
 }

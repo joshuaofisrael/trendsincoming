@@ -40,5 +40,5 @@ article,.post,.entry{max-width:42rem}
 article p,.post p,.entry p,main.article p{line-height:1.7;max-width:68ch}
 footer{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
 footer a{margin-right:0}
-.card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:0 0 .5em}
+.card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:0 0 .5em}.bynote{background:#fff;border:2px solid var(--ink);border-radius:12px;padding:10px 12px}.desk-note{margin-top:8px}
 @media (max-width:640px){main{padding:14px 12px}.grid{grid-template-columns:1fr}.hero{padding:20px 16px;border-radius:18px}.nav{gap:8px;padding:8px 10px}}
