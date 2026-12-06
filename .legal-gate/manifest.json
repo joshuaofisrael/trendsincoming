@@ -27,7 +27,7 @@
     1,
     6
    ],
-   "sha256": "f217ceee5b56aaab93cece12f7e2a25f771f9ec52659f5d58729381e3e9f2a95",
+   "sha256": "61bc0c3b4877e67bb472ecd0f749a810386dbd43d0fd1ff744d7d548cf2eebd2",
    "status": "hold_high"
   }
  },
@@ -161,6 +161,7 @@
   "money/housing/",
   "money/medicare-open-enrollment-2027/",
   "money/medicare-part-b-premium-2027/",
+  "money/medicare-part-d-out-of-pocket-cap-2027/",
   "money/minimum-wage-2027/",
   "money/minimum-wage-2027/",
   "money/minimum-wage-2027/",

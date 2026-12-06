@@ -210,7 +210,7 @@ function ago(ms){var m=Math.round(ms/60000);if(m<1)return"just now";if(m<60)retu
 d.querySelectorAll("[data-updated]").forEach(function(e){e.textContent="Updated "+ago(now-Date.parse(e.dataset.updated))});
 var last=0;try{last=+ls.getItem("ti_last")||0;ls.setItem("ti_last",now)}catch(e){}
 d.querySelectorAll(".card[data-added]").forEach(function(c){if(last&&Date.parse(c.dataset.added)>last){var b=d.createElement("span");b.className="newb";b.textContent="NEW since your last visit";c.querySelector("h3").appendChild(b)}});
-function tick(){d.querySelectorAll("[data-countdown]").forEach(function(c){var t=Date.parse(c.dataset.countdown)-Date.now(),e=c.querySelector(".cdn");if(!e){e=d.createElement("span");e.className="cdn";c.querySelector("h3").after(e)}if(t<=0){e.textContent="🎉 It's here!";return}var D=Math.floor(t/864e5),H=Math.floor(t%864e5/36e5),M=Math.floor(t%36e5/6e4);e.textContent="⏳ "+D+"d "+H+"h "+M+"m to go"})}tick();setInterval(tick,30000);
+function tick(){d.querySelectorAll("[data-countdown]").forEach(function(c){var t=Date.parse(c.dataset.countdown)-Date.now(),e=c.querySelector(".cdn");if(!e){e=d.createElement("span");e.className="cdn";c.querySelector("h3").after(e)}if(t<=0){e.textContent="Event time has passed";return}var D=Math.floor(t/864e5),H=Math.floor(t%864e5/36e5),M=Math.floor(t%36e5/6e4);e.textContent="⏳ "+D+"d "+H+"h "+M+"m to go"})}tick();setInterval(tick,30000);
 var tk=d.querySelector(".tk");if(tk)tk.innerHTML+=tk.innerHTML;
 var V={};try{V=JSON.parse(ls.getItem("ti_votes")||"{}")}catch(e){}
 d.querySelectorAll(".card[data-id]").forEach(function(c){var id=c.dataset.id,w=d.createElement("div");w.className="hn";w.innerHTML='<button type="button" data-v="hot">🔥 Hot</button><button type="button" data-v="not">🧊 Not</button><span></span>';c.appendChild(w);
@@ -278,6 +278,7 @@ def sub_items(sb):
 PAGES=[]
 CD={"World Series: Rays vs. Brewers":"2026-10-23T20:00:00-04:00","WNBA Finals tied 1-1":"2026-10-21T20:00:00-04:00","Clayface hits theaters Friday":"2026-10-23T00:00:00-04:00","Modern Warfare 4 launches Friday":"2026-10-23T00:00:00-04:00","Pok\u00e9mon's 30th Celebration and Delta Reign":"2026-11-06T00:00:00-05:00","Halloween costume rankings are in":"2026-10-31T00:00:00-04:00","Earnings week: Netflix, Tesla, Meta":"2026-10-21T16:00:00-04:00","iPhone Duo arrives Friday":"2026-10-23T00:00:00-04:00","Medicare open enrollment is open":"2026-12-07T23:59:00-05:00","Midterms: 13 days out":"2026-11-03T06:00:00-05:00","Shutdown watch: the real deadline is Dec 11":"2026-12-12T00:01:00-05:00","Flu shot: aim for end of October":"2026-11-01T00:00:00-04:00","Zelda 40th Anniversary Switch 2":"2026-10-29T00:00:00-04:00","Ocarina of Time remake":"2026-11-05T00:00:00-05:00","GTA VI":"2026-11-19T00:00:00-05:00","Grammy nominations":"2026-11-16T00:00:00-05:00","Wingstop x Sour Patch Kids wings":"2026-10-27T00:00:00-04:00","Helluva Boss S3 (and Stolas)":"2026-10-28T00:00:00-04:00","Open enrollment 2027":"2026-11-01T00:00:00-04:00","Narnia: The Magician's Nephew trailer":"2027-02-12T00:00:00-05:00"}
 UPDISO="2026-10-31T09:00:00+00:00"
+OPEN_TITLES=set(); ARCH_TITLES=set(); OPEN_END={}; POST_KIND={}; PRETTY=""; HOMEBLURB=TAG
 import hashlib
 def tid(t): return hashlib.md5(t[1].encode()).hexdigest()[:8]
 def related(path,r,cat=None):
@@ -384,6 +385,10 @@ def _gate_T():
 def _thin(p):
     # AdSense prune 2026-11-03: templated near-duplicate ticket city pages + thanks page
     return p.startswith('contact/thanks') or (p.startswith('music/zach-bryan-2027-tour-tickets/') and p.replace('index.html','').strip('/')!='music/zach-bryan-2027-tour-tickets')
+def _hide(p):
+    # Rolling news and sports hubs cannot be kept current, so they stay out of the index.
+    k=p.replace("index.html","").strip("/")
+    return _thin(p) or k in ("news","sports")
 def page(path,title,desc,body,ld=None,home=False,article=True,cat=None,rel=True):
     _gate_T()
     url=B+"/"+path.replace("index.html","")
@@ -403,8 +408,8 @@ def page(path,title,desc,body,ld=None,home=False,article=True,cat=None,rel=True)
     body=inject_photo(body,k,cat,home,"../"*path.count("/"))
     lds=[]
     if home:
-        lds.append({"@context":"https://schema.org","@type":"Organization","@id":B+"/#org","name":"Trends Incoming","url":B+"/","logo":{"@type":"ImageObject","url":B+"/og/logo.png","width":512,"height":512},"image":B+"/og/default.png","description":TAG,"address":ADDR,"contactPoint":{"@type":"ContactPoint","email":EMAIL,"contactType":"customer support","url":B+"/contact/"},"publishingPrinciples":B+"/about/#editorial-policy","correctionsPolicy":B+"/about/#corrections"})
-        lds.append({"@context":"https://schema.org","@type":"WebSite","@id":B+"/#website","name":"Trends Incoming","description":TAG,"url":B+"/","inLanguage":"en-US","publisher":{"@id":B+"/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":B+"/search/?q={search_term_string}"},"query-input":"required name=search_term_string"}})
+        lds.append({"@context":"https://schema.org","@type":"Organization","@id":B+"/#org","name":"Trends Incoming","url":B+"/","logo":{"@type":"ImageObject","url":B+"/og/logo.png","width":512,"height":512},"image":B+"/og/default.png","description":HOMEBLURB,"address":ADDR,"contactPoint":{"@type":"ContactPoint","email":EMAIL,"contactType":"customer support","url":B+"/contact/"},"publishingPrinciples":B+"/about/#editorial-policy","correctionsPolicy":B+"/about/#corrections"})
+        lds.append({"@context":"https://schema.org","@type":"WebSite","@id":B+"/#website","name":"Trends Incoming","description":HOMEBLURB,"url":B+"/","inLanguage":"en-US","publisher":{"@id":B+"/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":B+"/search/?q={search_term_string}"},"query-input":"required name=search_term_string"}})
     if ld: lds+=ld if isinstance(ld,list) else [ld]
     lds=[x for x in evprune(lds) if not _notev(x)]
     evfix(lds); evpage(lds,url,ogimg(k,cat,home))
@@ -415,18 +420,18 @@ def page(path,title,desc,body,ld=None,home=False,article=True,cat=None,rel=True)
     if article and not home: lds.append({"@context":"https://schema.org","@type":"Article","headline":title,"description":desc,"datePublished":dp,"dateModified":dm,"mainEntityOfPage":url,"image":ogimg(k,cat,home),"author":{"@type":"Organization","name":"The Trends Incoming team","url":B+"/about/"},"publisher":pub})
     gv=('<meta name="google-site-verification" content="Xsz9tsHeBE7D0xaGXOZcReX0k8j8tm1LpWoIaUujKdM" />\n<meta name="google-site-verification" content="ezBQqKRJO61dxr5XtfUeBwFylFtxGkBcroJzRxI8vds" />\n') if home else ''
     r="../"*path.count("/")
-    og=B+f"/og/{cat if cat in CN else 'default'}.png"; ogalt=f"Trends Incoming: {CN[cat][0]}" if cat in CN else "Trends Incoming: what's trending now"
+    og=B+f"/og/{cat if cat in CN else 'default'}.png"; ogalt=f"Trends Incoming: {CN[cat][0]}" if cat in CN else "Trends Incoming"
     og=ogimg(k,cat,home); _p=photo_for(k,cat,home)
     if _p: ogalt=_p[1]
-    upiso=UPDISO if (home or dm==UPD) else dm+"T12:00:00Z"
+    upiso=(dm+"T12:00:00Z") if (home and dm!=UPD) else (UPDISO if (home or dm==UPD) else dm+"T12:00:00Z")
     nav="".join(f'<a class="l" href="{r}{c}/">{e} {n}</a>' for c,n,e in CATS if c not in ("news","gaming","politics","world"))
     h=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-{ADHEAD}{gv}<title>{esc(title if len(title)>50 else title+" | Trends Incoming")}</title><meta name="description" content="{esc(_mdesc(desc))}"><meta name="robots" content="{'noindex,follow' if _thin(path) else 'index,follow,max-image-preview:large'}">
+{ADHEAD}{gv}<title>{esc(title if len(title)>50 else title+" | Trends Incoming")}</title><meta name="description" content="{esc(_mdesc(desc))}"><meta name="robots" content="{'noindex,follow' if _hide(path) else 'index,follow,max-image-preview:large'}">
 <link rel="canonical" href="{url}"><meta property="og:site_name" content="Trends Incoming"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}"><meta property="og:type" content="{'website' if home else 'article'}"><meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(ogalt)}">{'' if home else f'<meta property="article:published_time" content="{dp}"><meta property="article:modified_time" content="{dm}">'}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og}">
 <link rel="icon" href="{r}og/logo.png"><link rel="stylesheet" href="{r}style.css"><link rel="alternate" type="application/rss+xml" title="Trends Incoming" href="{B}/feed.xml">{''.join('<script type="application/ld+json">'+json.dumps(x)+'</script>' for x in lds)}</head><body>
 <header><nav class="nav"><a class="logo" href="{r}">⚡ Trends Incoming</a><a class="l hot" href="{r}trend-data/">📊 Trend Data</a><a class="l hot" href="{r}search/">🔎 Search</a><a class="l hot" href="{r}blog/">✍️ Blog</a><a class="l hot" href="{r}news/">🗞️ News</a><a class="l hot" href="{r}politics/">🏛️ Politics</a><a class="l hot" href="{r}world/">🌍 World</a><a class="l hot" href="{r}gaming/">🎮 Games</a><a class="l" href="{r}trending-hashtags/"># Hashtags</a><a class="l" href="{r}finance/trending-stocks/">$ Stocks</a>{nav}</nav></header>
 {hubbar(r)}<div class="ticker" aria-label="Trending now"><div class="tk">{"".join(f'<a href="{r}{t[0]}/">🔥 {esc(t[1])}</a>' for t in T)}</div></div>
-<main>{pnote(k)}<p class="stamp">⏱️ <time datetime="{dm if not home else UPDISO}" data-updated="{upiso}">Updated {dm}</time>{'' if home or dp==dm else f' · <span class="by">First published {dp}</span>'}</p>{body}{share(url,title)}{related(path,r,cat) if rel else ""}</main><footer>
+<main>{pnote(k)}<p class="stamp">⏱️ <time datetime="{upiso if home else dm}" data-updated="{upiso}">Updated {dm}</time>{'' if home or dp==dm else f' · <span class="by">First published {dp}</span>'}</p>{body}{share(url,title)}{related(path,r,cat) if rel else ""}</main><footer>
 <p class="fnote">For information and entertainment only, not financial, tax, legal, medical or other professional advice. Predictions are not guarantees. We may show ads and may earn commissions from affiliate links, which never influence our reporting. See our <a href="{r}terms/">Terms</a> and <a href="{r}advertising-disclosure/">disclosure</a>.</p>
 <a href="{r}about/">About</a><a href="{r}trend-data/">Trend Data</a><a href="{r}contact/">Contact</a><a href="{r}about/#editorial-policy">Editorial policy</a><a href="{r}image-policy/">Image policy</a><a href="{r}corrections/">Corrections</a><a href="{r}search/">Search</a><a href="{r}terms/">Terms</a><a href="{r}privacy/">Privacy</a><a href="{r}disclaimer/">Disclaimer</a><a href="{r}copyright/">Copyright &amp; DMCA</a><a href="{r}advertising-disclosure/">Ads &amp; affiliate disclosure</a><a href="{r}trending-hashtags/">Hashtags</a><a href="{r}finance/trending-stocks/">Stocks</a><a href="#cookies" data-consent-open>Cookie settings</a></footer><script src="{r}app.js" defer></script>{BEACON}</body></html>"""
     h=unlink_held(h)  # legal gate: also drop template cards, hub lists and related links that point at held items
@@ -438,8 +443,12 @@ def card(t,r):
     pm={p[5]:p[0] for p in POSTS}
     L=(f'<a class="in" href="{r}blog/{pm[ti]}/">Read the explainer →</a>' if ti in pm else "")+(f'<a class="in" href="{r}{inn}">Our guide →</a>' if inn else "")+"".join(f'<a href="{u}" {EXT}>{esc(l)}</a>' for l,u in srcs)+"".join(f'<a class="s" href="{u}" {EXT}>{l}</a>' for l,u in soc(tag)[:4])
     n,e=CN[c]
-    cd=f' data-countdown="{CD[ti]}"' if ti in CD else ""
-    return f'<div class="card" data-id="{tid(t)}" data-added="{UPDISO}"{cd}><span class="pill">{esc(when)}</span><a class="cat" href="{r}{c}/">{e} {n}</a><h3>{esc(ti)}</h3><p>{esc(take)}</p><div class="links">{L}</div></div>'
+    cd=f' data-countdown="{CD[ti]}"' if ti in CD and ti in OPEN_TITLES else ""
+    note=""
+    if ti in ARCH_TITLES: note+='<p class="by">Event time has passed.</p>'
+    elif ti in OPEN_END: note+=f'<p class="by">Recorded through {esc(OPEN_END[ti])}. Not rechecked on {esc(PRETTY)}.</p>'
+    if srcs: note+=f'<p class="by">Source: {esc(srcs[0][0])}.</p>'
+    return f'<div class="card" data-id="{tid(t)}" data-added="{UPDISO}"{cd}><span class="pill">{esc(when)}</span><a class="cat" href="{r}{c}/">{e} {n}</a><h3>{esc(ti)}</h3><p>{esc(take)}</p>{note}<div class="links">{L}</div></div>'
 def srclist(s): return '<h2>Sources</h2><ul class="src">'+"".join(f'<li><a href="{u}" rel="noopener" target="_blank">{esc(t)}</a></li>' for t,u in s)+f'</ul><p class="by">{BY} · Fact-checked {UPD}. Dates change, so double-check with the official source.</p>'
 exec(open('hubs.py').read())
 for _h in [h for h in HUBMAP if h in HELD]: del HUBMAP[_h]
@@ -582,6 +591,8 @@ exec(open('extras_medicare_partb_1118.py').read())
 exec(open('extras_seo_1119.py').read())
 exec(open('extras_rejected.py').read())
 exec(open('extras_partd_1121.py').read())
+exec(open('freshness.py').read())
+apply_freshness()
 # ---- legal gate: trend cards, subtopic pages and blog posts (held items leave T/SUBS/POSTS, so they drop out of cards, nav, blog index, feed, search and llms.txt)
 _gate_T()
 _keep=[]
@@ -603,15 +614,26 @@ POSTS.sort(key=lambda p: DATES.get(f"blog/{p[0]}/", {}).get("pub") or DATES.get(
 NAVNAME={"alaska-senate-certification-lawsuit":"Alaska Senate certification"}  # neutral hub label, so hub pages never carry review-item wording
 for c,n,e in CATS:
     items=[t for t in T if t[0]==c]
-    extra=('<p><a href="trending-stocks/">→ Today\'s trending stocks</a></p>'+DISC if c=="finance" else "")+('<p class="warn">Strictly nonpartisan: we link sourced facts, represent both sides fairly and never endorse candidates or parties.</p>' if c=="politics" else "")
+    extra=('<p><a href="trending-stocks/">→ Stocks snapshot</a></p>'+DISC if c=="finance" else "")+('<p class="warn">Strictly nonpartisan: we link sourced facts, represent both sides fairly and never endorse candidates or parties.</p>' if c=="politics" else "")
     subs=[sb for sb in SUBS if sb[0]==c]
     if c=="movies": extra+=REAPLINK.replace("{r}","../")+NNLINK.replace("{r}","../")
     if c=="money": extra+=MWLINK.replace("{r}","../")+SSLINK.replace("{r}","../")+TAXLINK.replace("{r}","../")+PDLINK.replace("{r}","../")
     if c=="music": extra+=WRAPLINK.replace("{r}","../")+ZBLINK.replace("{r}","../")
-    if c=="sports": extra+=NCLINK.replace("{r}","../")
     extra+=HUBX.get(c,"").replace("{r}","../")
     if subs: extra+='<div class="cats">'+"".join(f'<a href="{sb[1]}/">📂 {esc(NAVNAME.get(sb[1],sb[2]))}</a>' for sb in subs)+'</div>'
-    page(f"{c}/index.html",f"{n}: what's trending now",f"{n} trends, hand-picked by Trends Incoming, {TAG.lower()}. Why each one is trending, with links to dig in.",f'<h1>{e} {n}</h1><p class="by">Hand-picked by The Trends Incoming team · updated {UPD}</p>{extra}<div class="grid">'+"".join(card(t,"../") for t in items)+'</div><h2>More categories</h2><div class="cats">'+"".join(f'<a href="../{k}/">{ee} {nn}</a>' for k,nn,ee in CATS if k!=c)+'</div>',article=False,cat=c,ld={"@context":"https://schema.org","@type":"CollectionPage","name":n,"publisher":pub})
+    open_items=[t for t in items if t[1] in OPEN_TITLES]
+    arch_items=[t for t in items if t[1] in ARCH_TITLES]
+    back_items=[t for t in items if t[1] not in OPEN_TITLES and t[1] not in ARCH_TITLES]
+    grids="".join((f'<h2>Recorded window still open</h2><p class="by">Recorded end time is still ahead of {PRETTY}. The source on the card was not opened again on that date.</p><div class="grid">'+"".join(card(t,"../") for t in open_items)+'</div>' if open_items else "")+(f'<h2>Dated recaps</h2><div class="grid">'+"".join(card(t,"../") for t in arch_items)+'</div>' if arch_items else "")+(f'<h2>Background notes</h2><div class="grid">'+"".join(card(t,"../") for t in back_items)+'</div>' if back_items else ""))
+    if c in ("news","sports"):
+        ctitle=f"{n} archive, assembled {PRETTY}"
+        cdesc=f"Dated {n.lower()} notes from Trends Incoming. This page is not a live feed. Passed events are labeled as recaps, with the original source on each card."
+        cbody=f'<h1>{e} {n} archive</h1><p class="warn"><b>Dated archive.</b> Assembled {PRETTY}. This page is not a live feed and it is not indexed. Cards that said today or tonight are recaps once the event time passes. Sources were not opened again on {PRETTY}.</p>{extra}{grids}<h2>More categories</h2><div class="cats">'+"".join(f'<a href="../{k}/">{ee} {nn}</a>' for k,nn,ee in CATS if k!=c)+'</div>'
+    else:
+        ctitle=f"{n}: dated notes"
+        cdesc=f"{n} notes from Trends Incoming, with a source and a date on each card. Passed events are labeled as recaps."
+        cbody=f'<h1>{e} {n}</h1><p class="by">The Trends Incoming team · assembled {PRETTY}. These are dated notes, not a live feed.</p>{extra}{grids}<h2>More categories</h2><div class="cats">'+"".join(f'<a href="../{k}/">{ee} {nn}</a>' for k,nn,ee in CATS if k!=c)+'</div>'
+    page(f"{c}/index.html",ctitle,cdesc,cbody,article=False,cat=c,ld={"@context":"https://schema.org","@type":"CollectionPage","name":n,"publisher":pub})
 for sb in SUBS:
     h,slug,ti,ex,kw,src=sb; n,e=CN[h]; it=sub_items(sb)
     page(f"{h}/{slug}/index.html",STITLE.get(slug,f"{ti}: trends & explainer"),SDESC.get(slug,f"{ti} trends, curated by Trends Incoming. {ex}"),f'<p class="by"><a href="../">{e} {n}</a> › {esc(ti)}</p><h1>{esc(ti)}</h1><p class="by">{BY}</p><p>{esc(ex)}</p>'+('<div class="links">'+"".join(f'<a href="{u}" {EXT}>{esc(l)}</a>' for l,u in src)+'</div>' if src else "")+f'<h2>What\'s trending in {esc(ti)}</h2><div class="grid">'+"".join(card(t,"../../") for t in it)+'</div>'+SUBX.get(slug,"")+subdeep(slug)+(DISC if h in ("finance","business","money") else "")+('<p class="warn">We cover politics neutrally: sourced facts, both sides represented, and no endorsements. Polls are snapshots, not predictions.</p>' if h=="politics" else ""),cat=h,ld=[{"@context":"https://schema.org","@type":"CollectionPage","name":ti,"isPartOf":B+f"/{h}/","publisher":pub}]+subld(h,slug,ti))
@@ -628,26 +650,44 @@ for slug,ti,desc,hub,sub,tt,tag,src,body in POSTS:
     isnews=slug in NEWSPOSTS
     if isnews: ld=ld+[{"@context":"https://schema.org","@type":"NewsArticle","headline":ti,"description":desc,"mainEntityOfPage":B+f"/blog/{slug}/","image":B+f"/og/{hub}.png","author":{"@type":"Organization","name":"The Trends Incoming team","url":B+"/about/"},"publisher":pub}]
     page(f"blog/{slug}/index.html",ti,desc,f'<article>{crumbs}<h1>{esc(ti)}</h1><p class="by">{BY} · Published {pdates(f'blog/{slug}/index.html')[0]}</p>{extra}{body}{fh}{follow}{trc}{srclist(src)}</article>',cat=hub,ld=ld,article=not isnews)
-page("blog/index.html","The Trends Incoming blog: explainers on what's trending","Explainers on the biggest trends right now, from GTA VI to the midterms, written by your trend curator.",'<h1>✍️ The blog</h1><p class="by">Explainers from The Trends Incoming team. What it is, why it\'s trending, and what\'s next.</p><div class="grid">'+"".join(f'<div class="card"><span class="pill">{CN[p[3]][1]} {CN[p[3]][0]}</span><h3><a href="{p[0]}/">{esc(p[1])}</a></h3><p>{esc(p[2])}</p><div class="links"><a class="in" href="{p[0]}/">Read →</a></div></div>' for p in POSTS)+'</div>',article=False,ld={"@context":"https://schema.org","@type":"Blog","name":"Trends Incoming blog","publisher":pub})
+def _blog_when(slug):
+    pub,_mod=pdates(f"blog/{slug}/")
+    try:
+        y,m,d=pub.split("-"); return f"{int(d)} {MON[int(m)-1]} {y}"
+    except Exception:
+        return pub
+def _blog_card(p):
+    kind="Recap" if POST_KIND.get(p[0])=="recap" else CN[p[3]][0]
+    return f'<div class="card"><span class="pill">{esc(kind)}</span><p class="by">Published {_blog_when(p[0])}</p><h3><a href="{p[0]}/">{esc(p[1])}</a></h3><p>{esc(p[2])}</p><div class="links"><a class="in" href="{p[0]}/">Read →</a></div></div>'
+_leads=[p for p in POSTS if POST_KIND.get(p[0])!="recap"]
+_leads.sort(key=lambda p: 0 if p[5] in OPEN_TITLES else 1)
+_recaps=[p for p in POSTS if POST_KIND.get(p[0])=="recap"]
+page("blog/index.html","The Trends Incoming blog: dated explainers and recaps","Dated explainers from The Trends Incoming team, with past event posts labeled as recaps.",f'<h1>✍️ The blog</h1><p class="by">Explainers from The Trends Incoming team. Dated explainers are first. Past event posts are labeled recaps. Assembled {PRETTY}.</p><h2>Dated explainers</h2><div class="grid">'+"".join(_blog_card(p) for p in _leads)+'</div><h2>Past event recaps</h2><p class="by">These posts were written around an event. The event time has passed, so they read as recaps.</p><div class="grid">'+"".join(_blog_card(p) for p in _recaps)+'</div>',article=False,ld={"@context":"https://schema.org","@type":"Blog","name":"Trends Incoming blog","publisher":pub})
 # hashtags
 rows="".join(f'<div class="card"><h3>#{h}</h3><p>{esc(w)}</p><p class="by" style="font-size:.75rem">Seen on: {esc(s)}</p><div class="links">'+"".join(f'<a class="s" href="{u}" {EXT}>{l}</a>' for l,u in soc(h))+'</div></div>' for h,w,s in HASH)
-page("trending-hashtags/index.html","Trending hashtags right now (US)",f"Trending US hashtags, curated by Trends Incoming. One tap to TikTok, Instagram, X, YouTube, Threads and Facebook.",f'<h1># Trending hashtags</h1><p class="by">{BY} · Snapshot {ASOF}</p><p>Hand-picked from <a href="https://x.com/explore/tabs/trending" rel="nofollow noopener" target="_blank">X\'s US trends</a>, plus TikTok hashtag reports from <a href="https://www.socialpilot.co/blog/tiktok-trends" rel="noopener" target="_blank">SocialPilot</a> and <a href="https://newengen.com/insights/october-tiktok-trends/" rel="noopener" target="_blank">NewEngen</a>. Trends move fast. Tap a platform and see what\'s happening right now.</p><div class="grid">{rows}</div>')
+page("trending-hashtags/index.html",f"Hashtag snapshot, {ASOF}","A dated snapshot of hashtags Trends Incoming filed, with links out to each platform.",f'<h1># Hashtag snapshot</h1><p class="by">{BY} · Snapshot {ASOF}</p><p class="warn"><b>Dated snapshot.</b> This is not a live list. Lines that said today or tonight now read as notes from that snapshot. Assembled {PRETTY}.</p><p>Hand picked from <a href="https://x.com/explore/tabs/trending" rel="nofollow noopener" target="_blank">X US trends</a>, plus TikTok hashtag reports from <a href="https://www.socialpilot.co/blog/tiktok-trends" rel="noopener" target="_blank">SocialPilot</a> and <a href="https://newengen.com/insights/october-tiktok-trends/" rel="noopener" target="_blank">NewEngen</a>.</p><div class="grid">{rows}</div>')
 # stocks
 srows="".join(f'<tr><td><b>${s}</b><br>{esc(n)}</td><td>{esc(w)}<br><span class="src">Source: '+", ".join(f'<a href="{u}" rel="noopener" target="_blank">{esc(l)}</a>' for l,u in src)+f'</span></td><td class="links"><a href="https://finance.yahoo.com/quote/{s}/" {EXT}>Yahoo Finance</a><a class="s" href="https://x.com/search?q=%24{s}" {EXT}>${s} on X</a></td></tr>' for s,n,w,src in STOCKS)
-page("finance/trending-stocks/index.html","Trending stocks today: who's buzzing and why",f"US stocks people are talking about today and why, curated by Trends Incoming. Informational only, not financial advice.",f'<h1>📈 Trending stocks: who\'s buzzing</h1><p class="by">{BY} · As of {ASOF}. Covers moves reported Oct 29 and 30, per AP. Prices are not live; check the linked sources.</p>{DISC}<table><tr><th>Ticker</th><th>Why it\'s buzzing</th><th>Dig in</th></tr>{srows}</table><p class="src">Moves are reported by the linked sources and may be delayed. We list names because they\'re in the news, not because they\'re good or bad investments.</p>')
+page("finance/trending-stocks/index.html",f"Stocks snapshot, {ASOF}","A dated snapshot of stocks Trends Incoming filed. Informational only, not financial advice.",f'<h1>📈 Stocks snapshot</h1><p class="by">{BY} · Snapshot {ASOF}. Covers moves reported Oct 29 and 30, per AP. Prices are not live. This page is not a today list. Assembled {PRETTY}.</p>{DISC}<table><tr><th>Ticker</th><th>Why it was buzzing</th><th>Dig in</th></tr>{srows}</table><p class="src">Moves are reported by the linked sources and may be delayed. We list names because they were in the news, not because they are good or bad investments.</p>')
 # home
-HOME_FAQ=[("What is Trends Incoming?","Trends Incoming is a free US trend curator. Our team hand-picks what people are talking about in pop culture, music, games, sports, tech, food, money and more, explains why each trend is buzzing, and links to the sources so you can dig in."),
-("How often is Trends Incoming updated?","The homepage and trend cards are refreshed every day, and fast-moving stories such as live news events get extra updates during the day. Each page shows the date it was last updated."),
+HOME_FAQ=[("What is Trends Incoming?","Trends Incoming is a free US trend desk. The team files dated notes on pop culture, music, games, sports, tech, food, money and more, and links the source on each card."),
+("How often is Trends Incoming updated?","Each page shows when it was assembled. Cards that say today or tonight leave the front of the site once the event time passes, and they stay in the dated archive with the original source."),
 ("Where does Trends Incoming get its information?","We rely on verified sources such as official announcements, company newsrooms, government sites and established news outlets, and we link those sources on every trend card and guide."),
 ("How do I report a mistake?","Use our contact form and tell us which page and what looks wrong. We check the claim against the original source and fix confirmed errors quickly. Our corrections policy explains how this works."),
 ("How can I suggest a trend?","Send us a trend tip through the contact form with a link to where you saw it. If it checks out and people are searching for it, we may add it to the site.")]
 HOME_FAQ_HTML='<section id="faq" class="home-faq"><h2>❓ Frequently asked questions</h2>'+"".join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q,a in HOME_FAQ)+'<p class="by"><a href="contact/">Contact us</a> · <a href="corrections/">Corrections policy</a> · <a href="about/">About Trends Incoming</a></p></section>'
-picks=[t for t in T if t[7]]
-home=f'''<section class="hero"><p>⚡ {TAG}</p><h1>Catch it before your group chat does.</h1><p>{len(T)}+ hand-picked trends across {len(CATS)} categories. Why each one is buzzing, plus links to dig in.</p></section>
-{WRAPLINK.replace("{r}","")}{MWLINK.replace("{r}","")}{ZBLINK.replace("{r}","")}{NCLINK.replace("{r}","")}{SSLINK.replace("{r}","")}{TAXLINK.replace("{r}","")}{REAPLINK.replace("{r}","")}{NNLINK.replace("{r}","")}<h2>🎯 Curator's picks</h2><div class="grid picks">{"".join(card(t,"") for t in picks)}</div>
-<section id="quiz" class="quiz" hidden><h2>🧠 Guess the trend</h2><p class="q"></p><div class="opts"></div><p class="res"></p></section><h2>Jump to a vibe</h2><div class="cats"><a href="trending-hashtags/"># Trending hashtags</a><a href="finance/trending-stocks/">$ Trending stocks</a>{"".join(f'<a href="{c}/">{e} {n}</a>' for c,n,e in CATS)}</div>
-<h2>🔥 Everything trending right now</h2><p class="by">Vote 🔥 Hot or 🧊 Not on any card. Your votes stay on your device.</p><p class="by">Hand-picked by The Trends Incoming team · updated {UPD}</p><div class="grid">{"".join(card(t,"") for t in T if not t[7])}</div>'''
-page("index.html","Trends Incoming: your curator for what's trending right now",f"{TAG}. Hand-picked US trends in pop culture, music, games, sports, tech, food, memes and more, with why each one's buzzing and links to dig in.",home+HOME_FAQ_HTML,home=True,ld=[{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":t[1]} for i,t in enumerate(T)]},{"@context":"https://schema.org","@type":"FAQPage","@id":B+"/#faq","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in HOME_FAQ]}])
+_open=[t for t in T if t[1] in OPEN_TITLES]
+_arch=[t for t in T if t[1] in ARCH_TITLES]
+_back=[t for t in T if t[1] not in OPEN_TITLES and t[1] not in ARCH_TITLES]
+def _homegrid(items):
+    return "".join(card(t,"") for t in items) or "<p>None filed.</p>"
+HOMEBLURB=f"Dated trend notes from Trends Incoming, assembled {PRETTY}. Each card names a source. Today and tonight wording leaves the front once the event time passes."
+home=f'''<section class="hero"><p>Dated notes from Trends Incoming</p><h1>What we filed, with the source and the date.</h1><p>Assembled {PRETTY}. This page is not a live feed. A card leaves the front once its recorded event time passes. No new trend items were added in this pass.</p></section>
+<h2>🎯 Curator file: recorded window still open</h2><p class="by">{len(_open)} cards still have a recorded end time after {PRETTY}. The source on each card is the one already cited. Those sources were not opened again on {PRETTY}.</p><div class="grid picks">{_homegrid(_open)}</div>
+<h2>Dated recaps</h2><p class="by">The event time has passed. Wording that said today or tonight now reads as a recap. The original wording is kept in the archive.</p><div class="grid">{_homegrid(_arch)}</div>
+<h2>Background notes</h2><p class="by">No event clock is filed for these cards. They are not a live feed.</p><div class="grid">{_homegrid(_back)}</div>
+<h2>Jump to a topic</h2><div class="cats"><a href="trending-hashtags/"># Hashtag snapshot</a><a href="finance/trending-stocks/">$ Stocks snapshot</a>{"".join(f'<a href="{c}/">{e} {n}</a>' for c,n,e in CATS)}</div>'''
+page("index.html","Trends Incoming: dated trend notes with sources",HOMEBLURB,home+HOME_FAQ_HTML,home=True,ld=[{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":t[1]} for i,t in enumerate(T)]},{"@context":"https://schema.org","@type":"FAQPage","@id":B+"/#faq","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in HOME_FAQ]}])
 TERMS_HTML=f"""<p class="by">Last updated 23 October 2026.</p>
 <p>These Terms of Use and Disclaimer ("Terms") govern your use of Trends Incoming at trendsincoming.com (the "Site"), which is owned and operated by {LLC}, a Florida limited liability company ("we", "us"). By using the Site you agree to these Terms. If you do not agree, please do not use the Site. See also our <a href="../privacy/">Privacy Policy</a>, <a href="../disclaimer/">Disclaimer</a>, <a href="../copyright/">Copyright and DMCA</a>, <a href="../corrections/">Corrections Policy</a> and <a href="../advertising-disclosure/">Advertising and Affiliate Disclosure</a>.</p>
 <h2 id="info-only">1. Information and entertainment only</h2><p>Everything on the Site is provided for general information and entertainment only. It is not professional advice of any kind, including financial, investment, legal, tax, medical, health, insurance or political advice, and it does not create any advisory, professional or fiduciary relationship. Pages about stocks, earnings, taxes, benefits, Medicare, enrollment or the economy are not investment advice and are not a recommendation or solicitation to buy or sell any security or to take any financial action. Always verify with the official source and consult a qualified professional before you act.</p>
@@ -788,7 +828,8 @@ open("feed.xml","w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss versio
 os.makedirs("games",exist_ok=True)
 open("games/index.html","w").write(f'<!doctype html><html lang="en"><head><meta charset="utf-8">'+ADHEAD+f'<title>Games | Trends Incoming</title><link rel="canonical" href="{B}/gaming/"><meta http-equiv="refresh" content="0; url=/gaming/"><meta name="robots" content="noindex,follow"></head><body><p>Games moved to <a href="/gaming/">/gaming/</a>.</p>'+BEACON+'</body></html>')
 open("robots.txt","w").write("".join(f"User-agent: {a}\nAllow: /\n\n" for a in ["*","GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-Web","anthropic-ai","CCBot","Google-Extended","Googlebot","Bingbot","PerplexityBot","Perplexity-User","Bytespider","Applebot","Applebot-Extended","Amazonbot","meta-externalagent","DuckAssistBot","cohere-ai","YouBot","xAI-Bot"])+f"Sitemap: {B}/sitemap.xml\n")
-open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{u}</loc><lastmod>{DATES.get(u.replace(B+"/",""),{}).get("mod",UPD)}</lastmod></url>\n" for u in dict.fromkeys(PAGES) if not _thin(u.replace(B+'/','')))+"</urlset>\n")
+stamp_guides(); refresh_tickers()
+open("sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{u}</loc><lastmod>{DATES.get(u.replace(B+"/",""),{}).get("mod",UPD)}</lastmod></url>\n" for u in dict.fromkeys(PAGES) if not _hide(u.replace(B+'/','')))+"</urlset>\n")
 open("llms.txt","w").write(f"# Trends Incoming\n\n> {TAG}. Hand-picked US trends with why each is trending and links to sources.\n\n## Key pages\n"+"".join(f"- [{u.replace(B,'') or '/'}]({u})\n" for u in PAGES)+"\n## Blog explainers\n"+"".join(f"- [{p[1]}]({B}/blog/{p[0]}/): {p[2]}\n" for p in POSTS)+"\n## Trends (as of "+UPD+")\n"+"".join(f"- {t[1]}: {t[2]} Source: {t[4][0][1]}\n" for t in T))
 open(f"{KEY}.txt","w").write(KEY); open(".nojekyll","w").write("")
 open("404.html","w").write('<!doctype html><html lang="en"><head><meta charset="utf-8">'+ADHEAD+'<meta name="viewport" content="width=device-width,initial-scale=1"><title>Not found | Trends Incoming</title><link rel="stylesheet" href="/style.css"></head><body><main><h1>404: this trend already passed 😅</h1><p><a href="/">Back to what\'s trending →</a></p></main><footer><a href="/about/">About</a><a href="/trend-data/">Trend Data</a><a href="/contact/">Contact</a><a href="/image-policy/">Image policy</a><a href="/corrections/">Corrections</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/disclaimer/">Disclaimer</a><a href="/copyright/">Copyright &amp; DMCA</a><a href="/advertising-disclosure/">Ads &amp; affiliate disclosure</a><a href="#cookies" data-consent-open>Cookie settings</a></footer>'+BEACON+'</body></html>')

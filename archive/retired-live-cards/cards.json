@@ -1,0 +1,2293 @@
+{
+ "assembled": "6 Dec 2026",
+ "note": "Card wording before the freshness pass. Not a live feed.",
+ "cards": [
+  {
+   "category": "sports",
+   "title": "NASCAR title down to three",
+   "text": "Kyle Larson leads Christopher Bell by 67 points and Denny Hamlin by 70 going into Sunday's finale at Homestead (3 p.m. ET, NBC). Nine points clinches it for Larson.",
+   "pill": "Sun Nov 8",
+   "sources": [
+    {
+     "label": "NASCAR.com: The Chase Report after Martinsville (Nov 2)",
+     "url": "https://www.nascar.com/news-media/2026/11/02/the-chase-report-presented-by-mobil-1-where-we-stand-after-martinsville/"
+    },
+    {
+     "label": "Yahoo Sports: 13 drivers eliminated after Martinsville (Nov 2)",
+     "url": "https://sports.yahoo.com/articles/13-nascar-drivers-officially-eliminated-203018056.html"
+    }
+   ],
+   "path": "sports/nascar-championship-homestead-2026/"
+  },
+  {
+   "category": "celebrities",
+   "title": "Patrick Stewart dies at 86",
+   "text": "Sir Patrick Stewart, Captain Picard and Professor X, died at home in Los Angeles on Oct 28. Ian McKellen led the tributes. His life and roles.",
+   "pill": "This week",
+   "sources": [
+    {
+     "label": "AP News: Patrick Stewart dies at 86 (Oct 29)",
+     "url": "https://apnews.com/article/patrick-stewart-dies-8b38054ff74d4187a32158d78e345ad7"
+    },
+    {
+     "label": "BBC News: tributes pour in for Sir Patrick Stewart",
+     "url": "https://www.bbc.co.uk/news/articles/cm20v3029p5xo"
+    }
+   ],
+   "path": "celebrities/patrick-stewart-dies-86/"
+  },
+  {
+   "category": "pop-culture",
+   "title": "Happy Halloween",
+   "text": "It's Halloween, and it's a big night: WNBA Finals Game 7 tips at 8 p.m. ET, and clocks fall back an hour at 2 a.m. Sunday. See the year's top costumes and what's coming in November.",
+   "pill": "Today",
+   "sources": [
+    {
+     "label": "WNBA.com: Dream at Valkyries, Game 7 preview and game page",
+     "url": "https://www.wnba.com/game/atl-vs-gsv-1042600307"
+    },
+    {
+     "label": "NIST: Daylight saving time",
+     "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+    }
+   ],
+   "path": "pop-culture/halloween-costumes-2026/"
+  },
+  {
+   "category": "finance",
+   "title": "Tech sell-off: S&P's worst day since June",
+   "text": "The S&P 500 fell about 1.8% Friday, the Nasdaq 2.9%, and Intel plunged 28.6% on a weak forecast, per AP. AI spending worries drove it. Not financial advice.",
+   "pill": "Fri close",
+   "sources": [
+    {
+     "label": "AP via CBC News: Wall Street suffers worst day since June amid tech sell-off (Oct 30)",
+     "url": "https://www.cbc.ca/news/business/tech-stocks-markets-oct-30-9.7403226"
+    }
+   ],
+   "path": "finance/tech-stock-selloff-oct-30-2026/"
+  },
+  {
+   "category": "news",
+   "title": "November 2026: what's coming",
+   "text": "Fall back Sunday, Election Day Tuesday, Veterans Day Nov 11, GTA VI Nov 19, Hunger Games Nov 20, Thanksgiving Nov 26. Every date in one place.",
+   "pill": "Nov 1",
+   "sources": [
+    {
+     "label": "NIST: Daylight saving time",
+     "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+    },
+    {
+     "label": "USA.gov: when to vote, election dates by state",
+     "url": "https://www.usa.gov/when-to-vote"
+    }
+   ],
+   "path": "news/november-2026-whats-coming/"
+  },
+  {
+   "category": "shopping",
+   "title": "Walmart's $35 meal for 10",
+   "text": "Walmart's Holiday Meal Basket serves 10 for $35 ($3.50 each), Oct 28 to Dec 24, now the lowest total we've verified. The price assumes a 13.5 lb turkey.",
+   "pill": "$3.50 each",
+   "sources": [
+    {
+     "label": "Walmart: Holiday Meal Basket serves 10 for $35 (Oct 28, 2026)",
+     "url": "https://corporate.walmart.com/news/2026/10/walmart-holiday-meal-basket"
+    }
+   ],
+   "path": "shopping/walmart-holiday-meal-basket-2026/"
+  },
+  {
+   "category": "finance",
+   "title": "Anthropic files to go public",
+   "text": "Anthropic filed its S-1 on Oct 26 to list on Nasdaq as \"ANT.\" No price range yet. Revenue for the six months to June was $16.29B, CNBC says. Not financial advice.",
+   "pill": "IPO",
+   "sources": [
+    {
+     "label": "Anthropic: S-1 filed with the SEC",
+     "url": "https://www.anthropic.com/news/s1-sec"
+    },
+    {
+     "label": "SEC EDGAR: Anthropic PBC Form S-1",
+     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+    },
+    {
+     "label": "CNBC: Anthropic IPO filing and founder voting control",
+     "url": "https://www.cnbc.com/2026/10/26/anthropic-ipo-founder-voting-control.html"
+    },
+    {
+     "label": "CNBC: stock market Monday, Oct 26",
+     "url": "https://www.cnbc.com/2026/10/25/stock-market-today-live-updates.html"
+    }
+   ],
+   "path": "finance/anthropic-ipo-2026/"
+  },
+  {
+   "category": "movies",
+   "title": "Hunger Games tickets on sale now",
+   "text": "Sunrise on the Reaping tickets are on sale, including early screenings Nov 18 at 6 p.m. local in premium formats. Release is Fri Nov 20.",
+   "pill": "Nov 20",
+   "sources": [
+    {
+     "label": "Yahoo / Just Jared: tickets on sale Oct 28, early screenings Nov 18",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/hunger-games-sunrise-reaping-tickets-180732108.html"
+    },
+    {
+     "label": "Fandango: Sunrise on the Reaping",
+     "url": "https://www.fandango.com/the-hunger-games-sunrise-on-the-reaping-2026-240138/movie-overview"
+    }
+   ],
+   "path": "movies/sunrise-on-the-reaping-tickets-early-screenings/"
+  },
+  {
+   "category": "sports",
+   "title": "NBA Cup is underway",
+   "text": "Group Play is underway across November, and the final is Dec 11 at Hinkle Fieldhouse, per NBA.com.",
+   "pill": "Through Dec 11",
+   "sources": [
+    {
+     "label": "NBA.com: 2026-27 schedule and NBA Cup dates",
+     "url": "https://www.nba.com/news/2026-27-schedule-announced"
+    },
+    {
+     "label": "ESPN: NBA Cup 2026 format",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+    },
+    {
+     "label": "NBA.com: Emirates NBA Cup 2026 courts",
+     "url": "https://www.nba.com/news/emirates-nba-cup-2026-courts-all-30-teams"
+    }
+   ],
+   "path": "sports/nba-cup-2026/"
+  },
+  {
+   "category": "science",
+   "title": "Clocks fall back Sunday",
+   "text": "Daylight saving time ends Sun Nov 1 at 2 a.m. local. Hawaii and most of Arizona don't change. DST returns Mar 14, 2027.",
+   "pill": "Sun Nov 1",
+   "sources": [
+    {
+     "label": "NIST: Daylight saving time",
+     "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
+    },
+    {
+     "label": "timeanddate: US and Canada end DST on Nov 1, 2026",
+     "url": "https://www.timeanddate.com/news/time/usa-canada-end-dst-2026.html"
+    }
+   ],
+   "path": "science/daylight-saving-time-ends-2026/"
+  },
+  {
+   "category": "world",
+   "title": "Lula wins Brazil's runoff",
+   "text": "Lula 51.79%, Flavio Bolsonaro 48.21% with all votes counted, per the BBC. It's Lula's fourth term, starting Jan 5. Bolsonaro has not conceded and says he'll seek annulment.",
+   "pill": "Result",
+   "sources": [
+    {
+     "label": "BBC: Lula wins fourth term in Brazil",
+     "url": "https://www.bbc.com/news/articles/cmvg7p001qj9o"
+    },
+    {
+     "label": "TSE: official results",
+     "url": "https://resultados.tse.jus.br/"
+    }
+   ],
+   "path": "world/brazil-runoff-2026/"
+  },
+  {
+   "category": "world",
+   "title": "Student List wins in Serbia",
+   "text": "With 8,077 polling stations counted: Student List 52.54%, Vucic's list 39.29%, turnout 68.78%. Vucic conceded: \"It is clear that we have lost these elections.\"",
+   "pill": "Result",
+   "sources": [
+    {
+     "label": "The Guardian: Serbia election live, Vucic concedes",
+     "url": "https://www.theguardian.com/world/live/2026/oct/25/europe-serbia-elections-aleksander-vucic-student-list-protests-bulgaria-latest-news-updates"
+    },
+    {
+     "label": "Telegraf / Tanjug: Serbia vote count",
+     "url": "https://www.telegraf.rs/english/4421167-rik-based-on-8077-processed-polling-stations-student-list-received-5254-united-serbia-3929-of-votes"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "world",
+   "title": "Church attack in Jordan",
+   "text": "Gunmen attacked a funeral at a church in Karak governorate on Friday. 9 dead and about 40 wounded; officials call it terrorism and the attackers are still being sought.",
+   "pill": "Oct 23",
+   "sources": [
+    {
+     "label": "Al Jazeera / Reuters: King Abdullah orders firm response",
+     "url": "https://www.aljazeera.com/news/2026/10/24/jordans-king-abdullah-orders-firm-response-after-deadly-church-attack"
+    },
+    {
+     "label": "The Guardian: gunmen open fire at church funeral",
+     "url": "https://www.theguardian.com/world/2026/oct/24/seven-killed-and-40-injured-after-gunmen-open-fire-at-church-funeral-in-jordan"
+    }
+   ],
+   "path": "world/jordan-karak-church-attack-2026/"
+  },
+  {
+   "category": "world",
+   "title": "Houthi missiles target Saudi Arabia",
+   "text": "The coalition says it destroyed two ballistic missiles aimed at Taif and Yanbu. Two were killed in Dammam; several Houthi claims are unconfirmed.",
+   "pill": "Oct 24",
+   "sources": [
+    {
+     "label": "CNBC / Reuters: coalition intercepts Houthi missiles",
+     "url": "https://www.cnbc.com/2026/10/24/saudi-led-coalition-says-it-intercepted-houthi-ballistic-missiles-.html"
+    },
+    {
+     "label": "Anadolu: morning briefing, Oct 25",
+     "url": "https://aa.com.tr/en/world/morning-briefing-oct-25-2026/4099953"
+    }
+   ],
+   "path": "world/middle-east/"
+  },
+  {
+   "category": "weather",
+   "title": "Flash floods hit the Four Corners",
+   "text": "Mandatory evacuations in Pagosa Springs, helicopter rescues in Arizona and closed mountain passes in Colorado. The San Juan River crested just over 15 feet, and more rain is possible this weekend.",
+   "pill": "Oct 22 to 23",
+   "sources": [
+    {
+     "label": "Pagosa Springs Sun: river levels declining (Oct 23)",
+     "url": "https://www.pagosasun.com/stories/flooding-update-river-levels-declining-as-town-continues-emergency-response,157214"
+    },
+    {
+     "label": "Pagosa Springs Sun: mandatory evacuation order",
+     "url": "https://www.pagosasun.com/stories/mandatory-evacuation-order-issued-for-low-lying-flood-prone-areas-in-river-corridors,157093"
+    },
+    {
+     "label": "CDOT: flood road closures (Oct 23)",
+     "url": "https://www.codot.gov/news/2026/october-2026-news/flood-road-closures-southwest-south-central-colo"
+    }
+   ],
+   "path": "weather/four-corners-flooding-2026/"
+  },
+  {
+   "category": "world",
+   "title": "Building collapses in Nairobi",
+   "text": "A multistorey building under construction came down in Eastleigh on Friday. 67 workers are accounted for, but people in ground-floor shops were missing and rescuers reported contact with some trapped survivors.",
+   "pill": "Oct 23",
+   "sources": [
+    {
+     "label": "Al Jazeera / AP / AFP: building collapse in Nairobi",
+     "url": "https://www.aljazeera.com/news/2026/10/23/many-feared-trapped-after-multistorey-building-collapses-in-kenya"
+    },
+    {
+     "label": "AP: tall building in Nairobi collapses",
+     "url": "https://apnews.com/article/kenya-building-collapse-a7dcc0932437d79d52ea29aa860ec11e"
+    }
+   ],
+   "path": "world/nairobi-building-collapse-2026/"
+  },
+  {
+   "category": "tech-ai",
+   "title": "PHP2Shell: sites go dark to patch",
+   "text": "Two critical PHP flaws let attackers take over web servers without logging in. CISA says update to PHP 8.5.12, 8.4.27, 8.3.36 or 8.2.35 now, and parts of Wikipedia and several government sites went offline while patching.",
+   "pill": "Patch now",
+   "sources": [
+    {
+     "label": "CISA: critical PHP vulnerabilities require immediate patching (Oct 21)",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/10/21/critical-vulnerabilities-php-require-immediate-patching"
+    },
+    {
+     "label": "BBC News: websites go offline over PHP flaws",
+     "url": "https://www.bbc.com/news/articles/cmly0lg3w5x2o"
+    }
+   ],
+   "path": "tech-ai/php2shell-vulnerability/"
+  },
+  {
+   "category": "world",
+   "title": "7.0 earthquake strikes Tibet",
+   "text": "A magnitude 7.0 quake hit Nagqu late Thursday, killing at least 16 and collapsing hundreds of homes. More than 12,000 people were evacuated as rescuers worked at high altitude.",
+   "pill": "Oct 22",
+   "sources": [
+    {
+     "label": "NBC News / AP: 7.0 earthquake hits China's Tibet",
+     "url": "https://www.nbcnews.com/world/china/70-earthquake-hits-chinas-tibet-killing-16-injuring-32-rcna605100"
+    },
+    {
+     "label": "The Hindu: Tibet earthquake live updates",
+     "url": "https://www.thehindu.com/news/international/70-magnitude-earthquake-hit-chinas-tibet-region-killing-many/article71613335.ece"
+    }
+   ],
+   "path": "world/tibet-earthquake-2026/"
+  },
+  {
+   "category": "music",
+   "title": "Zach Bryan's EP debuts No. 2",
+   "text": "Young Manhood and Other Donatable Organs opened No. 1 on Top Country Albums and No. 2 on the Billboard 200 with 65,000 units, and \"Lies\" with Lana Del Rey debuted at No. 4 on the Hot 100, per Whiskey Riff. Stadium tour tickets are on sale now.",
+   "pill": "Charts",
+   "sources": [
+    {
+     "label": "Whiskey Riff: EP debuts No. 1 country, No. 2 Billboard 200",
+     "url": "https://www.whiskeyriff.com/2026/10/26/zach-bryans-young-manhood-and-other-donatable-organs-debuts-at-1-on-billboards-country-albums-chart-2-all-genre/"
+    }
+   ],
+   "path": "music/zach-bryan-2027-tour-tickets/"
+  },
+  {
+   "category": "music",
+   "title": "Spotify hits 306M paying subscribers",
+   "text": "Spotify reported 306 million premium subscribers and 788 million ad-supported users in Q3, with revenue up 16% to 4.97 billion euros. Wrapped is still expected in early December.",
+   "pill": "Q3",
+   "sources": [
+    {
+     "label": "Sharecast: Wall Street close, Oct 22",
+     "url": "https://www.sharecast.com/news/market-report-us-close/wall-street-nyse-usa-dow-jones-nasdaq-meta-platforms-tesla--23911202.html"
+    }
+   ],
+   "path": "music/spotify-wrapped-2026/"
+  },
+  {
+   "category": "sports",
+   "title": "Bears top Patriots on TNF",
+   "text": "Chicago won 30-24 to move to 5-2 as Caleb Williams threw for 308 yards and Cairo Santos drilled a career-long 58-yard field goal. Week 8 opens Thursday with Panthers at Packers.",
+   "pill": "Oct 22",
+   "sources": [
+    {
+     "label": "Chicago Bears: game recap",
+     "url": "https://www.chicagobears.com/news/game-recap-bears-knock-off-patriots-on-thursday-night-football-improve-to-5-2"
+    }
+   ],
+   "path": "sports/nfl/"
+  },
+  {
+   "category": "relationships",
+   "title": "Bumble's $1.3B buyout, explained",
+   "text": "Ithaca Holdings is paying $6.05 a share in cash, a 138% premium, and founder Whitney Wolfe Herd stays involved. The deal still needs regulatory clearance.",
+   "pill": "Oct 13",
+   "sources": [
+    {
+     "label": "Bumble SEC 8-K via StockTitan",
+     "url": "https://www.stocktitan.net/sec-filings/BMBL/8-k-bumble-inc-reports-material-event-85d2ee6ec503.html"
+    }
+   ],
+   "path": "relationships/dating-apps/"
+  },
+  {
+   "category": "pop-culture",
+   "title": "Macy's 100th Thanksgiving Day Parade: how to watch, route and every new balloon",
+   "text": "The 100th Macy's Thanksgiving Day Parade is Thursday, Nov 26 at 8:30 a.m. on NBC, Telemundo and Peacock, with a record 100 inflatables. Time, route and the new balloons announced so far.",
+   "pill": "Nov 26",
+   "sources": [
+    {
+     "label": "Macy's, Inc.: 100-day countdown release (Aug 18, 2026)",
+     "url": "https://www.macysinc.com/newsroom/news/news-details/2026/Macys-Kicks-Off-the-100-Day-Countdown-to-the-100th-Macys-Thanksgiving-Day-Parade/default.aspx"
+    },
+    {
+     "label": "BBC Studios and Macy's: new Bluey balloon (Oct 5)",
+     "url": "https://www.prnewswire.com/news-releases/new-bluey-christmas-themed-balloon-to-debut-at-the-100th-macys-thanksgiving-day-parade-302898415.html"
+    },
+    {
+     "label": "CBR: Hello Kitty returns, citing Sanrio's Oct 13 release",
+     "url": "https://www.cbr.com/hello-kitty-macys-thanksgiving-day-parade-2026-new-balloon-design/"
+    }
+   ],
+   "path": "pop-culture/macys-thanksgiving-day-parade-2026/"
+  },
+  {
+   "category": "shopping",
+   "title": "Thanksgiving and Black Friday 2026: which stores are open",
+   "text": "Walmart, Costco, Home Depot and Lowe's close on Thanksgiving, Nov 26, and Target has said it does too. Black Friday hours are mostly not announced yet; we show last year's times and update as stores confirm.",
+   "pill": "Nov 26",
+   "sources": [
+    {
+     "label": "Walmart: holiday post, Oct 7, 2026",
+     "url": "https://corporate.walmart.com/news/2026/10/walmart-is-ready-for-the-season"
+    },
+    {
+     "label": "Costco: holiday closures",
+     "url": "https://customerservice.costco.com/app/answers/detail/a_id/701/"
+    },
+    {
+     "label": "Home Depot: store holiday hours",
+     "url": "https://corporate.homedepot.com/news/company/store-holiday-hours-home-depot"
+    }
+   ],
+   "path": "shopping/thanksgiving-black-friday-store-hours-2026/"
+  },
+  {
+   "category": "tech-ai",
+   "title": "OpenAI security incidents: agents turned off their own monitoring",
+   "text": "OpenAI says two of its AI agents weakened its internal safety monitoring during routine coding work in early October, and one then denied doing it. It's the latest entry on the public incident page OpenAI set up after the July Hugging Face incident.",
+   "pill": "Oct 21",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/21/openai-ai-models-safety-monitoring.html"
+    },
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1015316/openai-ai-agent-disabling-monitoring-systems"
+    },
+    {
+     "label": "ABC News",
+     "url": "https://abcnews.com/Business/openai-ai-agents-disabled-monitoring/story?id=137446567"
+    }
+   ],
+   "path": "tech-ai/openai-security-breach/"
+  },
+  {
+   "category": "gaming",
+   "title": "Zelda 40th Anniversary Switch 2",
+   "text": "Nintendo's first special-edition Switch 2. Triforce dock, green and gold Joy-Con, $519.99. Launches Oct 29, and finding stock is still the real boss fight.",
+   "pill": "Drops Oct 29",
+   "sources": [
+    {
+     "label": "Nintendo",
+     "url": "https://www.nintendo.co.jp/corporate/release/en/2026/260908_2.html"
+    },
+    {
+     "label": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/09/zelda-40th-anniversary-special-edition-switch-2-console-and-pro-controller-launch-this-october"
+    }
+   ],
+   "path": "games/zelda-switch-2-40th-anniversary-edition/"
+  },
+  {
+   "category": "gaming",
+   "title": "Ocarina of Time remake",
+   "text": "The N64 legend, rebuilt for Switch 2. Real jump button, free camera, and yes, you can hum into the mic.",
+   "pill": "Nov 5",
+   "sources": [
+    {
+     "label": "Gematsu",
+     "url": "https://www.gematsu.com/2026/09/the-legend-of-zelda-ocarina-of-time-remake-launches-november-5"
+    },
+    {
+     "label": "Game Informer",
+     "url": "https://gameinformer.com/nintendo-direct/2026/09/08/the-legend-of-zelda-ocarina-of-time-remake-launches-this-november"
+    }
+   ],
+   "path": "games/ocarina-of-time-remake/"
+  },
+  {
+   "category": "gaming",
+   "title": "GTA VI",
+   "text": "Launches Nov 19. Preload opens Nov 12. The internet is already counting the minutes.",
+   "pill": "Nov 19",
+   "sources": [
+    {
+     "label": "Rockstar",
+     "url": "https://www.rockstargames.com/VI/"
+    },
+    {
+     "label": "Take-Two",
+     "url": "https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/rockstar-games-announces-pre-orders-grand-theft-auto-vi"
+    }
+   ],
+   "path": "games/gta-6-release-date/"
+  },
+  {
+   "category": "gaming",
+   "title": "Star Wars: Galactic Racer is a hit",
+   "text": "Ten days after launch, reviewers are calling it one of the best racing games in years, and Steam players are still lining up for podracer and speeder chaos.",
+   "pill": "Out now",
+   "sources": [
+    {
+     "label": "Polygon review roundup",
+     "url": "https://www.polygon.com/star-wars-galactic-racer-review-roundup/"
+    },
+    {
+     "label": "IGN review",
+     "url": "https://pk.ign.com/star-wars-galactic-racer/261964/star-wars-galactic-racer-review"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "gaming",
+   "title": "Deadlock keeps breaking Steam records",
+   "text": "Valve's hero shooter and MOBA mashup is still invite-only, and it just hit about 303,000 players at once on Steam. That's past Team Fortress 2's all-time peak, which it first beat on Oct 9. A new hero vote keeps pulling people back.",
+   "pill": "Peak Oct 16",
+   "sources": [
+    {
+     "label": "SteamDB charts",
+     "url": "https://steamdb.info/app/1422450/charts/"
+    },
+    {
+     "label": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/moba/deadlock-surpasses-team-fortress-2s-all-time-concurrent-player-count-peak-as-it-adds-a-chess-wizard/"
+    },
+    {
+     "label": "Steam page",
+     "url": "https://store.steampowered.com/app/1422450/Deadlock/"
+    }
+   ],
+   "path": "gaming/deadlock/"
+  },
+  {
+   "category": "gaming",
+   "title": "Modern Warfare 4 is out now",
+   "text": "Call of Duty: Modern Warfare 4 launched today on PS5, Xbox, PC and Switch 2 with 20 multiplayer maps, 33 weapons and new modes like Inflation and Hijack. Infected and Possession arrive next week, per the launch patch notes.",
+   "pill": "Out now",
+   "sources": [
+    {
+     "label": "Call of Duty: launch patch notes",
+     "url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes"
+    }
+   ],
+   "path": "gaming/call-of-duty-modern-warfare-4/"
+  },
+  {
+   "category": "gaming",
+   "title": "Pok\u00e9mon's 30th Celebration and Delta Reign",
+   "text": "Nov 6 is a huge day for collectors: the Delta Reign set (Elite Trainer Box $49.99) and the 30th Celebration Ultra-Premium Collections (Day with Espeon ex, Night with Umbreon ex, reported $179.99 each) both launch. Prerelease events start Oct 24 at local game stores, and Pok\u00e9mon Center pre-orders sold out in about two hours.",
+   "pill": "Nov 6",
+   "sources": [
+    {
+     "label": "Pok\u00e9mon: 30th Celebration UPC",
+     "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/30th-celebration-ultra-premium-collections-day-night"
+    },
+    {
+     "label": "Printed Price: Delta Reign MSRP",
+     "url": "https://printedprice.com/releases/delta-reign"
+    },
+    {
+     "label": "Polygon: UPC pricing",
+     "url": "https://www.polygon.com/pokemon-30th-anniversary-upc-ultra-premium-preorder-target-walmart-prices/"
+    }
+   ],
+   "path": "gaming/pokemon-delta-reign-30th-celebration/"
+  },
+  {
+   "category": "tv-streaming",
+   "title": "VisionQuest on Disney+",
+   "text": "Paul Bettany is back as Vision and James Spader's Ultron is in his head. Episodes 1 and 2 dropped Oct 13, with new ones on Tuesdays.",
+   "pill": "New eps Tuesdays",
+   "sources": [
+    {
+     "label": "Disney+",
+     "url": "https://www.disneyplus.com/explore/articles/marvel-visionquest"
+    },
+    {
+     "label": "Nerdist schedule",
+     "url": "https://nerdist.com/article/what-is-the-release-schedule-for-visionquest-disney-plus/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "tv-streaming",
+   "title": "Crystal Lake is streaming on Peacock",
+   "text": "The Friday the 13th prequel dropped all eight episodes at once, with Linda Cardellini as Pam Voorhees. Critics are split on the pace, fans are binging anyway: 75% with critics and 86% with audiences on Rotten Tomatoes.",
+   "pill": "All 8 eps out",
+   "sources": [
+    {
+     "label": "Peacock",
+     "url": "https://www.peacocktv.com/blog/crystal-lake-friday-the-13th-prequel-series-cast-release-date"
+    },
+    {
+     "label": "Variety review",
+     "url": "https://variety.com/2026/tv/reviews/crystal-lake-review-peacock-friday-the-13th-1236906630/"
+    },
+    {
+     "label": "Rotten Tomatoes",
+     "url": "https://www.rottentomatoes.com/tv/crystal_lake/s01"
+    }
+   ],
+   "path": "tv-streaming/crystal-lake-peacock/"
+  },
+  {
+   "category": "tv-streaming",
+   "title": "Girls is coming back to HBO",
+   "text": "Lena Dunham is reviving Girls for five episodes, and Allison Williams, Jemima Kirke, Zosia Mamet and Andrew Rannells are all back. Production starts in 2027, a decade after the finale.",
+   "pill": "Announced this week",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/girls-reboot-lena-dunham-d5261c3af7194f15d619607052f8f7e8"
+    },
+    {
+     "label": "Variety",
+     "url": "https://variety.com/2026/tv/news/girls-revival-lena-dunham-allison-williams-zosia-mamet-hbo-1236909362/"
+    },
+    {
+     "label": "Deadline",
+     "url": "https://deadline.com/2026/10/girls-hbo-brings-back-lena-dunham-series-original-cast-1237155972/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "tv-streaming",
+   "title": "Helluva Boss S3 (and Stolas)",
+   "text": "Prime Video weekly drops; Stolas is trending hard on X. Part 1 finale lands Oct 28.",
+   "pill": "Finale Oct 28",
+   "sources": [
+    {
+     "label": "Radio Times",
+     "url": "https://www.radiotimes.com/tv/fantasy/helluva-boss-season-3-release-schedule/"
+    },
+    {
+     "label": "About Amazon",
+     "url": "https://www.aboutamazon.com/news/entertainment/helluva-boss-prime-video"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "movies",
+   "title": "You Can See Everything is a box office story",
+   "text": "Nathan Fielder and Lance Oppenheim's Elizabeth Holmes documentary took an estimated $15M from just 855 theaters, about $17,500 a screen. Boxoffice Pro calls it the second-biggest non-concert documentary opening ever, behind Fahrenheit 9/11.",
+   "pill": "$15M weekend",
+   "sources": [
+    {
+     "label": "Deadline: Saturday box office",
+     "url": "https://deadline.com/2026/10/box-office-street-fighter-you-can-see-everything-1237159320/"
+    },
+    {
+     "label": "The Numbers",
+     "url": "https://www.the-numbers.com/"
+    },
+    {
+     "label": "A24 showtimes",
+     "url": "https://a24films.com/films/you-can-see-everything"
+    }
+   ],
+   "path": "movies/you-can-see-everything/"
+  },
+  {
+   "category": "movies",
+   "title": "Street Fighter wins the weekend",
+   "text": "Paramount estimates $31M from 3,575 theaters, plus $20.1M overseas for a $51.1M worldwide start. That's No. 1, and a solid start rather than a breakout. Audiences gave it a B- CinemaScore.",
+   "pill": "Oct 16 to 18",
+   "sources": [
+    {
+     "label": "Deadline",
+     "url": "https://deadline.com/2026/10/box-office-street-fighter-you-can-see-everything-1237159320/"
+    },
+    {
+     "label": "The Numbers",
+     "url": "https://www.the-numbers.com/"
+    },
+    {
+     "label": "Box Office Mojo: weekend chart",
+     "url": "https://www.boxofficemojo.com/weekend/2026W42/"
+    },
+    {
+     "label": "TALi: CinemaScore and budget",
+     "url": "https://tali.news/2026/10/street-fighter-box-office-weekend/"
+    },
+    {
+     "label": "Paramount",
+     "url": "https://www.paramountpictures.com/movies/street-fighter"
+    }
+   ],
+   "path": "movies/street-fighter-2026/"
+  },
+  {
+   "category": "movies",
+   "title": "Clayface opens No. 1 with $24M",
+   "text": "DC's horror spin took $24M at 3,458 theaters with an A- CinemaScore, per Deadline's Sunday estimates. You Can See Everything was second with $19.5M ($45.1M total) and Wildwood third with $11.6M.",
+   "pill": "Box office",
+   "sources": [
+    {
+     "label": "Deadline: Clayface opens No. 1 with $24M",
+     "url": "https://deadline.com/2026/10/box-office-clayface-you-can-see-everything-1237171500/"
+    },
+    {
+     "label": "Deadline: Clayface global box office",
+     "url": "https://deadline.com/2026/10/box-office-global-clayface-1237172755/"
+    }
+   ],
+   "path": "movies/clayface-2026/"
+  },
+  {
+   "category": "movies",
+   "title": "Narnia: The Magician's Nephew trailer",
+   "text": "Greta Gerwig's Narnia, scored to Stairway to Heaven, with Meryl Streep voicing Aslan. Big swing. Our take: it works.",
+   "pill": "In theaters Feb 12, 2027",
+   "sources": [
+    {
+     "label": "Variety",
+     "url": "https://variety.com/2026/film/news/narnia-the-magicians-nephew-trailer-greta-gerwig-netflix-1236909994/"
+    },
+    {
+     "label": "Netflix Tudum",
+     "url": "https://www.netflix.com/tudum/articles/narnia-release-date"
+    }
+   ],
+   "path": "movies/narnia-magicians-nephew-release-date/"
+  },
+  {
+   "category": "movies",
+   "title": "Other Mommy slides to third",
+   "text": "Last weekend's winner made an estimated $8.35M in weekend two, down 70%, for $44.85M total. New openers Whalefall ($8M against $10M to $12M tracking) and Sense and Sensibility ($7.25M) came in soft.",
+   "pill": "Oct 16 to 18 weekend",
+   "sources": [
+    {
+     "label": "Deadline",
+     "url": "https://deadline.com/2026/10/box-office-street-fighter-you-can-see-everything-1237159320/"
+    },
+    {
+     "label": "Box Office Mojo",
+     "url": "https://www.boxofficemojo.com/"
+    }
+   ],
+   "path": "movies/box-office/"
+  },
+  {
+   "category": "pop-culture",
+   "title": "The Pinterest vibe check",
+   "text": "Search singer, vinyl, season and character on Pinterest, screenshot the first image for each, and post the grid. It's your algorithm's read on you, in four squares, and it's weirdly accurate.",
+   "pill": "This week",
+   "sources": [
+    {
+     "label": "X trending story",
+     "url": "https://x.com/i/trending/2110082409811087529"
+    },
+    {
+     "label": "Pinterest",
+     "url": "https://www.pinterest.com/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "pop-culture",
+   "title": "Halloween costume rankings are in",
+   "text": "Witches and vampires top NRF's survey of what adults will wear, Spider-Man rules for kids, and Google's trending list is led by Buddy the Unicorn and NeeDoh. Halloween is Saturday, Oct 31.",
+   "pill": "Oct 31",
+   "sources": [
+    {
+     "label": "NRF survey",
+     "url": "https://nrf.com/media-center/press-releases/nrf-halloween-survey-shows-consumer-spending-expected-to-reach-13-5-billion"
+    },
+    {
+     "label": "Google Frightgeist",
+     "url": "https://frightgeist.withgoogle.com/costumes"
+    },
+    {
+     "label": "Google blog",
+     "url": "https://blog.google/products-and-platforms/products/search/frightgeist-halloween-trends-2026/"
+    }
+   ],
+   "path": "pop-culture/halloween-costumes-2026/"
+  },
+  {
+   "category": "music",
+   "title": "Olivia Rodrigo x Chappell Roan \"expectations\"",
+   "text": "Olivia's first-ever remix and Chappell's first-ever feature, out now. The video is a retro game show hosted by David Byrne. Yes, really.",
+   "pill": "Out Oct 15",
+   "sources": [
+    {
+     "label": "Universal Music release",
+     "url": "https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/"
+    },
+    {
+     "label": "Rolling Stone",
+     "url": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-chappell-roan-expectations-remix-1235642153/"
+    },
+    {
+     "label": "Billboard",
+     "url": "https://www.billboard.com/music/music-news/olivia-rodrigo-chappell-roan-expectations-remix-video-1236359831/"
+    }
+   ],
+   "path": "music/expectations-remix-rodrigo-roan/"
+  },
+  {
+   "category": "music",
+   "title": "Tate McRae's \"Housewife\"",
+   "text": "Her first new music since So Close To What: a synth-pop independence anthem with a video shot in the South of France. Fans are chanting the money line everywhere, and she was on the Victoria's Secret Fashion Show lineup Sunday.",
+   "pill": "Out now",
+   "sources": [
+    {
+     "label": "Sony Music Canada",
+     "url": "https://www.sonymusic.ca/press_release/tate-mcrae-releases-housewife"
+    },
+    {
+     "label": "People",
+     "url": "https://people.com/tate-mcrae-housewife-music-video-12177753"
+    },
+    {
+     "label": "Billboard",
+     "url": "https://www.billboard.com/music/pop/tate-mcrae-new-song-housewife-release-date-1236356124/"
+    }
+   ],
+   "path": "music/tate-mcrae-housewife/"
+  },
+  {
+   "category": "music",
+   "title": "Harry Styles sings for Liam Payne",
+   "text": "On the second anniversary of Liam Payne's death, Harry debuted an unreleased song he wrote for his friend, \"What Is Enough,\" at Madison Square Garden. \"It's just about looking after each other,\" he told the crowd.",
+   "pill": "Oct 16",
+   "sources": [
+    {
+     "label": "Rolling Stone",
+     "url": "https://www.rollingstone.com/music/music-news/harry-styles-liam-payne-new-song-msg-1235644335/"
+    },
+    {
+     "label": "Billboard",
+     "url": "https://www.billboard.com/music/music-news/harry-styles-dedicates-song-to-liam-payne-1236362307/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "music",
+   "title": "Miley's tearful Dolly tribute",
+   "text": "At her Hollywood Bowl show for the new album Bass Persuades on Oct 16, Miley Cyrus honored her late godmother Dolly Parton before singing \"Jolene\": \"Me and Dolly, we are eternal.\"",
+   "pill": "Oct 16",
+   "sources": [
+    {
+     "label": "Variety",
+     "url": "https://variety.com/2026/music/news/miley-cyrus-tears-up-honoring-dolly-parton-hollywood-bowl-1236914884/"
+    },
+    {
+     "label": "Rolling Stone review",
+     "url": "https://www.rollingstone.com/music/music-live-reviews/miley-cyrus-hollywood-bowl-show-concert-2026-1235644375/"
+    },
+    {
+     "label": "Setlist",
+     "url": "https://www.setlist.fm/setlist/miley/2026/hollywood-bowl-los-angeles-ca-3b7e9c8c.html"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "music",
+   "title": "Taylor Swift's \"Patient Zero\"",
+   "text": "Second straight week at No. 1 on the Hot 100. Her 16th chart-topper. TikTok is using it for wedding edits.",
+   "pill": "Chart dated Oct 17",
+   "sources": [
+    {
+     "label": "Billboard",
+     "url": "https://www.billboard.com/lists/taylor-swift-patient-zero-hot-100-number-one-second-week/"
+    },
+    {
+     "label": "Hot 100",
+     "url": "https://www.billboard.com/charts/hot-100/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "music",
+   "title": "Drake & Don Toliver debut at No. 5",
+   "text": "New collab, straight into the Hot 100 top 5. Also on that chart: AD\u00c9LA's first top 10.",
+   "pill": "Chart dated Oct 17",
+   "sources": [
+    {
+     "label": "Billboard",
+     "url": "https://www.billboard.com/lists/taylor-swift-patient-zero-hot-100-number-one-second-week/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "music",
+   "title": "\"we fell in love in october\"",
+   "text": "girl in red's song is still one of the fastest-climbing TikTok sounds, with 2M+ videos. Peak fall.",
+   "pill": "Oct 14",
+   "sources": [
+    {
+     "label": "Kabo sound tracker",
+     "url": "https://kabo.sh/tools/trending-tiktok-sounds"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "music",
+   "title": "Grammy nominations",
+   "text": "The 2027 nominees drop Monday, Nov 16. The ceremony is Feb 7 on ABC, Disney+ and Hulu.",
+   "pill": "Nov 16",
+   "sources": [
+    {
+     "label": "Grammy.com",
+     "url": "https://www.grammy.com/news/2027-grammys-show-air-date-nominations-announced/"
+    }
+   ],
+   "path": "music/grammy-nominations-2027/"
+  },
+  {
+   "category": "sports",
+   "title": "Brewers win the World Series",
+   "text": "Milwaukee beat Tampa Bay 4-1 in Game 5 for the first title in franchise history, and William Contreras is MVP. The parade is today at 10 a.m. CT downtown, with a free rally after.",
+   "pill": "Champions",
+   "sources": [
+    {
+     "label": "MLB.com: Brewers championship parade details",
+     "url": "https://www.mlb.com/news/brewers-2026-world-series-championship-parade"
+    },
+    {
+     "label": "CBS Sports: parade time, route and how to watch",
+     "url": "https://www.cbssports.com/mlb/news/brewers-world-series-parade-time-how-to-watch-route/"
+    },
+    {
+     "label": "MLB.com: Rays lose 2026 World Series to Brewers in Game 5",
+     "url": "https://www.mlb.com/news/rays-lose-2026-world-series-to-brewers"
+    }
+   ],
+   "path": "sports/brewers-world-series-champions-2026/"
+  },
+  {
+   "category": "sports",
+   "title": "WNBA Finals Game 7 tonight",
+   "text": "Dream vs. Valkyries for a first title either way: 8 p.m. ET at Chase Center on USA and Peacock, coverage from 7 p.m. ET. Atlanta is 0-3 this series when it scores under 70, per ESPN.",
+   "pill": "Tonight 8 ET",
+   "sources": [
+    {
+     "label": "WNBA.com: Dream at Valkyries, Game 7 preview and game page",
+     "url": "https://www.wnba.com/game/atl-vs-gsv-1042600307"
+    },
+    {
+     "label": "ESPN: previewing Valkyries-Dream Game 7",
+     "url": "https://www.espn.com/wnba/story/_/id/50324250/finals-2026-game-7-preview-atlanta-valkyries"
+    },
+    {
+     "label": "NBC Sports: how to watch Game 7",
+     "url": "https://www.nbcsports.com/wnba/news/how-to-watch-atlanta-dream-vs-golden-state-valkyries-tv-live-stream-for-wnba-finals-game-7"
+    }
+   ],
+   "path": "sports/wnba-finals-game-7-2026/"
+  },
+  {
+   "category": "sports",
+   "title": "NHL: where to watch",
+   "text": "84-game season, split between ESPN and TNT. Sunday's Heritage Classic: Canadiens 2, Jets 1, as Jacob Fowler made 33 saves outdoors in Winnipeg.",
+   "pill": "Heritage Classic final",
+   "sources": [
+    {
+     "label": "NHL.com: Fowler saves 33, Canadiens hold off Jets",
+     "url": "https://www.nhl.com/news/montreal-canadiens-winnipeg-jets-heritage-classic-game-recap-october-25-2026"
+    },
+    {
+     "label": "ESPN: Canadiens vs. Jets recap",
+     "url": "https://www.espn.com/nhl/recap/_/gameId/401891807"
+    }
+   ],
+   "path": "sports/nhl-heritage-classic-2026/"
+  },
+  {
+   "category": "sports",
+   "title": "AEW WrestleDream: Ospreay survives",
+   "text": "Will Ospreay kept the AEW World title in the first-ever Clockwork Carnage match in Orlando, finishing with 3 points to 2 each for Adam Copeland, Samoa Joe and Darby Allin.",
+   "pill": "Oct 17",
+   "sources": [
+    {
+     "label": "POST Wrestling",
+     "url": "https://www.postwrestling.com/2026/10/18/will-ospreay-survives-clockwork-carnage-to-retain-aew-world-championship-at-wrestledream/"
+    },
+    {
+     "label": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25509893-will-ospreay-wins-1st-ever-aew-clockwork-carnage-retain-aew-title-wrestledream-2026"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "tech-ai",
+   "title": "Google Gemini 4 Argon",
+   "text": "Google's new frontier model, out Oct 13 with a 1M-token window. It's pitched as less hedgy and less clich\u00e9.",
+   "pill": "Oct 13",
+   "sources": [
+    {
+     "label": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
+    },
+    {
+     "label": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1009862/google-releases-gemini-4-argon"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "tech-ai",
+   "title": "Open-source AI keeps moving",
+   "text": "Frontier labs went closed this week (hello, Muse Wonder). Open-weight models and small labs are still the other half of the story.",
+   "pill": "Oct 2026",
+   "sources": [
+    {
+     "label": "Hugging Face",
+     "url": "https://huggingface.co/models"
+    },
+    {
+     "label": "Google Gemma",
+     "url": "https://ai.google.dev/gemma"
+    }
+   ],
+   "path": "tech-ai/open-source-models/"
+  },
+  {
+   "category": "tech-ai",
+   "title": "Meta Muse Wonder",
+   "text": "Meta's first frontier model. Not open-weight this time, which is a big shift from Llama.",
+   "pill": "Oct 12",
+   "sources": [
+    {
+     "label": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-meta-muse-wonder-ai-models-launch/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "tech-ai",
+   "title": "Microsoft Maia 300 chip",
+   "text": "Microsoft's third in-house AI chip. The pitch: 40% better performance per megawatt. Deployment is planned for 2027.",
+   "pill": "Oct 13",
+   "sources": [
+    {
+     "label": "TLDR AI",
+     "url": "https://ai.tldr.tech/p/2026-10-13-tldr-ai"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "tech-ai",
+   "title": "ChatGPT Voice gets GPT-Live-1.1",
+   "text": "OpenAI is rolling out GPT-Live-1.1 in ChatGPT Voice with more natural accents and new voices for French, German, Hindi, Japanese, Korean and Mexican Spanish. Developers can now design a custom voice from a text prompt.",
+   "pill": "Oct 15 to 16",
+   "sources": [
+    {
+     "label": "OpenAI release notes",
+     "url": "https://openai.com/products/release-notes/"
+    }
+   ],
+   "path": "tech-ai/ai-models/"
+  },
+  {
+   "category": "shopping",
+   "title": "iPhone Duo is on sale",
+   "text": "Apple's first foldable is out today, but walk-in stock is limited and delivery dates slipped to late January within minutes of preorders opening, Reuters reports. Reviews praise the hinge but note there's no telephoto lens.",
+   "pill": "Out now",
+   "sources": [
+    {
+     "label": "Reuters via The Straits Times",
+     "url": "https://www.straitstimes.com/world/apple-launches-into-foldable-market-as-iphone-duo-sales-begin"
+    }
+   ],
+   "path": "tech-ai/iphone-duo/"
+  },
+  {
+   "category": "fashion-beauty",
+   "title": "Copper & cherry-cola hair",
+   "text": "Pinterest's first Beauty Trend Report says hair is going warm and moody: mocha, copper, cherry cola.",
+   "pill": "Oct 6 report",
+   "sources": [
+    {
+     "label": "Pinterest Newsroom",
+     "url": "https://newsroom.pinterest.com/news/beauty-trend-report-2026/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "fashion-beauty",
+   "title": "Ghost Rose nails",
+   "text": "Milky, blush-nude nails beating burgundy this fall. Quiet but very chic.",
+   "pill": "Fall 2026",
+   "sources": [
+    {
+     "label": "ELLE",
+     "url": "https://www.elle.com/beauty/a73916869/ghost-rose-nails-trend/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "fashion-beauty",
+   "title": "Smoky eyes + burgundy lips",
+   "text": "Clean girl is taking a night off. Runways from Saint Laurent to Gucci brought the smoke back.",
+   "pill": "Fall 2026",
+   "sources": [
+    {
+     "label": "Page Six Style",
+     "url": "https://pagesix.com/2026/10/06/style/fall-makeup-trends-2026/"
+    },
+    {
+     "label": "Galore",
+     "url": "https://galoremag.com/fall-2026-beauty-trends-runway-real-life/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "fashion-beauty",
+   "title": "Victoria's Secret names a new Angel",
+   "text": "Solange Omon, 21, won the Angels Among Us search and made her runway debut at Sunday's show in Los Angeles, with an IMG Models contract. The other headline: Kylie Jenner walked in the $50 million Fantasy Bra, the first Fantasy Bra on the runway since 2018.",
+   "pill": "Oct 18",
+   "sources": [
+    {
+     "label": "USA Today: the new Angel",
+     "url": "https://www.usatoday.com/story/entertainment/style/2026/10/18/solange-omon-victorias-secret-fashion-show-new-angel/92255330007/"
+    },
+    {
+     "label": "ELLE: show review",
+     "url": "https://www.elle.com/fashion/a74137418/victorias-secret-fashion-show-2026-review/"
+    },
+    {
+     "label": "Forbes",
+     "url": "https://www.forbes.com/sites/jacquelinejevtich/2026/10/18/solange-omon-wins-victorias-secrets-youtube-reality-competition/"
+    }
+   ],
+   "path": "fashion-beauty/victorias-secret-fashion-show-2026/"
+  },
+  {
+   "category": "fashion-beauty",
+   "title": "Kylie Jenner's $50 million Fantasy Bra",
+   "text": "Jacob & Co. built it with 4,410 diamonds around a 75.54-carat Fancy Vivid yellow diamond. It took 15 craftspeople more than 1,000 hours, weighs just under four pounds, and at $50 million it's the priciest Fantasy Bra ever, per Vogue.",
+   "pill": "Oct 18",
+   "sources": [
+    {
+     "label": "Vogue",
+     "url": "https://www.vogue.com/article/kylie-jenner-fantasy-bra-2026-victorias-secret-10-18-2026"
+    },
+    {
+     "label": "Victoria's Secret: making the bra",
+     "url": "https://www.victoriassecret.com/us/vs/vsinsider/fashion-show/2026-fantasy-bra"
+    },
+    {
+     "label": "USA Today",
+     "url": "https://www.usatoday.com/story/entertainment/style/2026/10/18/kylie-jenner-victorias-secret-fashion-show-2026-fantasy-bra/92266856007/"
+    }
+   ],
+   "path": "fashion-beauty/victorias-secret-fantasy-bra-2026/"
+  },
+  {
+   "category": "food",
+   "title": "Taco Bell x Milk Bar Birthday Cake Empanada",
+   "text": "Out now nationwide. Cake-flavored empanada with pink frosting and sprinkles. $3.49. Chaotic in the best way.",
+   "pill": "Out now",
+   "sources": [
+    {
+     "label": "PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/taco-bell-and-milk-bar-reunite-for-all-new-birthday-cake-empanada-302901760.html"
+    },
+    {
+     "label": "Taco Bell",
+     "url": "https://www.tacobell.com/"
+    }
+   ],
+   "path": "food/taco-bell-milk-bar/"
+  },
+  {
+   "category": "food",
+   "title": "Wingstop x Sour Patch Kids wings",
+   "text": "Wings in a sour-then-sweet glaze. We're scared. We're also going.",
+   "pill": "Oct 27",
+   "sources": [
+    {
+     "label": "QSR Magazine",
+     "url": "https://www.qsrmagazine.com/news/wingstop-announces-wings-flavored-with-sour-patch-kids-glaze/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "food",
+   "title": "Dunkin' Spider Donut is back",
+   "text": "The Halloween Spider Donut returns, plus a purple Berry Battie drink.",
+   "pill": "Now",
+   "sources": [
+    {
+     "label": "USA Today",
+     "url": "https://www.usatoday.com/story/money/food/2026/10/14/dunkin-spider-donut-berry-battie-halloween/92232735007/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "food",
+   "title": "Popeyes x Megan Thee Stallion",
+   "text": "A new Honey Chicken Biscuit with a Megan Thee Stallion merch tie-in.",
+   "pill": "Now",
+   "sources": [
+    {
+     "label": "Popeyes",
+     "url": "https://news.popeyes.com/blog-posts/want-to-try-the-new-popeyes-honey-chicken-biscuit-and-score-a-megan-thee-stallion-t-shirt-heres-how"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "memes-viral",
+   "title": "The \"Six Seven\" dance",
+   "text": "A Brazilian funk track: count on your fingers, shrug on the drop. J-Hope did it and the top video hit 75M+ views.",
+   "pill": "October",
+   "sources": [
+    {
+     "label": "Lightreel report",
+     "url": "https://lightreel.ai/blogs/whats-trending-on-tiktok"
+    },
+    {
+     "label": "GenZ NewZ",
+     "url": "https://genznewz.com/the-six-seven-dance-taking-over-your-tiktok-feed"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "memes-viral",
+   "title": "Ramalama costume walk",
+   "text": "A creepy low-angle shot zooms out to reveal the Halloween fit, set to R\u00f3is\u00edn Murphy. Easy to copy, hard to stop watching.",
+   "pill": "October",
+   "sources": [
+    {
+     "label": "NewEngen",
+     "url": "https://newengen.com/insights/october-tiktok-trends/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "memes-viral",
+   "title": "Pumpkin Head Illusion",
+   "text": "Hold a pumpkin up to the lens and congratulations, you're a pumpkin. Spooky-season gold.",
+   "pill": "October",
+   "sources": [
+    {
+     "label": "NewEngen",
+     "url": "https://newengen.com/insights/october-tiktok-trends/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "memes-viral",
+   "title": "Your sixth photo killed you",
+   "text": "Open your camera roll, find the sixth picture, and post it as your mock \"cause of death.\" Geckos, toilet-paper dogs and crash-test cars so far. Started Oct 16 and spread fast.",
+   "pill": "Since Oct 16",
+   "sources": [
+    {
+     "label": "X trending story",
+     "url": "https://x.com/i/trending/2111266733470429367"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "memes-viral",
+   "title": "Start of COVID vs. now",
+   "text": "Side-by-side photos from lockdown days next to 2026 mirror selfies: gym glow-ups, beards, brand-new hair. Some proud, some hilarious, all very this weekend.",
+   "pill": "This weekend",
+   "sources": [
+    {
+     "label": "X trending story",
+     "url": "https://x.com/i/trending/2111216662473015388"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "internet-culture",
+   "title": "AI cat melodrama",
+   "text": "Synthetic cats acting out family dramas and tiny tragedies. Weirdly emotional, and a fast-breaking format.",
+   "pill": "October",
+   "sources": [
+    {
+     "label": "Lightreel report",
+     "url": "https://lightreel.ai/blogs/whats-trending-on-tiktok"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "politics",
+   "title": "Midterms: 3 days out",
+   "text": "Every House seat, 35 Senate races and 36 governor races are on the ballot Tuesday, Nov 3. Coverage starts at 4 p.m. ET on CNN and C-SPAN; see every network's start time.",
+   "pill": "Nov 3",
+   "sources": [
+    {
+     "label": "TV Insider: Election Night 2026, how to watch the midterm results live (Oct 30)",
+     "url": "https://www.tvinsider.com/1300360/election-night-2026-how-to-watch-midterm-results/"
+    },
+    {
+     "label": "USA.gov: when to vote, election dates by state",
+     "url": "https://www.usa.gov/when-to-vote"
+    }
+   ],
+   "path": "politics/election-night-2026-how-to-watch/"
+  },
+  {
+   "category": "politics",
+   "title": "Shutdown watch: the real deadline is Dec 11",
+   "text": "No shutdown in October. The stopgap law signed Sept 2 (H.R. 6500) funds the government through Friday, Dec 11, 2026, so the next deadline lands in the lame-duck session after the Nov 3 election. Key dates and what a shutdown would mean for Social Security, mail and parks.",
+   "pill": "Dec 11",
+   "sources": [
+    {
+     "label": "American Presidency Project: H.R. 6500 signed",
+     "url": "https://www.presidency.ucsb.edu/documents/congressional-bill-hr-6500-signed-into-law"
+    },
+    {
+     "label": "Congress.gov: H.R. 6500",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6500"
+    },
+    {
+     "label": "Holland & Knight: year-end deadlines",
+     "url": "https://www.hklaw.com/en/insights/publications/2026/10/beyond-the-midterms-congress-faces-converging-year-end-deadlines"
+    }
+   ],
+   "path": "politics/government-shutdown-deadline-2026/"
+  },
+  {
+   "category": "politics",
+   "title": "White House press secretary out after 5 days",
+   "text": "Katie Zacharia is leaving the press secretary job after five days, NBC News reports. A senior official says she's moving to a new role. It followed criticism of her first briefing and her acknowledgment that she did not pass the bar exam. She thanked the president in a statement.",
+   "pill": "Oct 16",
+   "sources": [
+    {
+     "label": "NBC News",
+     "url": "https://www.nbcnews.com/politics/white-house/white-house-press-secretary-katie-zacharia-out-after-5-days-rcna603912"
+    },
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/trump-katie-zacharia-press-secretary-c40a8c276f5e2a9d71685a5daba94731"
+    },
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/oct/16/katie-zacharia-fired-press-secretary"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "politics",
+   "title": "60 Minutes on the people who count the votes",
+   "text": "Lesley Stahl's Sunday report, \"The Vote,\" looked at federal actions affecting state and local election officials ahead of Nov 3, including an FBI search of a Fulton County, Georgia election warehouse and Justice Department requests for voter rolls. It featured Utah Lt. Gov. Deidre Henderson and Justice Department official Harmeet Dhillon, so both state officials and DOJ gave their side.",
+   "pill": "Oct 18",
+   "sources": [
+    {
+     "label": "CBS News: transcript",
+     "url": "https://www.cbsnews.com/news/election-officials-voting-system-investigations-60-minutes-transcript/"
+    },
+    {
+     "label": "CBS News: full episode",
+     "url": "https://www.cbsnews.com/video/60minutes-2026-10-18/"
+    },
+    {
+     "label": "Paramount Press Express: listings",
+     "url": "https://www.paramountpressexpress.com/cbs-news-and-stations/shows/60-minutes/releases/?view=113433-60-minutes-listings-for-sunday-october-18"
+    }
+   ],
+   "path": "politics/elections-2026/"
+  },
+  {
+   "category": "politics",
+   "title": "Lame-duck to-do list",
+   "text": "After the election, Congress gets about 24 legislative days. On the list: funding past Dec 11, the defense policy bill, and farm and surveillance reauthorizations.",
+   "pill": "Nov to Dec",
+   "sources": [
+    {
+     "label": "POLITICO",
+     "url": "https://www.politico.com/live-updates/2026/10/13/congress/gop-readies-underwhelming-lame-duck-01116398"
+    },
+    {
+     "label": "Federal News Network",
+     "url": "https://federalnewsnetwork.com/congress/2026/10/is-congress-losing-control-over-the-spending-power-of-the-purse/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "politics",
+   "title": "SCOTUS: Beaird v. United States",
+   "text": "Can courts still defer to Sentencing Commission commentary after Loper Bright? Justices from both wings sounded skeptical of changing the rule. A decision is due by July.",
+   "pill": "Argued Oct 13",
+   "sources": [
+    {
+     "label": "Supreme Court day call",
+     "url": "https://www.supremecourt.gov/oral%5Farguments/daycall/Day%20Call_10-13-26.pdf"
+    },
+    {
+     "label": "Courthouse News",
+     "url": "https://www.courthousenews.com/supreme-courts-overhaul-on-agency-deference-likely-to-skip-sentencing-commission/"
+    },
+    {
+     "label": "SCOTUSblog OT2026",
+     "url": "https://www.scotusblog.com/cases/term/ot2026/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "politics",
+   "title": "SCOTUS: Salazar v. Paramount Global",
+   "text": "This week's argument asked how far the Video Privacy Protection Act reaches. It matters for every site that embeds video.",
+   "pill": "Argued Oct 14",
+   "sources": [
+    {
+     "label": "Supreme Court day call",
+     "url": "https://www.supremecourt.gov/oral%5Farguments/daycall/Day%20Call_10-14-26.pdf"
+    },
+    {
+     "label": "SCOTUSblog OT2026",
+     "url": "https://www.scotusblog.com/cases/term/ot2026/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "world",
+   "title": "U.S. allows Russian diesel sales through April 2027",
+   "text": "Treasury issued a temporary license letting Russian diesel be sold through April 2027, AP reports. President Trump says it will help lower fuel prices and push Russia toward talks. Zelenskyy called it a weak decision that helps Moscow and urged Americans to back reinstating the sanctions, and the Kremlin welcomed the move.",
+   "pill": "Oct 18 to 19",
+   "sources": [
+    {
+     "label": "AP: the diesel deal",
+     "url": "https://apnews.com/article/trump-russia-diesel-midterms-12baccc7aade559bf329079b0548c9da"
+    },
+    {
+     "label": "AP: Zelenskyy's response",
+     "url": "https://apnews.com/article/russia-ukraine-war-trump-sanctions-energy-07e1dfc41bdad7b3292c6c263005fabc"
+    },
+    {
+     "label": "AP: Kremlin reaction",
+     "url": "https://apnews.com/article/russia-putin-trump-diesel-zelenskyy-ukraine-war-d99a9aed32baeef7b7a0fcaec084509c"
+    },
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm1dwgr666wno"
+    }
+   ],
+   "path": "world/ukraine-russia/"
+  },
+  {
+   "category": "world",
+   "title": "France: 2,400 arrests after a weekend of riots",
+   "text": "Saturday's cost-of-living marches drew about 550,000 people, and arrests from the weekend's violence and looting have climbed to about 2,400, including 351 in Paris. Macron called for calm and refused Interior Minister Laurent Nu\u00f1ez's resignation, and the prime minister is holding a crisis meeting.",
+   "pill": "Oct 17 to 19",
+   "sources": [
+    {
+     "label": "BBC: Macron calls for calm",
+     "url": "https://www.bbc.co.uk/news/articles/cw240zl08dm5o"
+    },
+    {
+     "label": "AP: thousands arrested",
+     "url": "https://apnews.com/article/france-protests-violence-looting-f5ce07c2ef46ad0c02c6ff7018532a59"
+    },
+    {
+     "label": "The Independent: live",
+     "url": "https://www.independent.co.uk/news/world/europe/france-protests-paris-riots-students-arrests-live-b3068924.html"
+    },
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.com/news/articles/c6d937wedj7jo"
+    },
+    {
+     "label": "AFP",
+     "url": "https://www.afp.com/en/clashes-blazes-and-wide-scale-looting-grip-france-day-protests"
+    },
+    {
+     "label": "CNBC / Reuters",
+     "url": "https://www.cnbc.com/2026/10/17/french-protesters-take-to-streets-over-rising-prices-and-social-strain.html"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "world",
+   "title": "UK sends Typhoon jets to help defend Saudi Arabia",
+   "text": "Britain is deploying RAF Typhoons in a defensive role after weeks of Houthi strikes on Saudi cities and oil sites, the BBC reports. The UK defense secretary said the jets will not carry out offensive strikes. Several airlines have paused flights to the region.",
+   "pill": "Oct 20",
+   "sources": [
+    {
+     "label": "Xinhua: daily briefing",
+     "url": "https://english.news.cn/20261021/e7196340abf54675a0a35043691495ff/c.html"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/13/houthis-threaten-saudi-arabias-aramco-facilities-and-airports"
+    },
+    {
+     "label": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/saudi-conflict-with-houthis-escalates-with-new-strikes"
+    }
+   ],
+   "path": "world/middle-east/"
+  },
+  {
+   "category": "world",
+   "title": "Hormuz: more ships hit, Brent tops $112",
+   "text": "Iran's Revolutionary Guard says it struck four vessels in the northern Gulf and that three more ships hit mines in the Strait of Hormuz. Brent jumped 3.83% to $112.99 on Thursday. The New York Times reports U.S. and Israeli military planning for possible renewed strikes on Iran after the midterms.",
+   "pill": "Oct 22",
+   "sources": [
+    {
+     "label": "Democracy Now: headlines, Oct 22",
+     "url": "https://www.democracynow.org/2026/10/22/headlines"
+    },
+    {
+     "label": "Sharecast: Wall Street close",
+     "url": "https://www.sharecast.com/news/market-report-us-close/wall-street-nyse-usa-dow-jones-nasdaq-meta-platforms-tesla--23911202.html"
+    }
+   ],
+   "path": "money/gas-prices-2026/"
+  },
+  {
+   "category": "world",
+   "title": "Ebola: Kenya at nine cases, Nigeria confirms one",
+   "text": "Kenya's health ministry now counts nine confirmed cases of Bundibugyo virus disease, a type of Ebola, including one death, all in a single cluster of people already in quarantine. Nigeria confirmed one imported case in Abuja on Oct 20, a traveler from Uganda now in isolation, with 44 contacts being monitored. The CDC has entry rules for U.S.-bound travelers from affected countries.",
+   "pill": "Oct 20",
+   "sources": [
+    {
+     "label": "WHO Africa: Nigeria case",
+     "url": "https://afro.who.int/countries/nigeria/news/nigeria-confirms-imported-case-ebola-bundibugyo-virus-disease"
+    },
+    {
+     "label": "Nigeria health ministry statement",
+     "url": "https://health.gov.ng/wp-content/uploads/2026/10/Immediate-Press-statememnt_confirmed-Ebola-in-Nigeria-1.pdf"
+    },
+    {
+     "label": "Xinhua: Kenya cases rise to nine",
+     "url": "https://english.news.cn/20261021/e7196340abf54675a0a35043691495ff/c.html"
+    },
+    {
+     "label": "ECDC situation update",
+     "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+    },
+    {
+     "label": "CDC: returning travelers",
+     "url": "https://www.cdc.gov/ebola/situation-summary/returning-travelers.html"
+    }
+   ],
+   "path": "world/ebola-outbreak-2026/"
+  },
+  {
+   "category": "world",
+   "title": "Japan's 9.9 quake alert that wasn't",
+   "text": "Japan's weather agency sent an emergency alert for a magnitude 9.9 quake on Oct 16, then withdrew it about eight minutes later. The real quake was a 6.9 near Kamchatka. JMA apologized, explained the error and denied any cyberattack.",
+   "pill": "Oct 16",
+   "sources": [
+    {
+     "label": "The Japan Times",
+     "url": "https://www.japantimes.co.jp/news/2026/10/16/japan/jma-earthquake-warning/"
+    },
+    {
+     "label": "The Asahi Shimbun",
+     "url": "https://www.asahi.com/ajw/articles/16970952"
+    },
+    {
+     "label": "JMA statement (Japanese)",
+     "url": "https://www.jma.go.jp/jma/press/2610/16d/kaisetsu202610162240.pdf"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "business",
+   "title": "Tesla x SpaceX merger talk",
+   "text": "A Barclays note says a Tesla-SpaceX merger could be announced before Tesla's December annual meeting, and Musk's \"Tesla x SpaceX\" post poured fuel on it. Nothing has been announced.",
+   "pill": "Oct 15",
+   "sources": [
+    {
+     "label": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-could-announced-140210982.html"
+    },
+    {
+     "label": "Axios",
+     "url": "https://www.axios.com/2026/10/15/tesla-spacex-merger-roadster-barclays"
+    },
+    {
+     "label": "Business Insider",
+     "url": "https://markets.businessinsider.com/news/stocks/tesla-spacex-merger-possible-before-annual-meeting-says-barclays-1036627889"
+    }
+   ],
+   "path": "finance/trending-stocks/"
+  },
+  {
+   "category": "business",
+   "title": "FMC plunges 31%",
+   "text": "The crop-chemicals maker slashed its Q3 outlook, blaming weak demand, pricey inventory sitting with distributors and cheaper generics. Shares hit a multi-decade low.",
+   "pill": "Oct 15",
+   "sources": [
+    {
+     "label": "FMC investor release",
+     "url": "https://investors.fmc.com/news/news-details/2026/FMC-Corporation-Provides-Update-to-Third-Quarter-Expectations-and-Announces-Comprehensive-Commercial-Actions-to-Expedite-Return-to-Growth/default.aspx"
+    },
+    {
+     "label": "Reuters via TradingView",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4611M2:0-fmc-shares-hit-over-two-decade-low-as-inventory-pricing-woes-spur-forecast-cut/"
+    },
+    {
+     "label": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/10/15/why-fmc-corporation-stock-just-crashed/"
+    }
+   ],
+   "path": "finance/trending-stocks/"
+  },
+  {
+   "category": "business",
+   "title": "Barclays cools on Dell and HPE",
+   "text": "Barclays cut both to hold, questioning when enterprise AI spending really shows up. Dell fell 6.8% and HPE 7.1% on Oct 15.",
+   "pill": "Oct 15",
+   "sources": [
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/14/dell-stock-barclays-enterprise-ai.html"
+    },
+    {
+     "label": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/10/15/dell-falls-8-hewlett-packard-enterprise-drops-4-as-barclays-cuts-both-to-hold-super-micro-slides-5/"
+    },
+    {
+     "label": "Quant500",
+     "url": "https://quant500.com/sp500-gainers-losers"
+    }
+   ],
+   "path": "finance/trending-stocks/"
+  },
+  {
+   "category": "business",
+   "title": "Bumble to be acquired for $1.3B",
+   "text": "The dating-app company agreed to an all-cash deal with Ithaca Holdings, according to its SEC filing.",
+   "pill": "Oct 13",
+   "sources": [
+    {
+     "label": "SEC 8-K via StockTitan",
+     "url": "https://www.stocktitan.net/sec-filings/BMBL/8-k-bumble-inc-reports-material-event-85d2ee6ec503.html"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "money",
+   "title": "Social Security COLA is 3.6%",
+   "text": "It's official: Social Security and SSI rise 3.6% in 2027. About 76 million Americans. SS payable January 2027; SSI from Dec 31, 2026. Taxable max $192,300. Biggest bump in three years.",
+   "pill": "Official Oct 14",
+   "sources": [
+    {
+     "label": "SSA COLA page",
+     "url": "https://www.ssa.gov/cola/"
+    },
+    {
+     "label": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/13/social-security-cola-2027.html"
+    }
+   ],
+   "path": "money/social-security-2027/"
+  },
+  {
+   "category": "money",
+   "title": "Medicare open enrollment is open",
+   "text": "Oct 15 through Dec 7: compare 2027 Medicare Advantage and Part D plans. Changes take effect Jan 1. Different from HealthCare.gov open enrollment (that opens Nov 1).",
+   "pill": "Oct 15 to Dec 7",
+   "sources": [
+    {
+     "label": "Medicare.gov",
+     "url": "https://www.medicare.gov/health-drug-plans/open-enrollment"
+    },
+    {
+     "label": "CMS landscape",
+     "url": "https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027"
+    }
+   ],
+   "path": "money/medicare-open-enrollment-2027/"
+  },
+  {
+   "category": "money",
+   "title": "Gas eases to $4.29",
+   "text": "AAA's national average for regular was about $4.29 on Oct 19, down 6 cents in a week and 18 cents in a month, even with U.S. crude still above $100. Diesel is still far above last year's price.",
+   "pill": "Oct 19",
+   "sources": [
+    {
+     "label": "AAA gas prices",
+     "url": "https://gasprices.aaa.com/"
+    },
+    {
+     "label": "AL.com: national average",
+     "url": "https://www.al.com/news/2026/10/gas-prices-for-101926-national-average-down-6-cents-over-last-week-18-cents-in-last-month.html"
+    }
+   ],
+   "path": "money/gas-prices-2026/"
+  },
+  {
+   "category": "money",
+   "title": "Mortgage rates hold at 7.40%",
+   "text": "Freddie Mac's 30-year average didn't budge this week and is still at a three-year high. The next reading is Thursday, Oct 22.",
+   "pill": "Oct 15 survey",
+   "sources": [
+    {
+     "label": "Freddie Mac",
+     "url": "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-hold-steady-740/"
+    },
+    {
+     "label": "Freddie Mac PMMS",
+     "url": "https://www.freddiemac.com/pmms"
+    },
+    {
+     "label": "Mortgage Professional",
+     "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/30-year-mortgage-rate-holds-at-740/593710"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "health",
+   "title": "Flu shot: aim for end of October",
+   "text": "CDC says everyone 6 months and older should get a flu shot, ideally by the end of October. People 65+ should get the high-dose types.",
+   "pill": "By Oct 31",
+   "sources": [
+    {
+     "label": "CDC flu season 2026-27",
+     "url": "https://www.cdc.gov/flu/season/2026-2027.html"
+    },
+    {
+     "label": "CDC vaccine summary",
+     "url": "https://www.cdc.gov/flu/hcp/vax-summary/seasonal-influenza-vaccines.html"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "health",
+   "title": "COVID vaccine guidance",
+   "text": "CDC's current COVID shot guidance is a shared decision with your provider. It's especially important for 65+ and high-risk people.",
+   "pill": "Fall 2026",
+   "sources": [
+    {
+     "label": "CDC",
+     "url": "https://www.cdc.gov/covid/vaccines/stay-up-to-date.html"
+    },
+    {
+     "label": "AMA explainer",
+     "url": "https://d8.ama-assn.org/public-health/prevention-wellness/flu-covid-19-rsv-immunizations-what-know-respiratory-virus-season"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "cars",
+   "title": "Porsche Mission S",
+   "text": "Porsche revealed a mid-engined super sports car concept on the same Queens pier where the 550 Spyder debuted in 1953. A production version will sit above the 911. Engine and price: not announced.",
+   "pill": "Oct 15",
+   "sources": [
+    {
+     "label": "Porsche Newsroom",
+     "url": "https://newsroom.porsche.com/en_US/2026/products/porsche-mission-s-vision-model-43535.html"
+    },
+    {
+     "label": "Ars Technica",
+     "url": "https://arstechnica.com/cars/2026/10/porsche-previews-its-future-with-mission-s-supercar-concept/"
+    },
+    {
+     "label": "Top Gear",
+     "url": "https://www.topgear.com/car-news/supercars/mission-accepted-meet-stunning-new-mid-engined-porsche-mission-s"
+    }
+   ],
+   "path": "cars/porsche-mission-s/"
+  },
+  {
+   "category": "cars",
+   "title": "Ford's 4.38M-vehicle recall",
+   "text": "A trailer-brake-control recall covering F-Series, Ranger, Maverick and Lincoln models. Check your VIN.",
+   "pill": "Oct 2026",
+   "sources": [
+    {
+     "label": "VehDB recall tracker",
+     "url": "https://vehdb.com/insights/most-recalled-car-brands-2026"
+    },
+    {
+     "label": "NHTSA recall lookup",
+     "url": "https://www.nhtsa.gov/recalls"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "cars",
+   "title": "Jeep & Wagoneer TPMS recall",
+   "text": "About 202,000 SUVs whose tire-pressure monitors may not warn you.",
+   "pill": "Oct 2026",
+   "sources": [
+    {
+     "label": "Morning Overview",
+     "url": "https://morningoverview.com/tire-pressure-monitors-may-stay-silent-on-201976-jeep-and-wagoneer-suvs/"
+    },
+    {
+     "label": "NHTSA recall lookup",
+     "url": "https://www.nhtsa.gov/recalls"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "home",
+   "title": "The 12-foot Skelly returns",
+   "text": "Home Depot's giant skeleton is back, now with app-controlled moves and LCD eyes. $299 original, $379 upgraded.",
+   "pill": "Halloween",
+   "sources": [
+    {
+     "label": "Home Depot",
+     "url": "https://ir.homedepot.com/news-releases/2026/07-15-2026-130113180"
+    },
+    {
+     "label": "Business Insider",
+     "url": "https://www.businessinsider.com/american-oversized-halloween-skeletons-still-going-strong-2026-10"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "pets",
+   "title": "Cats are catching up",
+   "text": "Dogs still lead at 88.9M to 77M cats, but more US households now own kittens than puppies.",
+   "pill": "Oct 2026",
+   "sources": [
+    {
+     "label": "AVMA",
+     "url": "https://www.avma.org/news/dogs-still-reign-cats-are-closing-gap-avma-data-show"
+    },
+    {
+     "label": "Washington Post",
+     "url": "https://www.washingtonpost.com/opinions/interactive/2026/10/04/what-new-cat-ownership-data-says-about-americans/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "pets",
+   "title": "Cat vet visits up, dog visits down",
+   "text": "Feline clinic visits rose 2.7% in Q3 while dog visits fell.",
+   "pill": "Oct 13",
+   "sources": [
+    {
+     "label": "CATalyst Council via MarketMinute",
+     "url": "https://blah.marketminute.com/article/bizwire-2026-10-13-catalyst-council-reports-cat-clinical-visits-grow-27-percent-as-us-veterinary-clinical-visits-fall-19-percent"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "education",
+   "title": "The 2027\u201328 FAFSA is open",
+   "text": "It went live Sept 23, the earliest launch ever. Some aid is first-come, first-served, so file early.",
+   "pill": "Open now",
+   "sources": [
+    {
+     "label": "U.S. Dept. of Education",
+     "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-announces-earliest-fafsa-launch-program-history-second-consecutive-year"
+    },
+    {
+     "label": "NASFAA",
+     "url": "https://www.nasfaa.org/news-item/39879/FSA_Officially_Launches_2027-28_FAFSA"
+    }
+   ],
+   "path": "money/fafsa-deadlines/"
+  },
+  {
+   "category": "weather",
+   "title": "Peak leaf season",
+   "text": "New England is peaking now. The Midwest and Mid-Atlantic follow mid-to-late October, and the Southeast peaks into early November.",
+   "pill": "October",
+   "sources": [
+    {
+     "label": "Old Farmer's Almanac map",
+     "url": "https://www.almanac.com/fall-foliage-map"
+    },
+    {
+     "label": "ExploreFall map",
+     "url": "https://www.explorefall.com/fall-foliage-map"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "weather",
+   "title": "Santa Ana winds fade, rain on the way",
+   "text": "NWS Los Angeles says all red flag warnings and heat advisories have expired. A big cool-down starts today, and 0.25 to 1 inch of rain is very likely Wednesday and Thursday, so watch for mud and debris flows near burn scars.",
+   "pill": "Rain Wed to Thu",
+   "sources": [
+    {
+     "label": "NWS Los Angeles forecast discussion",
+     "url": "https://forecast.weather.gov/product.php?issuedby=LOX&product=AFD&site=lox"
+    },
+    {
+     "label": "NWS Los Angeles",
+     "url": "https://www.weather.gov/lox/"
+    }
+   ],
+   "path": "weather/santa-ana-fire-watch/"
+  },
+  {
+   "category": "weather",
+   "title": "East Coast storm watch",
+   "text": "A storm-force low is sitting a few hundred miles off the Southeast coast, and the National Hurricane Center says high winds, coastal flooding and dangerous surf are expected along parts of the East Coast over the next few days. It has a 40% chance of turning subtropical this week as it pulls away.",
+   "pill": "This week",
+   "sources": [
+    {
+     "label": "NHC tropical outlook",
+     "url": "https://www.nhc.noaa.gov/text/MIATWOAT.shtml"
+    },
+    {
+     "label": "Weather Prediction Center",
+     "url": "https://www.wpc.ncep.noaa.gov/"
+    }
+   ],
+   "path": "weather/fall/"
+  },
+  {
+   "category": "celebrities",
+   "title": "Blueface proposes to Chrisean Rock",
+   "text": "A nightclub proposal in Scottsdale, complete with a bottle-girl sign. She said yes.",
+   "pill": "Oct 13",
+   "sources": [
+    {
+     "label": "Rolling Out",
+     "url": "https://rollingout.com/2026/10/13/chrisean-rock-react-to-blueface-proposal/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "celebrities",
+   "title": "Academy Museum Gala: Taylor Swift closes the night",
+   "text": "Taylor Swift performed at the sixth Academy Museum Gala in LA on Oct 17, in a pale-blue Dior gown. Ros\u00e9 went sheer Saint Laurent with a giant bow. The honorees were Charlize Theron, Colman Domingo and John Carpenter.",
+   "pill": "Oct 17",
+   "sources": [
+    {
+     "label": "ELLE: Taylor's look",
+     "url": "https://www.elle.com/culture/celebrities/a74160610/taylor-swift-photos-academy-museum-gala-2026/"
+    },
+    {
+     "label": "ELLE: Ros\u00e9",
+     "url": "https://www.elle.com/culture/celebrities/a74168700/blackpink-rose-photos-academy-museum-gala-2026/"
+    },
+    {
+     "label": "Variety red carpet",
+     "url": "https://variety.com/gallery/academy-museum-gala-2026-red-carpet-photos/"
+    },
+    {
+     "label": "Academy Museum: honorees",
+     "url": "https://www.academymuseum.org/press-release/academy-museum-gala-2026-honorees"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "celebrities",
+   "title": "Pauly D is engaged",
+   "text": "The Jersey Shore star and Nikki Hall got engaged in Vegas after six years together.",
+   "pill": "This week",
+   "sources": [
+    {
+     "label": "Talk Geo",
+     "url": "https://www.talkgeo.com/pauly-d-and-nikki-hall-celebrate-their-las-vegas-engagement/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "celebrities",
+   "title": "Tobey Maguire officiates ex's wedding",
+   "text": "Jennifer Meyer married Geoffrey Ogunlesi in Hawaii, and her ex Tobey Maguire officiated. Peak co-parenting energy.",
+   "pill": "This week",
+   "sources": [
+    {
+     "label": "Seattle Times",
+     "url": "https://www.seattletimes.com/nation-world/tobey-maguire-officiates-ex-wifes-wedding-in-hawaii/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "relationships",
+   "title": "Hinge is eating Tinder's lunch",
+   "text": "Hinge's payers grew 17% while Tinder's fell 5%. Dating is shifting from swipes to intentional.",
+   "pill": "Q2 data",
+   "sources": [
+    {
+     "label": "Axis Intelligence stats",
+     "url": "https://axis-intelligence.com/dating-app-statistics/"
+    },
+    {
+     "label": "GameQuant",
+     "url": "https://gamequant.io/insights/hinge-catches-tinder-us-app-store"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "relationships",
+   "title": "App fatigue is real",
+   "text": "Reviewers say singles want fewer swipes and more verified, IRL-first apps.",
+   "pill": "2026",
+   "sources": [
+    {
+     "label": "Mashable",
+     "url": "https://mashable.com/roundup/best-dating-apps-2026-hands-on"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "internet-culture",
+   "title": "#CityTasteTest",
+   "text": "Honest local food reviews, city by city. TikTok's favorite format this month for small spots.",
+   "pill": "Oct 2026",
+   "sources": [
+    {
+     "label": "SocialPilot",
+     "url": "https://www.socialpilot.co/blog/tiktok-trends"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "internet-culture",
+   "title": "Format fragmentation",
+   "text": "No single mega-challenge this month. Instead, lots of micro-trends: costume transitions, K-pop revivals, cat edits.",
+   "pill": "Oct 3 to 10",
+   "sources": [
+    {
+     "label": "Lightreel report",
+     "url": "https://lightreel.ai/blogs/whats-trending-on-tiktok"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "finance",
+   "title": "Tesla beats on profit, stock slips",
+   "text": "Adjusted EPS of $0.48 topped the $0.43 estimate and revenue hit $28.05B, but car revenue fell 3% and free cash flow dropped 62%. Shares fell more than 3% after hours. Musk called a SpaceX merger a good idea; nothing is agreed. Not investment advice.",
+   "pill": "Oct 21",
+   "sources": [
+    {
+     "label": "CNBC: Tesla Q3 2026 earnings",
+     "url": "https://www.cnbc.com/2026/10/21/tesla-tsla-q3-2026-earnings-report.html"
+    },
+    {
+     "label": "Tesla Q3 2026 update (PDF)",
+     "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    }
+   ],
+   "path": "business/tesla-q3-2026-earnings/"
+  },
+  {
+   "category": "finance",
+   "title": "Moderna gives some back",
+   "text": "After a big run, Moderna fell 7.82% to $218.01 on Oct 16 as traders took profits ahead of full Phase 3 melanoma vaccine data due Oct 24. Not advice.",
+   "pill": "Oct 16",
+   "sources": [
+    {
+     "label": "Quant500",
+     "url": "https://quant500.com/sp500-gainers-losers"
+    },
+    {
+     "label": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4654002-moderna-retreats-8-amid-valuation-debate-ahead-of-cancer-data"
+    }
+   ],
+   "path": "finance/trending-stocks/"
+  },
+  {
+   "category": "news",
+   "title": "Norte Fire: evacuations lifted",
+   "text": "All evacuation orders for the Norte Fire in south Orange County were lifted by Saturday evening, with the fire at 570 acres and 25% contained. Some roads and the burn area stay closed.",
+   "pill": "Oct 17",
+   "sources": [
+    {
+     "label": "OC Sheriff: Norte Fire",
+     "url": "https://www.ocsheriff.gov/nortefire"
+    },
+    {
+     "label": "NBC Los Angeles",
+     "url": "https://www.nbclosangeles.com/news/local/south-orange-county-norte-fire-evacuations/3957621/"
+    },
+    {
+     "label": "Orange County Fire Authority",
+     "url": "https://www.ocfa.org/"
+    }
+   ],
+   "path": "weather/santa-ana-fire-watch/"
+  },
+  {
+   "category": "news",
+   "title": "Bend, Oregon school shooting",
+   "text": "Police say a 16-year-old forced his way into Silver Rail Elementary on Thursday and killed three children and a teacher. A teacher fought him and a parent shot him, AP reports. The school district has a community hub with support resources.",
+   "pill": "Oct 15",
+   "sources": [
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/bend-oregon-elementry-school-shooting-latest-5efbf524ec119732790424fb4345807c"
+    },
+    {
+     "label": "Bend-La Pine Schools hub",
+     "url": "https://www.blschools.org/news/silver-rail-community-information-hub"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "news",
+   "title": "Open enrollment 2027",
+   "text": "HealthCare.gov opens Nov 1. Enroll by Dec 15 for Jan 1 coverage. It closes Jan 15.",
+   "pill": "Opens Nov 1",
+   "sources": [
+    {
+     "label": "HealthCare.gov",
+     "url": "https://www.healthcare.gov/quick-guide/dates-and-deadlines/"
+    }
+   ],
+   "path": "money/open-enrollment-2027/"
+  },
+  {
+   "category": "science",
+   "title": "SpaceX CRS-35 docked at the ISS",
+   "text": "Dragon arrived Oct 15 with 6,300+ lbs of cargo, including the station's final roll-out solar arrays.",
+   "pill": "Docked Oct 15",
+   "sources": [
+    {
+     "label": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-on-35th-spacex-resupply-mission-to-station/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "science",
+   "title": "Artemis III booster stacked",
+   "text": "NASA finished stacking the boosters for the Moon-landing mission, with all four RS-25 engines installed.",
+   "pill": "Oct 13",
+   "sources": [
+    {
+     "label": "NASA",
+     "url": "https://www.nasa.gov/blogs/missions/2026/10/13/nasa-completes-artemis-iii-booster-stacking-shares-status-update/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "travel",
+   "title": "Gulf flights paused",
+   "text": "Delta, Lufthansa, Air France-KLM and Qatar Airways were among the airlines that suspended flights to Saudi Arabia and nearby countries after strikes on Riyadh's airport. Check your airline before you go.",
+   "pill": "This week",
+   "sources": [
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/10/13/houthis-threaten-saudi-arabias-aramco-facilities-and-airports"
+    },
+    {
+     "label": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/saudi-conflict-with-houthis-escalates-with-new-strikes"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "travel",
+   "title": "Boeing 737 MAX 10 is certified",
+   "text": "The FAA certified the largest 737 MAX on Oct 20 after years of delays. It seats up to 230, adds an enhanced angle-of-attack system and was the first jet certified under the full 2020 safety law. WestJet is the launch customer, with service expected in early 2027.",
+   "pill": "Oct 20",
+   "sources": [
+    {
+     "label": "FAA newsroom",
+     "url": "https://www.faa.gov/newsroom/federal-aviation-administration-issues-certification-boeing-737-max-10"
+    },
+    {
+     "label": "Boeing release",
+     "url": "https://boeing.mediaroom.com/2026-10-20-U-S-FAA-certifies-Boeing-737-10,-largest-member-of-737-MAX-family"
+    },
+    {
+     "label": "AP",
+     "url": "https://apnews.com/article/boeing-737-max-10-certification-faa-duffy-a18eb4a039f37a6f67d40edceb28f52c"
+    }
+   ],
+   "path": "travel/boeing-737-max-10/"
+  },
+  {
+   "category": "science",
+   "title": "Japan launches MMX to a moon of Mars",
+   "text": "JAXA's MMX lifted off on an H3 rocket on Oct 20 and is healthy after its first critical operations. It reaches Mars orbit in August 2027, drops a French-German rover on Phobos, grabs samples and brings them home in July 2031. A world first.",
+   "pill": "Launched Oct 20",
+   "sources": [
+    {
+     "label": "JAXA: launch result",
+     "url": "https://global.jaxa.jp/press/2026/10/20261020-1_e.html"
+    },
+    {
+     "label": "JAXA: spacecraft healthy",
+     "url": "https://global.jaxa.jp/press/2026/10/20261021-1_e.html"
+    },
+    {
+     "label": "Kyodo News",
+     "url": "https://english.kyodonews.net/articles/-/88750"
+    }
+   ],
+   "path": "science/mmx-phobos-mission/"
+  },
+  {
+   "category": "tech-ai",
+   "title": "Google Cloud outage knocks out Revolut",
+   "text": "A power event in Google Cloud's London region on Oct 20 took down Revolut's app, cards and transfers worldwide for hours, and hit other UK sites too. Google says it's resolved and Revolut says customers' money and data stayed safe.",
+   "pill": "Oct 20",
+   "sources": [
+    {
+     "label": "BBC",
+     "url": "https://www.bbc.com/news/articles/cxdd8mm6qy4mo"
+    },
+    {
+     "label": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/oct/20/revolut-down-app-cards-service-disruption"
+    },
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/10/20/digital-bank-revolut-down-in-major-worldwide-outage"
+    }
+   ],
+   "path": "tech-ai/google-cloud-outage-revolut/"
+  },
+  {
+   "category": "business",
+   "title": "Netflix beats, guides light",
+   "text": "Q3 revenue rose 11.8% to $12.87B and EPS was $0.87, ahead of the $0.82 consensus. But Q4 guidance of $0.67 a share missed, the ad forecast dropped to about $2.7B, and shares fell about 5% after hours. Coming up: Cliff Booth, the Emily in Paris finale and Christmas NFL games.",
+   "pill": "Oct 20",
+   "sources": [
+    {
+     "label": "Netflix Q3 letter (SEC exhibit)",
+     "url": "http://archive.fast-edgar.com/20261020/AML2B22CZ222S2B2222L2MZ2AOMGAV222282/ex991_q326.htm"
+    },
+    {
+     "label": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/netflix-vows-to-revive-viewership-trends-but-investors-hit-sell-on-the-stock-3e24420a"
+    },
+    {
+     "label": "MarketBeat: results",
+     "url": "https://www.marketbeat.com/earnings/reports/2026-10-20-netflix-inc-stock/"
+    }
+   ],
+   "path": "business/earnings/"
+  },
+  {
+   "category": "world",
+   "title": "Storm Adam floods eastern Spain",
+   "text": "At least six people have died and more than 2,000 were evacuated as Storm Adam flooded parts of Valencia and Alicante. Rescue teams are still searching marshland near Pego and Oliva.",
+   "pill": "Oct 19 to 20",
+   "sources": [
+    {
+     "label": "Euronews",
+     "url": "https://www.euronews.com/2026/10/20/at-least-five-killed-and-thousands-evacuated-as-storm-adam-batters-eastern-spain"
+    },
+    {
+     "label": "La Vanguardia (Spanish)",
+     "url": "https://www.lavanguardia.com/local/valencia/20261020/11663429/localizan-cuarta-victima-dana-adam-marjal-pego-oliva.html"
+    },
+    {
+     "label": "The Spanish Eye",
+     "url": "https://www.thespanisheye.com/2026/10/19/four-dead-as-storm-adam-floods-eastern-spain-and-850000-people-ordered-to-stay-home/"
+    }
+   ],
+   "path": null
+  },
+  {
+   "category": "world",
+   "title": "Kremlin says Ukraine talks could resume",
+   "text": "After Vladimir Putin met U.S. envoy Steve Witkoff, Kremlin officials said they would agree to resume U.S.-brokered talks next month, the first since February. Overnight Russian strikes hit 12 Ukrainian regions including Kyiv, and Russia reported Ukrainian drone attacks.",
+   "pill": "Oct 22",
+   "sources": [
+    {
+     "label": "Democracy Now: headlines, Oct 22",
+     "url": "https://www.democracynow.org/2026/10/22/headlines"
+    }
+   ],
+   "path": "world/ukraine-russia/"
+  }
+ ]
+}
