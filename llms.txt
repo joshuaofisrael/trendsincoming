@@ -1,6 +1,6 @@
 # Trends Incoming
 
-> Your curator for what's trending right now. Hand-picked US trends with why each is trending and links to sources.
+> Archive of trend cards last curated 31 Oct 2026. Homepage cards last curated 31 Oct 2026, 09:00 GMT. Not a live feed.
 
 ## Key pages
 - [/games/zelda-switch-2-40th-anniversary-edition/](https://trendsincoming.com/games/zelda-switch-2-40th-anniversary-edition/)
@@ -82,6 +82,8 @@
 - [/money/medicare-part-b-premium-2027/](https://trendsincoming.com/money/medicare-part-b-premium-2027/)
 - [/image-policy/](https://trendsincoming.com/image-policy/)
 - [/money/fafsa-deadlines/](https://trendsincoming.com/money/fafsa-deadlines/)
+- [/money/medicare-part-d-out-of-pocket-cap-2027/](https://trendsincoming.com/money/medicare-part-d-out-of-pocket-cap-2027/)
+- [/trend-scorecard/](https://trendsincoming.com/trend-scorecard/)
 - [/politics/](https://trendsincoming.com/politics/)
 - [/world/](https://trendsincoming.com/world/)
 - [/business/](https://trendsincoming.com/business/)
@@ -322,7 +324,7 @@
 - [Gemini 4 Argon, Muse Wonder and Maia 300: the AI week, explained](https://trendsincoming.com/blog/ai-model-race-october-2026/): Checked Nov 20, 2026: Gemini 4 Argon is still $2 and $10 per million tokens through Nov 30, then $4 and $20.
 - [Is there a government shutdown in October 2026? No. The deadline is Dec 11](https://trendsincoming.com/blog/government-funding-deadline-oct-31/): No shutdown in October 2026. Federal funding runs through Fri, Dec 11, 2026 under H.R. 6500. Key dates, what could happen in December, and what a shutdown means for Social Security, mail and parks.
 
-## Trends (as of 2026-10-31)
+## Archive cards (last verified 31 Oct 2026, 09:00 GMT)
 - NASCAR title down to three: Kyle Larson leads Christopher Bell by 67 points and Denny Hamlin by 70 going into Sunday's finale at Homestead (3 p.m. ET, NBC). Nine points clinches it for Larson. Source: https://www.nascar.com/news-media/2026/11/02/the-chase-report-presented-by-mobil-1-where-we-stand-after-martinsville/
 - Patrick Stewart dies at 86: Sir Patrick Stewart, Captain Picard and Professor X, died at home in Los Angeles on Oct 28. Ian McKellen led the tributes. His life and roles. Source: https://apnews.com/article/patrick-stewart-dies-8b38054ff74d4187a32158d78e345ad7
 - Happy Halloween: It's Halloween, and it's a big night: WNBA Finals Game 7 tips at 8 p.m. ET, and clocks fall back an hour at 2 a.m. Sunday. See the year's top costumes and what's coming in November. Source: https://www.wnba.com/game/atl-vs-gsv-1042600307

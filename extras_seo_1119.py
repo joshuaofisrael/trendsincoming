@@ -54,7 +54,7 @@ IMG_POLICY=f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a
 <h1>Image policy</h1>
 <p class="by">{BY} · Published {PUB19} · Last updated {PUB19}</p>
 <p>Photos and illustrations on Trends Incoming are <b>AI-generated</b> unless a caption says otherwise. They are illustrative only. They are not photographs of real people, places or events, and they were not taken at any event we report on.</p>
-<p>Each article photo carries a caption that says it is AI-generated and links back to this page. Category cards and OG images generated with our own text-only card tool are labelled as our own work in the site image provenance record.</p>
+<p>Each article photo carries a small Source link back to this page. Category cards and OG images generated with our own text-only card tool are labelled as our own work in the site image provenance record.</p>
 <h2>What we do not use</h2>
 <ul>
 <li>Photos of real, identifiable people without a clear right to use them</li>
@@ -65,7 +65,7 @@ IMG_POLICY=f'''<nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a
 <p>If you have a question about an image, use the <a href="../contact/">contact form</a> or email <a href="mailto:{EMAIL}">{EMAIL}</a>. See also our <a href="../about/#editorial-policy">editorial policy</a> and <a href="../copyright/">copyright page</a>.</p>
 '''
 LG.POLICY_PAGES.add("image-policy/")
-page("image-policy/index.html","Image policy","Trends Incoming image policy: article photos are AI-generated illustrations, labelled in captions, and are not photos of real events.",IMG_POLICY,article=False,rel=False,ld=[
+page("image-policy/index.html","Image policy","Trends Incoming image policy: article photos are illustrations, with a Source link to this page, and are not photos of real events.",IMG_POLICY,article=False,rel=False,ld=[
     {"@context":"https://schema.org","@type":"WebPage","name":"Image policy","url":B+"/image-policy/","publisher":pub,"datePublished":PUB19,"dateModified":PUB19},
     crumbs([("Home",""),("Image policy","image-policy/")]),
 ])
@@ -102,7 +102,7 @@ ff_mid=nextreads("../../", NR_FAFSA[:4], mid=True)
 ff_end=nextreads("../../", NR_FAFSA)
 ffbody=f'''<article><p class="by"><a href="../">💵 Money</a> › FAFSA 2027-28 deadlines</p><span class="pill" style="background:#1a7f37;color:#fff">Form open · {CHK}</span>
 <h1>FAFSA 2027-28: Open Date and Every Deadline That Matters</h1><p class="by">{BY} · Published {PUB19} · Last updated {PUB19}</p>
-<figure class="ph"><img src="../../assets/img/hands-counting-notes.webp" width="1280" height="720" alt="{esc(PHOTO['hands-counting-notes'])}" fetchpriority="high" decoding="async"><figcaption><a href="../../image-policy/">AI-generated image</a></figcaption></figure>
+<figure class="ph"><img src="../../assets/img/hands-counting-notes.webp" width="1280" height="720" alt="{esc(PHOTO['hands-counting-notes'])}" fetchpriority="high" decoding="async"><figcaption><a href="../../image-policy/">Source</a></figcaption></figure>
 <p><b>Short answer:</b> the <b>2027-28 FAFSA</b> is open now at <a href="https://fafsa.gov" rel="noopener" target="_blank">fafsa.gov</a>. The Department of Education launched it the week of <b>September 23 to 24, 2026</b>, the second year in a row it beat the October 1 floor. The federal deadline is <b>June 30, 2028</b>. State and school deadlines are often much earlier, so the federal date is usually the wrong one to plan around.</p>
 {FFNOADV}
 <table><tr><th>Award year</th><td>July 1, 2027 to June 30, 2028</td></tr>
