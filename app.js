@@ -1,9 +1,9 @@
 (function(){var d=document,ls=window.localStorage,now=Date.now();
-function ago(ms){var m=Math.round(ms/60000);if(m<1)return"just now";if(m<60)return m+" min ago";var h=Math.round(m/60);if(h<48)return h+" hr ago";return Math.round(h/24)+" days ago"}
-d.querySelectorAll("[data-updated]").forEach(function(e){e.textContent="Updated "+ago(now-Date.parse(e.dataset.updated))});
+d.querySelectorAll("[data-updated]").forEach(function(e){if(e.dataset.verified){e.textContent="Last verified "+e.dataset.verified;return}if(e.getAttribute("datetime")){e.textContent="Last verified "+e.getAttribute("datetime").slice(0,10)}});
+
 var last=0;try{last=+ls.getItem("ti_last")||0;ls.setItem("ti_last",now)}catch(e){}
 d.querySelectorAll(".card[data-added]").forEach(function(c){if(last&&Date.parse(c.dataset.added)>last){var b=d.createElement("span");b.className="newb";b.textContent="NEW since your last visit";c.querySelector("h3").appendChild(b)}});
-function tick(){d.querySelectorAll("[data-countdown]").forEach(function(c){var t=Date.parse(c.dataset.countdown)-Date.now(),e=c.querySelector(".cdn");if(!e){e=d.createElement("span");e.className="cdn";c.querySelector("h3").after(e)}if(t<=0){e.textContent="🎉 It's here!";return}var D=Math.floor(t/864e5),H=Math.floor(t%864e5/36e5),M=Math.floor(t%36e5/6e4);e.textContent="⏳ "+D+"d "+H+"h "+M+"m to go"})}tick();setInterval(tick,30000);
+function tick(){d.querySelectorAll("[data-countdown]").forEach(function(c){var t=Date.parse(c.dataset.countdown)-Date.now(),e=c.querySelector(".cdn");if(!e){e=d.createElement("span");e.className="cdn";c.querySelector("h3").after(e)}if(t<=0){e.textContent="Date passed";return}var D=Math.floor(t/864e5),H=Math.floor(t%864e5/36e5),M=Math.floor(t%36e5/6e4);e.textContent="⏳ "+D+"d "+H+"h "+M+"m to go"})}tick();setInterval(tick,30000);
 var tk=d.querySelector(".tk");if(tk)tk.innerHTML+=tk.innerHTML;
 var V={};try{V=JSON.parse(ls.getItem("ti_votes")||"{}")}catch(e){}
 d.querySelectorAll(".card[data-id]").forEach(function(c){var id=c.dataset.id,w=d.createElement("div");w.className="hn";w.innerHTML='<button type="button" data-v="hot">🔥 Hot</button><button type="button" data-v="not">🧊 Not</button><span></span>';c.appendChild(w);
