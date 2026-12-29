@@ -27,7 +27,7 @@ HUBMAP={
  "money/2027-tax-numbers/standard-deduction-2027/":("money-benefits",None,"2027 standard deduction","$16,600 single, $33,200 joint, $24,925 head of household, plus the age and blindness add-ons."),
  "money/fafsa-deadlines/":("money-benefits","2026-09-23","FAFSA 2027-28 deadlines","Open date, federal deadline June 30, 2028, and state dates from the official form."),
  "money/minimum-wage-2027/":("money-benefits","2027-01-01","Minimum wage by state 2027","Every state minimum wage raise that starts January 1, 2027."),
- "money/open-enrollment-2027/":("money-benefits","2026-11-01","Open enrollment 2027","ACA marketplace open enrollment dates and deadlines."),
+ "money/open-enrollment-2027/":("money-benefits","2027-01-31","Open enrollment 2027","HealthCare.gov open enrollment for 2027 coverage runs through Jan 31."),
  "money/holiday-gift-card-bonus-deals-2026/":("money-benefits","2026-11-27","Holiday gift card bonus deals 2026","Every restaurant gift card bonus with buy dates, bonus per $100 and when bonus cards work."),
  "money/medicare-open-enrollment-2027/":("money-benefits","2026-12-07","Medicare open enrollment 2027","Medicare open enrollment runs Oct 15 to Dec 7."),
  "money/medicare-part-b-premium-2027/":("money-benefits","2027-01-01","Medicare Part B premium 2027","The 2027 Part B premium is $209.40 a month, official from CMS."),
@@ -37,7 +37,7 @@ HUBMAP={
  "games/gta-6-release-date/":("games-movies-music","2026-11-19","GTA VI release date","GTA VI is coming November 19, 2026."),
  "movies/sunrise-on-the-reaping-guide/":("games-movies-music","2026-11-20","Sunrise on the Reaping","Release date, tickets, runtime and watch order."),
  "music/grammy-nominations-2027/":("games-movies-music","2026-11-16","Grammy nominations 2027","When the 2027 Grammy nominations are announced and how to watch."),
- "movies/golden-globes-2027/":("games-movies-music","2026-12-07","Golden Globes 2027","Nominations Mon Dec 7 at 5 a.m. PT; ceremony Sun Jan 10 on CBS and Paramount+."),
+ "movies/golden-globes-2027/":("games-movies-music","2027-01-10","Golden Globes 2027","Ceremony Sun Jan 10 on CBS and Paramount+. Nominations were announced Dec 7."),
  "games/the-game-awards-2026/":("games-movies-music","2026-12-10","The Game Awards 2026","Date, time, tickets, nominees and how to vote."),
  "movies/narnia-magicians-nephew-release-date/":("games-movies-music","2027-02-12","Narnia: The Magician's Nephew","Theater date, IMAX previews and Netflix date."),
  "music/spotify-wrapped-2026/":("games-movies-music",None,"Spotify Wrapped 2026","When Wrapped drops and how to see yours."),
@@ -59,11 +59,25 @@ HUBALSO={"money/holiday-gift-card-bonus-deals-2026/":["thanksgiving-black-friday
 def hub_items(s): 
     it=[(p,v) for p,v in HUBMAP.items() if v[0]==s or s in HUBALSO.get(p,[])]
     return sorted(it,key=lambda x:(x[1][1] is None,x[1][1] or ""))
+def _is_past(iso):
+    return bool(iso) and _dt.date.fromisoformat(iso)<_dt.date.fromisoformat(TODAY)
 def hub_list(items,r):
-    return '<ul class="hubl">'+"".join(f'<li><span class="hd">{_fd(v[1])}</span> <a href="{r}{p}">{esc(v[2])}</a><br><span class="h1l">{esc(v[3])}</span></li>' for p,v in items)+'</ul>'
+    def hd(v):
+        label=_fd(v[1])
+        return label+(" (past)" if _is_past(v[1]) else "")
+    return '<ul class="hubl">'+"".join(f'<li><span class="hd">{hd(v)}</span> <a href="{r}{p}">{esc(v[2])}</a><br><span class="h1l">{esc(v[3])}</span></li>' for p,v in items)+'</ul>'
 def coming_up(days=30):
     t=_dt.date.fromisoformat(TODAY); end=t+_dt.timedelta(days=days)
     it=[(p,v) for p,v in HUBMAP.items() if v[1] and t<=_dt.date.fromisoformat(v[1])<=end]
+    return sorted(it,key=lambda x:x[1][1])
+def past_dated(days=60):
+    """Dated hub guides whose date has passed, newest first, limited to a recent window."""
+    t=_dt.date.fromisoformat(TODAY); start=t-_dt.timedelta(days=days)
+    it=[(p,v) for p,v in HUBMAP.items() if v[1] and start<=_dt.date.fromisoformat(v[1])<t]
+    return sorted(it,key=lambda x:x[1][1], reverse=True)
+def further_out(days=30):
+    t=_dt.date.fromisoformat(TODAY); end=t+_dt.timedelta(days=days)
+    it=[(p,v) for p,v in HUBMAP.items() if v[1] and _dt.date.fromisoformat(v[1])>end]
     return sorted(it,key=lambda x:x[1][1])
 def hubbar(r):
     return '<nav class="hubbar" aria-label="Topic hubs">'+"".join(f'<a href="{r}hubs/{s}/">{e} {n}</a>' for s,e,n,d in HUBS)+f'<a href="{r}hubs/coming-up/">🗓️ Coming Up</a></nav>'
@@ -78,9 +92,11 @@ def hub_wrap(k,r,lds,body):
     blk=f'<section class="hubrel"><h2>Related in {n}</h2>'+hub_list(rel,r)+f'<p><a href="{r}hubs/{s}/">See the full {n} hub</a></p></section>'
     return lds,bc+body+blk
 def home_hubs(r=""):
-    cu=coming_up()
+    cu=coming_up(); past=past_dated()
+    upcoming=hub_list(cu,r) if cu else "<p>No dated hub guides fall in the next 30 days. The Coming Up calendar lists later dates.</p>"
+    archive=("<h2>📁 Past dates</h2><p>These hub dates have passed. The guides stay up as a record, with the original details.</p>"+hub_list(past,r)) if past else ""
     return ('<section class="hubhome"><h2>🧭 Browse by hub</h2><div class="hubgrid">'+"".join(f'<a class="hubc" href="{r}hubs/{s}/"><b>{e} {n}</b><span>{d}</span><i>{len(hub_items(s))} guides</i></a>' for s,e,n,d in HUBS)+
-      f'</div><h2>🗓️ Next 30 days</h2>'+hub_list(cu,r)+f'<p><a href="{r}hubs/coming-up/">Full Coming Up calendar</a></p></section>')
+      f'</div><h2>🗓️ Next 30 days</h2><p>Dated guides from today through the next 30 days, sorted from the dates on each guide. A date drops into Past dates after it passes.</p>'+upcoming+archive+f'<p><a href="{r}hubs/coming-up/">Full Coming Up calendar</a></p></section>')
 def render_hubs():
     allp=set(DATES)
     for _h in [h for h in HUBMAP if h in HELD]: del HUBMAP[_h]  # legal gate: held items leave every hub list
@@ -94,14 +110,18 @@ def render_hubs():
         it=hub_items(s); r="../../"
         body=f'<nav class="crumbs" aria-label="Breadcrumb"><a href="{r}">Home</a> &gt; <span>{n}</span></nav><h1>{e} {n}</h1><p>{d}</p><p><b>{len(it)} guides</b>, sorted by date. Dated items first, ongoing guides last.</p>'+hub_list(it,r)+'<h2>Other hubs</h2><ul>'+"".join(f'<li><a href="{r}hubs/{s2}/">{e2} {n2}</a></li>' for s2,e2,n2,d2 in HUBS if s2!=s)+f'<li><a href="{r}hubs/coming-up/">🗓️ Coming Up This Month</a></li></ul>'
         page(f"hubs/{s}/index.html",f"{n} guides 2026 | Trends Incoming",d,body,ild(n,B+f"/hubs/{s}/",it),article=False,rel=False)
-    cu=coming_up(); r="../../"
-    body=f'<nav class="crumbs" aria-label="Breadcrumb"><a href="{r}">Home</a> &gt; <span>Coming Up This Month</span></nav><h1>🗓️ Coming Up This Month</h1><p>Every dated guide across our hubs for the next 30 days, sorted automatically by date. Rebuilt every time the site updates.</p>'
+    cu=coming_up(); past=past_dated(); later=further_out(); r="../../"
+    body=f'<nav class="crumbs" aria-label="Breadcrumb"><a href="{r}">Home</a> &gt; <span>Coming Up This Month</span></nav><h1>🗓️ Coming Up This Month</h1><p>Every dated guide across our hubs for the next 30 days, sorted automatically by date. Rebuilt every time the site updates. Dates that have passed move to the past list below.</p>'
     cur=None
+    if not cu: body+="<p>No dated hub guides fall in the next 30 days.</p>"
     for p,v in cu:
         e,n,_=HUBN[v[0]]
         body+=f'<h3>{_fd(v[1])}</h3>' if v[1]!=cur else ""; cur=v[1]
         body+=f'<p><a href="{r}{p}">{esc(v[2])}</a> <span class="h1l">({e} {n})</span><br>{esc(v[3])}</p>'
-    body+=f'<h2>Further out</h2><p><a href="{r}tv-streaming/new-years-rockin-eve-2027/">New Year\'s Rockin\' Eve 2027: how to watch</a> (Thu Dec 31, 8 p.m. ET on ABC and Disney+) and <a href="{r}pop-culture/ball-drop-time-zones-2027/">ball drop times in every US time zone</a>. <a href="{r}money/holiday-gift-card-bonus-deals-2026/">Holiday gift card bonus deals 2026</a> (most buy windows close Dec 31). <a href="{r}movies/golden-globes-2027/">Golden Globes 2027</a> (Sun Jan 10, 5 p.m. PT on CBS and Paramount+).</p>'
+    if later:
+        body+="<h2>Further out</h2><ul>"+"".join(f'<li><a href="{r}{p}">{esc(v[2])}</a> ({_fd(v[1])}). {esc(v[3])}</li>' for p,v in later)+"</ul>"
+    if past:
+        body+="<h2>Past dates</h2><p>These hub dates have passed. The guides remain available as a record.</p>"+hub_list(past,r)
     body+='<h2>All hubs</h2><ul>'+"".join(f'<li><a href="{r}hubs/{s}/">{e} {n}</a></li>' for s,e,n,d in HUBS)+'</ul>'
     page("hubs/coming-up/index.html","Coming Up This Month: dates to know | Trends Incoming","An auto-sorted calendar of every dated guide on Trends Incoming for the next 30 days: holidays, releases, deadlines and games.",body,ild("Coming Up This Month",B+"/hubs/coming-up/",cu),article=False,rel=False)
     body=f'<h1>🧭 All hubs</h1><ul>'+"".join(f'<li><a href="{s}/">{e} {n}</a>: {d} ({len(hub_items(s))} guides)</li>' for s,e,n,d in HUBS)+'<li><a href="coming-up/">🗓️ Coming Up This Month</a></li></ul>'
