@@ -20,4 +20,4 @@ _wf=SUBDEEP["wnba-finals-2026"]
 _wf["intro"]=f"<b>The Golden State Valkyries won the 2026 WNBA Finals,</b> beating the Atlanta Dream 68-63 in Game 7 on October 31 to take the series 4-3, per <a href=\"{_E1}\" {EXT}>ESPN</a>. Gabby Williams was Finals MVP. <a href=\"../wnba-finals-game-7-2026/\">Game 7 recap</a>."
 _wf["facts"]=[("Champion","Golden State Valkyries (first title)"),("Series","Valkyries win 4-3"),("Game 7","Valkyries 68, Dream 63, Sat Oct 31"),("Finals MVP","Gabby Williams")]+[f for f in _wf["facts"] if f[0] not in("Series","Champion","Game 7","Finals MVP")]
 _wf["faq"]=[("Who won the 2026 WNBA championship?","The Golden State Valkyries beat the Atlanta Dream 4-3, winning Game 7 68-63 on October 31, 2026, per ESPN.")]+[q for q in _wf["faq"] if "Game 7" not in q[0] and "tied" not in q[1]]
-HUBMAP["sports/wnba-finals-game-7-2026/"]=("sports","2026-10-31","Valkyries win WNBA title","68-63 in Game 7; Williams Finals MVP.")
+HUBMAP["sports/wnba-finals-game-7-2026/"]=("sports-seasons","2026-10-31","Valkyries win WNBA title","68-63 in Game 7; Williams Finals MVP.")

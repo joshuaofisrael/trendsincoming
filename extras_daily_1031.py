@@ -46,9 +46,9 @@ body=f'''<h2>The November 2026 calendar</h2>{_NOVT}
 <h2>Looking ahead to December</h2><p><a href="{R2}pop-culture/when-is-hanukkah-2026/">Hanukkah starts at sundown Dec 4</a>, The Game Awards are Dec 10 and Congress faces a <a href="{R2}politics/government-shutdown-deadline-2026/">Dec 11 funding deadline</a>. See the full <a href="{R2}hubs/coming-up/">Coming Up calendar</a>.</p>'''+follow("November"),
 faq=[("When does daylight saving time end in 2026?","Sunday, November 1, 2026, at 2 a.m. local time."),("What day is Thanksgiving 2026?","Thursday, November 26, 2026. Black Friday is November 27."),("When is Election Day 2026?","Tuesday, November 3, 2026."),("When is Veterans Day 2026?","Wednesday, November 11, 2026.")])
 HUBMAP["politics/election-night-2026-how-to-watch/"]=("holidays-observances","2026-11-03","Election night: how to watch","Every network's start time, from 4 p.m. ET.")
-HUBMAP["finance/tech-stock-selloff-oct-30-2026/"]=("money-benefits","2026-10-30","Tech stock sell-off, Oct 30","S&P 500's worst day since June. Not financial advice.")
+HUBMAP["finance/tech-stock-selloff-oct-30-2026/"]=("government-benefits","2026-10-30","Tech stock sell-off, Oct 30","S&P 500's worst day since June. Not financial advice.")
 HUBMAP["news/november-2026-whats-coming/"]=("holidays-observances","2026-11-01","November 2026: what's coming","Every big date from fall back to Black Friday.")
-HUBMAP["sports/wnba-finals-game-7-2026/"]=("sports","2026-10-31","WNBA Finals Game 7 tonight","8 p.m. ET on USA and Peacock.")
+HUBMAP["sports/wnba-finals-game-7-2026/"]=("sports-seasons","2026-10-31","WNBA Finals Game 7 tonight","8 p.m. ET on USA and Peacock.")
 # --- WNBA Game 7: tonight ---
 _g7=SUBDEEP["wnba-finals-game-7-2026"]
 _g7["intro"]="<b>Game 7 is tonight.</b> The Atlanta Dream and Golden State Valkyries play for the 2026 WNBA title on <b>Saturday, October 31, at 8 p.m. ET (5 p.m. PT; midnight GMT) at Chase Center</b> in San Francisco, on USA and Peacock, with coverage starting at 7 p.m. ET, per NBC Sports. It's the first Game 7 in WNBA Finals history, and either way a franchise wins its first championship. We'll add the result after the game."

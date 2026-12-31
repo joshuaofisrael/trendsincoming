@@ -45,9 +45,9 @@ body=f'''<h2>How to get seats</h2><p>Set an alarm for 9 a.m. ET Wednesday. Check
 <h2>Why it's trending</h2><p>Joseph Zada, Mckenna Grace and Whitney Peak greeted fans outside the Today show studios in New York on Monday as the sale date dropped, the report says. The film goes back 24 years before Katniss, to Haymitch's 50th Hunger Games.</p>
 <h2>Keep reading</h2><ul><li><a href="../sunrise-on-the-reaping-guide/">Full guide: runtime, rating and Hunger Games watch order</a></li><li><a href="{R2}blog/sunrise-on-the-reaping-tickets-on-sale/">Tickets drop Wednesday: the quick version</a></li><li><a href="../narnia-magicians-nephew-release-date/">Narnia: release date and IMAX previews</a></li><li><a href="../clayface-2026/">Clayface at the box office</a></li></ul>'''+follow("SunriseOnTheReaping"),
 faq=[("When do Sunrise on the Reaping tickets go on sale?","Wednesday, October 28, 2026, at 9 a.m. ET / 6 a.m. PT."),("When are the Sunrise on the Reaping early screenings?","Wednesday, November 18, 2026, at 6 p.m. local time at participating US theaters, in premium formats."),("When does Sunrise on the Reaping come out?","Friday, November 20, 2026."),("Which formats show the early screenings?","IMAX, Dolby Cinema, 4DX, ScreenX, Cinemark XD, Regal RPX and AMC Prime, depending on the theater.")])
-HUBMAP["finance/anthropic-ipo-2026/"]=("money-benefits","2026-10-26","Anthropic IPO","S-1 filed Oct 26; Nasdaq ticker ANT. Not financial advice.")
-HUBMAP["sports/world-series-game-4-2026/"]=("sports","2026-10-27","World Series Game 4","Brewers up 3-0; Game 4 tonight at 8 ET on FOX.")
-HUBMAP["movies/sunrise-on-the-reaping-tickets-early-screenings/"]=("games-movies-music","2026-10-28","Sunrise on the Reaping tickets","On sale Oct 28 at 9 a.m. ET; early screenings Nov 18.")
+HUBMAP["finance/anthropic-ipo-2026/"]=("government-benefits","2026-10-26","Anthropic IPO","S-1 filed Oct 26; Nasdaq ticker ANT. Not financial advice.")
+HUBMAP["sports/world-series-game-4-2026/"]=("sports-seasons","2026-10-27","World Series Game 4","Brewers up 3-0; Game 4 tonight at 8 ET on FOX.")
+HUBMAP["movies/sunrise-on-the-reaping-tickets-early-screenings/"]=("entertainment-calendars","2026-10-28","Sunrise on the Reaping tickets","On sale Oct 28 at 9 a.m. ET; early screenings Nov 18.")
 
 # --- World Series: Game 3 result ---
 _ws=SUBDEEP["world-series-2026"]
