@@ -43,8 +43,8 @@ body=f'''<h2>What Wall Street is watching</h2><p>Spending on AI. Reuters says th
 <h2>Keep reading</h2><ul><li><a href="../trending-stocks/">Trending stocks today</a></li><li><a href="../meta-q3-2026-earnings/">Meta Q3 2026 earnings</a></li><li><a href="{R2}politics/government-shutdown-deadline-2026/">Dec 11 funding deadline</a></li><li><a href="{R2}money/">Money news</a></li></ul>'''+follow("Earnings"),
 faq=[("When does Alphabet report earnings?","Wednesday, October 28, 2026, with the call at 4:30 p.m. ET, per CNBC."),("When does Microsoft report earnings?","Wednesday, October 28, 2026, with the call at 5:30 p.m. ET, per CNBC."),("When does Amazon report earnings?","Thursday, October 29, 2026, at about 5 p.m. ET, per CNBC."),("When is the Fed meeting?","The Fed announces its rate decision on Wednesday, October 28, 2026, followed by Chair Kevin Warsh's press conference."),("Is this financial advice?","No. Trends Incoming summarizes public reporting for information only.")])
 HUBMAP["world/israel-election-2026/"]=("holidays-observances","2026-10-27","Israel election 2026","Israel votes Oct 27: final polls and the 61-seat math, neutral.")
-HUBMAP["science/daylight-saving-time-ends-2026/"]=("holidays-observances","2026-11-01","Daylight saving time ends","Fall back at 2 a.m. on Sunday, Nov 1.")
-HUBMAP["finance/big-tech-earnings-fed-week-oct-2026/"]=("money-benefits","2026-10-28","Big Tech earnings and Fed week","Alphabet, Microsoft, Amazon and the Fed decision, Oct 26 to 30.")
+HUBMAP["science/daylight-saving-time-ends-2026/"]=("weather-seasons","2026-11-01","Daylight saving time ends","Fall back at 2 a.m. on Sunday, Nov 1.")
+HUBMAP["finance/big-tech-earnings-fed-week-oct-2026/"]=("government-benefits","2026-10-28","Big Tech earnings and Fed week","Alphabet, Microsoft, Amazon and the Fed decision, Oct 26 to 30.")
 
 # --- Serbia: results ---
 _rs=SUBDEEP["serbia-election-2026"]

@@ -143,6 +143,6 @@ for i,t in enumerate(T):
         T[i]=(t[0],t[1],t[2],t[3],t[4],t[5],FF,t[7] if len(t)>7 else 0)
         break
 
-HUBMAP[FF]=("money-benefits","2026-09-23","FAFSA 2027-28 deadlines","Open date, federal deadline June 30, 2028, and state dates from the official form.")
+HUBMAP[FF]=("government-benefits","2026-09-23","FAFSA 2027-28 deadlines","Open date, federal deadline June 30, 2028, and state dates from the official form.")
 if "LM" in globals():
     LM.update({B+"/"+FF:PUB19, B+"/image-policy/":PUB19})

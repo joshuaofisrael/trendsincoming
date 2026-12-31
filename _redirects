@@ -1,0 +1,14 @@
+# Trends Incoming redirects — review before deploy
+# Format: from to status
+/hubs/thanksgiving-black-friday /hubs/shopping-retail/ 301
+/hubs/thanksgiving-black-friday/* /hubs/shopping-retail/:splat 301
+/hubs/money-benefits /hubs/government-benefits/ 301
+/hubs/money-benefits/* /hubs/government-benefits/:splat 301
+/hubs/games-movies-music /hubs/entertainment-calendars/ 301
+/hubs/games-movies-music/* /hubs/entertainment-calendars/:splat 301
+/hubs/sports /hubs/sports-seasons/ 301
+/hubs/sports/* /hubs/sports-seasons/:splat 301
+/hubs/space-coast-launches /hubs/space-and-launches/ 301
+/hubs/space-coast-launches/* /hubs/space-and-launches/:splat 301
+/blog/daylight-saving-time-ends-2026-fall-back /science/daylight-saving-time-ends-2026/ 301
+/blog/daylight-saving-time-ends-2026-fall-back/* /science/daylight-saving-time-ends-2026/:splat 301

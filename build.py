@@ -582,6 +582,8 @@ exec(open('extras_medicare_partb_1118.py').read())
 exec(open('extras_seo_1119.py').read())
 exec(open('extras_rejected.py').read())
 exec(open('extras_partd_1121.py').read())
+exec(open('extras_rocket_school_1231.py').read())
+exec(open('extras_hubs_evergreen_1231.py').read())
 # ---- legal gate: trend cards, subtopic pages and blog posts (held items leave T/SUBS/POSTS, so they drop out of cards, nav, blog index, feed, search and llms.txt)
 _gate_T()
 _keep=[]

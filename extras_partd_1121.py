@@ -77,7 +77,7 @@ pdld=[
 faqld(PDQ),
 crumbs([("Home",""),("Money","money/"),("Retirement & Social Security","money/retirement/"),("Medicare Part D cap 2027",PD)]),
 ]
-HUBMAP[PD]=("money-benefits","2027-01-01","Medicare Part D cap 2027","The 2027 out-of-pocket threshold is $2,400 and the defined standard deductible is $700.")
+HUBMAP[PD]=("government-benefits","2027-01-01","Medicare Part D cap 2027","The 2027 out-of-pocket threshold is $2,400 and the defined standard deductible is $700.")
 page(PD+"index.html",PDTITLE,PDDESC,pdbody,ld=pdld,article=False,cat="money")
 PDLINK='<div class="card picks" style="margin:14px 0"><span class="pill" style="background:#1a7f37;color:#fff">Official: $2,400</span><h3>💊 Medicare Part D cap 2027</h3><p>The $2,400 out-of-pocket threshold and the $700 defined standard deductible, from the April 6 CMS rate announcement.</p><div class="links"><a class="in" href="{r}money/medicare-part-d-out-of-pocket-cap-2027/">See the cap →</a></div></div>'
 SDESC["medicare-open-enrollment-2027"]="Oct 15 to Dec 7, 2026 is Medicare open enrollment for 2027 Advantage and Part D plans. Separate from HealthCare.gov."

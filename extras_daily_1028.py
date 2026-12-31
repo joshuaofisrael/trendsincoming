@@ -43,9 +43,9 @@ body=f'''<h2>Why it's trending</h2><p>It lands in the busiest hour of earnings s
 <p class="warn">Not financial advice. This page summarizes public schedules and reporting for information only. Talk to a licensed professional about your own situation.</p>
 <h2>Keep reading</h2><ul><li><a href="{R2}blog/fed-decision-today-explained-oct-2026/">Fed day in one minute</a></li><li><a href="../trending-stocks/">Trending stocks today</a></li><li><a href="../anthropic-ipo-2026/">Anthropic IPO</a></li><li><a href="{R2}money/2027-tax-numbers/">2027 tax numbers tracker</a></li></ul>'''+follow("Fed"),
 faq=[("What time is the Fed decision today?","2 p.m. ET (18:00 GMT) on Wednesday, October 28, 2026, with Chairman Kevin Warsh's press conference at 2:30 p.m. ET."),("What is the current federal funds rate?","A target range of 3.75% to 4%, per CNBC."),("Is the Fed expected to cut rates in October 2026?","Futures priced about a 90% chance of a hold this week, CNBC reported. The Fed's statement at 2 p.m. ET is the only answer that counts."),("Who is the Fed chair?","Kevin Warsh, per the Federal Reserve's calendar."),("Is this financial advice?","No. Trends Incoming summarizes public reporting for information only.")])
-HUBMAP["sports/world-series-game-5-2026/"]=("sports","2026-10-28","World Series Game 5","Brewers lead 3-1; Game 5 tonight at 8 ET on FOX.")
-HUBMAP["sports/wnba-finals-game-6-2026/"]=("sports","2026-10-29","WNBA Finals Game 6","Valkyries lead 3-2; Thu 12:30 p.m. ET on USA.")
-HUBMAP["finance/fed-decision-october-2026/"]=("money-benefits","2026-10-28","Fed decision today","Statement 2 p.m. ET; press conference 2:30. Not financial advice.")
+HUBMAP["sports/world-series-game-5-2026/"]=("sports-seasons","2026-10-28","World Series Game 5","Brewers lead 3-1; Game 5 tonight at 8 ET on FOX.")
+HUBMAP["sports/wnba-finals-game-6-2026/"]=("sports-seasons","2026-10-29","WNBA Finals Game 6","Valkyries lead 3-2; Thu 12:30 p.m. ET on USA.")
+HUBMAP["finance/fed-decision-october-2026/"]=("government-benefits","2026-10-28","Fed decision today","Statement 2 p.m. ET; press conference 2:30. Not financial advice.")
 
 # --- World Series: Game 4 result ---
 _ws=SUBDEEP["world-series-2026"]
