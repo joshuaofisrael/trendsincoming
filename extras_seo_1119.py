@@ -44,7 +44,7 @@ NR_TAX=[
 ]
 NR_FAFSA=[
     ("money/2027-tax-numbers/","2027 official numbers tracker","Every 2027 IRS, SSA and CMS figure in one table.",MONEY_TH),
-    ("money/open-enrollment-2027/","HealthCare.gov open enrollment 2027","Nov 1 to Jan 15 window and Dec 15 Jan coverage deadline.",MONEY_TH),
+    ("money/open-enrollment-2027/","HealthCare.gov open enrollment 2027","CMS-extended window through Jan 31, 2027; Dec 15 original Jan 1 deadline.",MONEY_TH),
     ("money/2027-tax-numbers/hsa-limits-2027/","HSA limits 2027","Official $4,500 / $9,000 contribution limits.",MONEY_TH),
     ("money/social-security-2027/","Social Security COLA 2027","3.6% COLA and January payment dates.",MONEY_TH),
 ]

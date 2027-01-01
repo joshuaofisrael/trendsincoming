@@ -1,0 +1,30 @@
+{
+  "name": "trendsincoming",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test:consent": "node tests/consent_gate.spec.mjs",
+    "test:a11y": "node tests/a11y_scan.mjs",
+    "test:legal": "python3 tests/legal_pages_check.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joshuaofisrael/trendsincoming.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/joshuaofisrael/trendsincoming/issues"
+  },
+  "homepage": "https://github.com/joshuaofisrael/trendsincoming#readme",
+  "dependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "axe-core": "^4.14.1",
+    "playwright": "^1.66.1"
+  }
+}

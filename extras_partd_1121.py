@@ -28,7 +28,7 @@ pd_mid=nextreads("../../", [
 pd_end=nextreads("../../", [
     ("blog/medicare-open-enrollment-2027-starter/","Open enrollment starter","What the Dec 7 deadline covers, and what it does not.","og/money.png"),
     ("blog/social-security-cola-2027-explained/","How the 2027 COLA works","The 3.6% increase, in plain language, with the SSA release.","og/money.png"),
-    ("money/open-enrollment-2027/","HealthCare.gov open enrollment","A different program, Nov 1 to Jan 15.","og/money.png"),
+    ("money/open-enrollment-2027/","HealthCare.gov open enrollment","A different program; HealthCare.gov ends Jan 31, 2027 after CMS extension.","og/money.png"),
     ("money/retirement/","Retirement and Social Security","COLA, Part B and the 2027 savings limits on one hub.","og/money.png"),
 ])
 pdbody=f'''<article><p class="by"><a href="../">💵 Money</a> › <a href="../retirement/">Retirement & Social Security</a> › Medicare Part D cap 2027</p><span class="pill" style="background:#1a7f37;color:#fff">CMS rate announcement, April 6, 2026</span>
