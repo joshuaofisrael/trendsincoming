@@ -1,0 +1,14 @@
+# axe-core scan (WCAG 2.2 AA tags where available)
+Automated only; no conformance claim.
+
+## /
+violations=1 serious_or_critical=1
+- [serious] color-contrast: Elements must meet minimum color contrast ratio thresholds (nodes=31)
+
+## /money/medicare-part-b-premium-2027/
+violations=1 serious_or_critical=1
+- [serious] color-contrast: Elements must meet minimum color contrast ratio thresholds (nodes=8)
+
+## /money/open-enrollment-2027/
+violations=1 serious_or_critical=1
+- [serious] color-contrast: Elements must meet minimum color contrast ratio thresholds (nodes=10)
